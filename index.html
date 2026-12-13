@@ -314,15 +314,15 @@ function article(id){
   const a=byId(id);
   if(!a){$('view').innerHTML=`<a class="back" href="#une">← Retour à la une</a><p class="empty">Cet article ne fait pas partie de l’édition affichée. Choisissez une autre date en haut de la page.</p>`;edito(false);return}
   const op=a.rub==='opinions';
-  const body=op?(a.corps||[]).map(([t,x])=>t==='h2'?`<h2>${esc(x)}</h2>`:t==='pull'?`<div class="pull">${esc(x)}</div>`:t==='note'?`<div class="note">${esc(x)}</div>`:t==='end'?`<div class="end">${esc(x)}</div>`:`<p>${esc(x)}</p>`).join('')
+  const body=(op||a.corps)?(a.corps||[]).map(([t,x])=>t==='h2'?`<h2>${esc(x)}</h2>`:t==='pull'?`<div class="pull">${esc(x)}</div>`:t==='note'?`<div class="note">${esc(x)}</div>`:t==='end'?`<div class="end">${esc(x)}</div>`:`<p>${esc(x)}</p>`).join('')
     :(a.texte||[]).map(t=>`<p>${esc(t)}</p>`).join('');
   const rel=ED.articles.filter(x=>x.rub===a.rub&&x.id!==a.id).slice(0,4);
   $('view').innerHTML=`<a class="back" href="#${op?'opinions':'une'}">← ${op?'Opinions':'Retour à la une'}</a>
   <div class="art"><article><span class="kick${op?' dk':''}">${esc(a.kicker||RNAME[a.rub])}</span><h1>${esc(a.titre)}</h1><p class="chapo">${esc(a.chapo)}</p>
-  <div class="meta">${op?`<span>Par <b>${esc(a.auteur)}</b></span><span>${esc(shortDate(a.date))}</span>`:`<span>Par <b>la rédaction du Marteau</b>, d’après les sources citées</span><span>${esc(shortDate(ED.date))}</span>`}${a.lieu?`<span>${esc(a.lieu)}</span>`:''}</div>
+  <div class="meta">${op?`<span>Par <b>${esc(a.auteur)}</b></span><span>${esc(shortDate(a.date))}</span>`:(a.auteur?`<span>Par <b>${esc(a.auteur)}</b></span><span>${esc(shortDate(ED.date))}</span>`:`<span>Par <b>la rédaction du Marteau</b>, d’après les sources citées</span><span>${esc(shortDate(ED.date))}</span>`)}${a.lieu?`<span>${esc(a.lieu)}</span>`:''}</div>
   ${fig(a.photo)}<div class="body">${body}</div></article>
   <aside>${op?`<div class="box"><h3>Opinion</h3><ul><li>Ce texte est un éditorial : il exprime la position du journal, distincte des brèves d’information.</li></ul></div>`:
-   `<div class="box"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>{const u=safeUrl(s.url);return `<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.nom)} ↗</a>`:esc(s.nom)}</li>`}).join('')}</ul></div>`}
+   (a.sources||[]).length===0?'':`<div class="box"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>{const u=safeUrl(s.url);return `<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.nom)} ↗</a>`:esc(s.nom)}</li>`}).join('')}</ul></div>`}
   ${rel.length?`<div class="box"><h3>Dans la même rubrique</h3><ul>${rel.map(x=>`<li><a href="#a-${esc(x.id)}">${esc(x.titre)}</a></li>`).join('')}</ul></div>`:''}</aside></div>`;
   edito(false);
 }
@@ -351,6 +351,7 @@ async function route(){
     if(m&&IDX.includes(m[1])){await loadEd(m[1]);setNav('une');front();scrollTo(0,0);return}
     if(!ED)await loadEd(IDX[0]);
     if(h==='reporters'){setNav('reporters');reporters();scrollTo(0,0);return}
+    if(h==='redaction'){setNav('redaction');redaction();scrollTo(0,0);return}
     if(h.startsWith('a-')){setNav('');article(h.slice(2))}
     else if(RNAME[h]&&h!=='une'){setNav(h);rub(h)}
     else{setNav('une');front()}
@@ -433,6 +434,76 @@ async function send(){
   }catch(err){say(err&&err.code==='unsupported_type'?String(err.message||'Type de fichier refusé.'):'L’envoi a échoué. Vérifiez votre connexion et réessayez.','ko')}
   $('rsend').disabled=false;
 }
+// ---------- Espace rédaction (articles signés, validés par la rédaction en chef)
+let RED=[],VAL={},PRED={},redEdit=null;
+const RUBR=[['opinions','Éditorial / Opinion'],['rdc','RDC'],['afrique','Afrique'],['monde','Monde'],['economie','Économie']];
+function parseCorps(t){return String(t||'').replace(/\r/g,'').split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>{
+  if(b.startsWith('## '))return ['h2',b.slice(3).trim()];
+  if(b.startsWith('> '))return ['pull',b.slice(2).replace(/\n>\s?/g,' ').trim()];
+  if(b.startsWith('! '))return ['note',b.slice(2).trim()];
+  return ['p',b.replace(/\n/g,' ')]})}
+const corpsTxt=c=>(c||[]).map(([t,x])=>t==='h2'?'## '+x:t==='pull'?'> '+x:t==='note'?'! '+x:x).join('\n\n');
+function parseSrc(t){return String(t||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const [n,u]=l.split('|').map(s=>s.trim());return {nom:n||u||'',url:/^https:\/\//.test(u||'')?u:''}}).filter(s=>s.nom)}
+function redaction(){
+  if(!repOn){$('view').innerHTML='<a class="back" href="#une">← Retour à la une</a><p class="empty">L’Espace rédaction est réservé aux journalistes invités sur ce journal.</p>';edito(false);return}
+  $('view').innerHTML=`<a class="back" href="#une">← Retour à la une</a>
+  <div class="rep"><div class="panel"><h2 id="rdt">Écrire un article</h2><p class="src" style="margin:0">Les articles validés par la rédaction en chef paraissent dans l’édition de 6 h, sans retouche.</p>
+   <label for="rr">Rubrique</label><select id="rr">${RUBR.map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select>
+   <label for="rk">Surtitre (facultatif)</label><input id="rk" maxlength="60" placeholder="ex. Sécurité · Kongo-Central">
+   <label for="rt">Titre</label><input id="rt" maxlength="160">
+   <label for="rc2">Chapeau (1 à 2 phrases)</label><textarea id="rc2" maxlength="400" style="min-height:70px"></textarea>
+   <label for="rb">Texte</label><textarea id="rb" style="min-height:260px" placeholder="Laissez une ligne vide entre deux paragraphes.&#10;&#10;## Un intertitre&#10;&#10;> Une phrase forte mise en exergue&#10;&#10;! Une précision de la rédaction"></textarea>
+   <p class="src" style="margin:4px 0 0">Ligne vide = nouveau paragraphe · <b>## </b>intertitre · <b>&gt; </b>citation en exergue · <b>! </b>précision de la rédaction</p>
+   <label for="ra">Signature</label><input id="ra" maxlength="80" value="${esc(ME||'La rédaction du Marteau')}">
+   <label for="rl2">Lieu (facultatif)</label><input id="rl2" maxlength="80">
+   <label for="rs2">Sources (facultatif, une par ligne : Nom | https://…)</label><textarea id="rs2" style="min-height:70px"></textarea>
+   <label for="rp2">Photo (facultatif)</label><input id="rp2" type="file" accept="image/*">
+   <label for="rpl">Légende de la photo</label><input id="rpl" maxlength="300">
+   <label for="rpc">Crédit photo</label><input id="rpc" maxlength="80" value="${esc(ME)}">
+   <label class="chk"><input id="ru" type="checkbox"> <span>Proposer cet article pour la une</span></label>
+   <div class="acts"><button class="btn" id="rsave">Envoyer à la rédaction en chef</button><button class="btn2" id="rnew" style="margin-top:16px">Nouvel article</button></div>
+   <div class="msg" id="rm2"></div></div>
+  <div class="panel"><h2>${OWNER?'Articles à valider':'Articles proposés'}</h2><p class="src" style="margin:0 0 8px">${OWNER?'Relisez puis validez : l’article paraît dans l’édition suivante, à 6 h.':'La rédaction en chef relit et valide chaque article.'}</p><div id="rlist2"></div></div></div>`;
+  edito(false);
+  $('rsave').onclick=saveRed;$('rnew').onclick=()=>{redEdit=null;redaction()};
+  if(redEdit)fillRed(RED.find(x=>x.id===redEdit));
+  redList();
+}
+function fillRed(a){if(!a)return;$('rdt').textContent='Modifier l’article';$('rr').value=a.rub;$('rk').value=a.kicker||'';$('rt').value=a.titre||'';$('rc2').value=a.chapo||'';$('rb').value=corpsTxt(a.corps);$('ra').value=a.auteur||'';$('rl2').value=a.lieu||'';$('rs2').value=(a.sources||[]).map(s=>s.nom+(s.url?' | '+s.url:'')).join('\n');$('rpl').value=a.legende||'';$('rpc').value=a.credit||'';$('ru').checked=!!a.une}
+function redList(){
+  const el=$('rlist2');if(!el)return;
+  const l=RED.slice().sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0));
+  el.innerHTML=l.length?l.map(a=>{const v=VAL[a.id],p=PRED[a.id];
+   const changed=v&&v.status==='ok'&&v.at<(a.updatedAt||0);
+   const st=p&&!changed?'<span class="st ok">Publié</span>':v?(v.status==='ok'?(changed?'<span class="st warn">Modifié après validation</span>':'<span class="st ok">Validé · paraîtra à 6 h</span>'):'<span class="st no">Refusé</span>'):'<span class="st w">En attente</span>';
+   return `<div class="rrow" style="grid-template-columns:${blobOk(a.photoUrl)?'120px ':''}minmax(0,1fr)">${blobOk(a.photoUrl)?`<img src="${esc(a.photoUrl)}" alt="">`:''}<div>${st}${a.une?'<span class="st warn">Proposé pour la une</span>':''}<p><b>${esc(a.titre)}</b></p>
+    <small>${esc((RUBR.find(r=>r[0]===a.rub)||[])[1]||a.rub)} · par ${esc(a.auteur)} · ${(a.corps||[]).length} blocs de texte</small>
+    <div class="acts"><button class="btn2" data-re="${esc(a.id)}">Modifier</button>${OWNER?`<button class="btn2" data-rv="ok" data-id="${esc(a.id)}">Valider</button><button class="btn2" data-rv="non" data-id="${esc(a.id)}">Refuser</button>`:''}</div></div></div>`}).join('')
+   :'<p class="empty">Aucun article pour le moment.</p>';
+}
+document.addEventListener('click',async e=>{
+  const ed=e.target.closest('#rlist2 button[data-re]');if(ed){redEdit=ed.dataset.re;redaction();scrollTo(0,0);return}
+  const b=e.target.closest('#rlist2 button[data-rv]');if(!b||!DB)return;
+  b.disabled=true;try{await DB.doc('validations/'+b.dataset.id).set({id:b.dataset.id,status:b.dataset.rv,at:Date.now()})}catch(err){b.disabled=false}
+});
+async function saveRed(){
+  const m=$('rm2'),say=(t,k)=>{m.textContent=t;m.className='msg'+(k?' '+k:'')};
+  const titre=$('rt').value.trim(),chapo=$('rc2').value.trim(),corps=parseCorps($('rb').value);
+  if(!titre||!chapo||!corps.length){say('Le titre, le chapeau et le texte sont obligatoires.','ko');return}
+  const f=$('rp2').files[0];
+  if(f&&!$('rpl').value.trim()){say('Écrivez la légende de la photo.','ko');return}
+  $('rsave').disabled=true;say('Envoi…');
+  try{
+    const old=redEdit&&RED.find(x=>x.id===redEdit);
+    const id=old?old.id:'red-'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+    let photoAsset=old?old.photoAsset||'':'',photoUrl=old?old.photoUrl||'':'';
+    if(f){const up=await AS.upload(await shrink(f));photoAsset=up.id;photoUrl='/_blob/'+up.id}
+    await DB.doc('redaction/'+id).set({id,rub:$('rr').value,kicker:$('rk').value.trim(),titre,chapo,corps,auteur:$('ra').value.trim()||'La rédaction du Marteau',lieu:$('rl2').value.trim(),sources:parseSrc($('rs2').value),photoAsset,photoUrl,legende:$('rpl').value.trim(),credit:$('rpc').value.trim(),une:$('ru').checked,by:old?old.by:UID,editBy:UID,at:old?old.at:Date.now(),updatedAt:Date.now()});
+    redEdit=id;say(old?'Modifications enregistrées.':'Article envoyé à la rédaction en chef.');$('rdt').textContent='Modifier l’article';
+  }catch(err){say(err&&err.code==='unsupported_type'?String(err.message):'L’envoi a échoué. Vérifiez votre connexion et réessayez.','ko')}
+  $('rsave').disabled=false;
+}
+
 async function initRep(){
   const c=window.claude;if(!c||!c.use)return;
   try{AS=await c.use('assets')}catch(e){}
@@ -445,7 +516,10 @@ async function initRep(){
   onS('reports',l=>REP=l);
   onS('decisions',l=>{DEC={};l.forEach(d=>DEC[d.id]=d)});
   onS('published',l=>{PUB={};l.forEach(d=>PUB[d.id]=d)});
-  if(location.hash==='#reporters')route();
+  const a2=document.createElement('a');a2.href='#redaction';a2.dataset.r='redaction';a2.textContent='Espace rédaction';$('rubs').appendChild(a2);
+  const onR=(col,f)=>DB.collection(col).onSnapshot(s=>{f(s.docs.map(d=>d.data()));redList()},()=>{});
+  onR('redaction',l=>RED=l);onR('validations',l=>{VAL={};l.forEach(d=>VAL[d.id]=d)});onR('pub_red',l=>{PRED={};l.forEach(d=>PRED[d.id]=d)});
+  if(location.hash==='#reporters'||location.hash==='#redaction')route();
 }
 
 // ---------- Flash infos (notifications OneSignal)
