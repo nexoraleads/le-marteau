@@ -12,6 +12,7 @@
 <meta name="theme-color" content="#0a2a78">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="LE MARTEAU">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <link rel="canonical" href="https://lemarteaurdc.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LE MARTEAU">
@@ -70,7 +71,7 @@ nav input{width:210px;min-height:44px;font:16px Archivo,Arial,sans-serif;padding
     <a class="logo" href="#une" aria-label="LE MARTEAU, retour à la une"><img src="logo.jpg" alt="LE MARTEAU – Frapper juste. Informer vrai." width="720" height="480"></a>
   </div>
   <div class="edsel"><strong id="edday">Édition du jour</strong><span id="edmaj"></span><br>
-    <label for="ed" class="sans" style="position:absolute;left:-9999px">Choisir une édition</label><select id="ed"></select><br><button id="inst" hidden style="margin-top:10px;border:0;background:#d4121a;color:#fff;font:700 15px Archivo,Arial,sans-serif;padding:10px 16px;min-height:44px;cursor:pointer">Installer l’application</button></div>
+    <label for="ed" class="sans" style="position:absolute;left:-9999px">Choisir une édition</label><select id="ed"></select><br><button id="bell" hidden style="margin-top:10px;margin-right:6px;border:2px solid #0a2a78;background:#fff;color:#0a2a78;font:700 15px Archivo,Arial,sans-serif;padding:8px 14px;min-height:44px;cursor:pointer">Recevoir les flash infos</button><button id="inst" hidden style="margin-top:10px;border:0;background:#d4121a;color:#fff;font:700 15px Archivo,Arial,sans-serif;padding:10px 16px;min-height:44px;cursor:pointer">Installer l’application</button></div>
 </div></header>
 <nav><div class="wrap">
   <div class="rubs" id="rubs"></div>
@@ -447,6 +448,19 @@ async function initRep(){
   if(location.hash==='#reporters')route();
 }
 
+// ---------- Flash infos (notifications OneSignal)
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+if(location.hostname.endsWith('lemarteaurdc.com')){
+ OneSignalDeferred.push(async function(OneSignal){
+  try{
+   await OneSignal.init({appId:"35371817-cf87-4261-b8a0-a0ce228f38c8",serviceWorkerPath:"sw.js",serviceWorkerParam:{scope:"/"}});
+   const bell=$('bell');
+   const upd=()=>{const on=OneSignal.Notifications.permission&&OneSignal.User.PushSubscription.optedIn;bell.hidden=false;bell.textContent=on?'Flash infos activés ✓':'Recevoir les flash infos';bell.disabled=!!on};
+   if(OneSignal.Notifications.isPushSupported()){upd();OneSignal.Notifications.addEventListener('permissionChange',upd);OneSignal.User.PushSubscription.addEventListener('change',upd);
+    bell.onclick=async()=>{try{await OneSignal.Notifications.requestPermission();await OneSignal.User.PushSubscription.optIn()}catch(e){}upd()}}
+  }catch(e){console.warn('OneSignal',e)}
+ });
+}
 // ---------- Application installable
 if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('/sw.js').catch(()=>{})}
 {let dp=null;const ib=$('inst');const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;

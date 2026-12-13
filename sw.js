@@ -1,5 +1,7 @@
+// OneSignal push notifications (Flash info)
+importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 // LE MARTEAU – service worker: makes the site installable and readable offline.
-const V = 'lemarteau-v1';
+const V = 'lemarteau-v2';
 const SHELL = ['/', '/index.html', '/logo.jpg', '/favicon.svg', '/favicon.png', '/icons/icon-192.png', '/manifest.webmanifest'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
