@@ -1,0 +1,6 @@
+/editions/*
+  Cache-Control: no-cache
+/opinions/*
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
