@@ -8,6 +8,10 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a2a78">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LE MARTEAU">
 <link rel="canonical" href="https://lemarteaurdc.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LE MARTEAU">
@@ -66,7 +70,7 @@ nav input{width:210px;min-height:44px;font:16px Archivo,Arial,sans-serif;padding
     <a class="logo" href="#une" aria-label="LE MARTEAU, retour à la une"><img src="logo.jpg" alt="LE MARTEAU – Frapper juste. Informer vrai." width="720" height="480"></a>
   </div>
   <div class="edsel"><strong id="edday">Édition du jour</strong><span id="edmaj"></span><br>
-    <label for="ed" class="sans" style="position:absolute;left:-9999px">Choisir une édition</label><select id="ed"></select></div>
+    <label for="ed" class="sans" style="position:absolute;left:-9999px">Choisir une édition</label><select id="ed"></select><br><button id="inst" hidden style="margin-top:10px;border:0;background:#d4121a;color:#fff;font:700 15px Archivo,Arial,sans-serif;padding:10px 16px;min-height:44px;cursor:pointer">Installer l’application</button></div>
 </div></header>
 <nav><div class="wrap">
   <div class="rubs" id="rubs"></div>
@@ -223,6 +227,9 @@ footer .f{font-family:"Archivo Black",sans-serif;font-size:28px;color:#fff}
 footer h3{color:#fff;font-size:17px;margin-bottom:6px}
 footer p{margin:0 0 10px;max-width:70ch}
 </style>
+<div id="ioshelp" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:20;background:#0a2a78;color:#fff;padding:16px 18px;font:500 15px/1.5 Archivo,Arial,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.35);border-top:5px solid #d4121a">
+<b style="font-size:17px">Installer LE MARTEAU sur votre iPhone</b><br>1. Touchez le bouton <b>Partager</b> de Safari (le carré avec une flèche vers le haut).<br>2. Choisissez <b>« Sur l’écran d’accueil »</b>, puis <b>Ajouter</b>.
+<button id="iosx" style="position:absolute;top:8px;right:8px;background:transparent;border:0;color:#fff;font-size:22px;min-width:44px;min-height:44px;cursor:pointer" aria-label="Fermer">×</button></div>
 <footer><div class="wrap">
   <div><div class="f">LE MARTEAU</div><p>Journal numérique · Frapper juste. Informer vrai.</p><p><b style="color:#fff">Écrire à la rédaction</b><br><a href="mailto:info@lemarteaurdc.com" style="color:#fff;text-decoration:underline">info@lemarteaurdc.com</a></p><p>lemarteaurdc.com</p></div>
   <div><h3>Comment nous travaillons</h3>
@@ -440,6 +447,15 @@ async function initRep(){
   if(location.hash==='#reporters')route();
 }
 
+// ---------- Application installable
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('/sw.js').catch(()=>{})}
+{let dp=null;const ib=$('inst');const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(!standalone)ib.hidden=false});
+ if(ios&&!standalone&&location.protocol==='https:')ib.hidden=false;
+ ib.onclick=async()=>{if(dp){dp.prompt();const r=await dp.userChoice;if(r.outcome==='accepted')ib.hidden=true;dp=null}else if(ios){$('ioshelp').hidden=false}};
+ $('iosx').onclick=()=>{$('ioshelp').hidden=true};
+ addEventListener('appinstalled',()=>{ib.hidden=true});}
 (async()=>{
   try{
     const [i,o]=await Promise.all([getJSON('editions/index.json'),getJSON('opinions/index.json').catch(()=>({articles:[]}))]);
