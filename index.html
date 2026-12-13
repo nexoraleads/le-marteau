@@ -154,6 +154,30 @@ main{padding-block:28px 56px}
 </style>
 
 <style>
+.lg{margin-top:18px;border-top:2px solid var(--ink);padding-top:12px}
+.lg .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.lg button{font:700 14px Archivo,Arial,sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:8px 14px;min-height:44px;cursor:pointer}
+.lg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lg p{margin:0;font-size:17px}
+.lg small{display:block;font:500 12px Archivo,Arial,sans-serif;color:var(--mut);margin-top:6px}
+.wa{background:#e9f7ef;border-left:8px solid #1f9d55;padding:16px 18px;color:#10331f}
+:root[data-theme=dark] .wa{background:#12271b;color:#d7f2e1}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .wa{background:#12271b;color:#d7f2e1}}
+.wa h3{font-size:19px;margin-bottom:6px}
+.wa p{margin:0 0 10px;font:500 14px/1.45 Archivo,Arial,sans-serif}
+.wa .b{display:flex;gap:8px;flex-wrap:wrap}
+.wa a,.wa button{font:700 14px Archivo,Arial,sans-serif;min-height:44px;padding:10px 14px;border:0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.wa a{background:#1f9d55;color:#fff}.wa button{background:transparent;color:inherit;border:2px solid currentColor}
+.vf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.vf{grid-template-columns:minmax(0,1fr)}}
+.vfc{background:var(--paper);padding:18px 20px;border-top:6px solid var(--blk);position:relative}
+.stamp{display:inline-block;font-family:"Archivo Black",sans-serif;font-size:22px;padding:4px 12px;border:4px solid currentColor;transform:rotate(-3deg);margin-bottom:12px}
+.st-faux{color:var(--forge)}.st-trompeur{color:#c76a00}.st-vrai{color:#1f7a4a}.st-inverifiable{color:var(--mut)}
+.vfc h3{font-size:20px;margin-bottom:8px}
+.vfc p{margin:0 0 10px;font-size:17px;color:var(--iron)}
+.vfc .src a{color:var(--forge)}
+</style>
+<style>
 figure{margin:0}
 .fig img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;background:var(--soft)}
 .fig figcaption{font:500 14px/1.45 Archivo,Arial,sans-serif;color:var(--mut);padding:8px 0 0}
@@ -210,7 +234,7 @@ footer p{margin:0 0 10px;max-width:70ch}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
-const RUBS=[['une','À la une'],['rdc','RDC'],['afrique','Afrique'],['monde','Monde'],['economie','Économie'],['opinions','Opinions']];
+const RUBS=[['une','À la une'],['rdc','RDC'],['afrique','Afrique'],['monde','Monde'],['economie','Économie'],['verif','Vrai ou faux'],['opinions','Opinions']];
 const RNAME=Object.fromEntries(RUBS);
 const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const JOURS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
@@ -227,6 +251,14 @@ const srcLine=a=>(a.sources||[]).length?`<div class="src">Sources : ${(a.sources
 const span=(n,i)=>n===1?' full':(n%3===2&&i===0)||(n%3===1&&(i===0||i===n-1))?' big':'';
 const card=(a,big)=>`<article class="card${big||''}"><span class="kick">${esc(a.kicker||RNAME[a.rub]||'')}</span><h3><a href="#a-${esc(a.id)}">${esc(a.titre)}</a></h3><p>${esc(a.chapo)}</p>${srcLine(a)}</article>`;
 const fig=(p,cls)=>p&&p.src&&/^\/_blob\/[A-Za-z0-9_-]+$|^photos\/[A-Za-z0-9_.-]+$/.test(p.src)?`<figure class="fig${cls||''}"><img src="${esc(p.src)}" alt="${esc(p.legende||'')}" loading="lazy"><figcaption>${esc(p.legende||'')}${p.credit?` <b>${esc(p.credit)}</b>`:''}</figcaption></figure>`:'';
+const VLAB={faux:'FAUX',trompeur:'TROMPEUR',vrai:'VRAI',inverifiable:'INVÉRIFIABLE'};
+const vkey=v=>{const k=String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');return VLAB[k]?k:'inverifiable'};
+const vcard=(v,full)=>`<article class="vfc"><span class="stamp st-${vkey(v.verdict)}">${VLAB[vkey(v.verdict)]}</span><h3>${esc(v.affirmation)}</h3>${(full?(v.explication||[]):(v.explication||[]).slice(0,1)).map(t=>`<p>${esc(t)}</p>`).join('')}${v.ou?`<p class="src" style="font:500 13px Archivo,Arial,sans-serif;color:var(--mut)">Vu sur : ${esc(v.ou)}</p>`:''}<div class="src">Vérification : ${(v.sources||[]).map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.nom)} ↗</a>`:esc(s.nom)}).join(', ')}</div></article>`;
+const LGN={ln:'Lingala',sw:'Kiswahili',kg:'Kikongo',lua:'Tshiluba'};
+function langBox(){const L=ED.langues||{};const ks=Object.keys(LGN).filter(k=>L[k]);if(!ks.length)return '';return `<div class="lg"><div class="tabs" role="group" aria-label="Résumé dans une autre langue">${ks.map((k,i)=>`<button data-lg="${k}" aria-pressed="${i===0}">${LGN[k]}</button>`).join('')}</div><p id="lgt">${esc(L[ks[0]])}</p><small>Résumé de la une traduit automatiquement ; signalez-nous toute erreur.</small></div>`}
+function waBox(){const t=ED.whatsapp;if(!t)return '';return `<div class="wa"><h3>Le résumé du jour</h3><p>Les titres du jour, prêts à partager sur WhatsApp.</p><div class="b"><a href="https://wa.me/?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">Partager sur WhatsApp</a><button id="wacp">Copier le texte</button></div></div>`}
+document.addEventListener('click',async e=>{const b=e.target.closest('.lg button[data-lg]');if(b){document.querySelectorAll('.lg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const t=document.getElementById('lgt');if(t)t.textContent=(ED.langues||{})[b.dataset.lg]||''}
+ if(e.target.id==='wacp'){try{await navigator.clipboard.writeText(ED.whatsapp);e.target.textContent='Texte copié'}catch(err){e.target.textContent='Copie refusée'}}});
 const all=()=>[...(ED?ED.articles:[]),...OPS];
 const byId=id=>all().find(a=>a.id===id);
 
@@ -248,9 +280,11 @@ function front(){
   let h=`<section class="une"><div class="main">${fig(u.photo)}<span class="kick">À la une · ${esc(u.kicker||RNAME[u.rub])}</span>
     <h1><a href="#a-${esc(u.id)}">${esc(u.titre)}</a></h1><p class="chapo">${esc(u.chapo)}</p>
     <ul class="pts">${(u.texte||[]).slice(0,2).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
-    <a class="btnr" href="#a-${esc(u.id)}">Lire l’article</a>${srcLine(u)}</div>
+    <a class="btnr" href="#a-${esc(u.id)}">Lire l’article</a>${srcLine(u)}${langBox()}</div>
     <div class="side">${c?`<div class="chif"><span>Le chiffre du jour</span><b>${esc(c.valeur)}</b><p>${esc(c.texte)}</p>${c.article?`<p style="margin-top:10px"><a href="#a-${esc(c.article)}">Lire →</a></p>`:''}</div>`:''}
-    <div class="alire"><h3>À lire aussi</h3>${others.slice(0,4).map(a=>`<a href="#a-${esc(a.id)}"><small>${esc(RNAME[a.rub]||'')}</small>${esc(a.titre)}</a>`).join('')}</div></div></section>`;
+    <div class="alire"><h3>À lire aussi</h3>${others.slice(0,4).map(a=>`<a href="#a-${esc(a.id)}"><small>${esc(RNAME[a.rub]||'')}</small>${esc(a.titre)}</a>`).join('')}</div>${waBox()}</div></section>`;
+  const vf=ED.verif||[];
+  if(vf.length)h+=`<section class="sec" id="s-verif"><header><h2>Vrai ou faux ?</h2><a href="#verif">Toutes les vérifications →</a></header><div class="vf">${vf.slice(0,2).map(v=>vcard(v)).join('')}</div></section>`;
   for(const [k,v] of RUBS.slice(1,5)){
     const l=others.filter(a=>a.rub===k);if(!l.length)continue;
     h+=`<section class="sec" id="s-${k}"><header><h2>${v}</h2><a href="#${k}">Toute la rubrique →</a></header><div class="cards">${l.map((a,i)=>card(a,span(l.length,i))).join('')}</div></section>`;
@@ -260,6 +294,7 @@ function front(){
   $('view').innerHTML=h;edito(true);
 }
 function rub(k){
+  if(k==='verif'){const vf=ED.verif||[];$('view').innerHTML=`<a class="back" href="#une">← Retour à la une</a><section class="sec" style="margin-top:0"><header><h2>Vrai ou faux ?</h2><span class="src">Des rumeurs qui circulent, vérifiées par des fact-checkeurs reconnus</span></header>${vf.length?`<div class="vf">${vf.map(v=>vcard(v,true)).join('')}</div>`:'<p class="empty">Aucune vérification dans cette édition.</p>'}</section>`;edito(true);return}
   const l=k==='opinions'?OPS:ED.articles.filter(a=>a.rub===k);
   $('view').innerHTML=`<a class="back" href="#une">← Retour à la une</a><section class="sec" style="margin-top:0"><header><h2>${esc(RNAME[k])}</h2><span class="src">Édition du ${esc(shortDate(ED.date))}</span></header>
   ${l.length?`<div class="cards">${l.map((a,i)=>card(a,span(l.length,i))).join('')}</div>`:'<p class="empty">Aucun article dans cette rubrique aujourd’hui.</p>'}</section>`;

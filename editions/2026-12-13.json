@@ -319,5 +319,48 @@
     }
    ]
   }
- ]
+ ],
+ "verif": [
+  {
+   "id": "video-fardc-indonesie",
+   "verdict": "faux",
+   "affirmation": "Une vidéo montrerait l’entraînement de nouveaux commandos des FARDC.",
+   "explication": [
+    "Diffusée sur Facebook à la mi-novembre comme la preuve d’une « nouvelle armée » en RDC, cette vidéo ne montre pas des soldats congolais.",
+    "Selon la vérification de PesaCheck, les images viennent d’un entraînement de commandos en Indonésie, filmé en septembre 2026."
+   ],
+   "ou": "Facebook",
+   "sources": [
+    {
+     "nom": "PesaCheck",
+     "url": "https://pesacheck.org/faux-cette-video-ne-revele-pas-un-entrainement-des-fardc/"
+    }
+   ]
+  },
+  {
+   "id": "avion-tracte-soudan-sud",
+   "verdict": "faux",
+   "affirmation": "Une vidéo montrerait un avion tracté dans les herbes, faute d’aéroport, à Idiofa ou dans la Mongala.",
+   "explication": [
+    "Cette vidéo d’un petit avion remorqué sur une piste herbeuse circule sur WhatsApp et sur X, attribuée tantôt à Idiofa (Kwilu), tantôt à la province de la Mongala.",
+    "L’Agence congolaise de presse et PesaCheck ont chacune retrouvé son origine : elle a été filmée au Soudan du Sud, pas en RDC."
+   ],
+   "ou": "WhatsApp, X",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/debunkage/faux-la-video-dun-avion-tracte-dans-lherbe-na-pas-ete-filmee-a-idiofa-mais-au-soudan-du-sud/"
+    },
+    {
+     "nom": "PesaCheck",
+     "url": "https://pesacheck.org/faux-cette-video-ne-montre-pas-un-avion-pousse-en-rdc/"
+    }
+   ]
+  }
+ ],
+ "langues": {
+  "ln": "Guvernema ezali kobongisa esika moko na Kitona, na teritware ya Muanda (Kongo-Central), mpo na kozwa basoda ya FDLR kati ya 1 000 na 1 500 elongo na mabota na bango. Bandeputé ya provɛ́nsi, bato ya opozisió mpe bankúmú basɛngi ndimbola mpe bondimisi ya bobateli bato.",
+  "sw": "Serikali inaandaa eneo huko Kitona, katika wilaya ya Muanda (Kongo-Central), kuwapokea kati ya wapiganaji 1,000 na 1,500 wa FDLR pamoja na familia zao. Wabunge wa jimbo, upinzani na viongozi wa kimila wanadai maelezo na uhakikisho wa usalama."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du dimanche 13 décembre 2026\n\n🔨 À la une : Cantonnement des FDLR à Kitona : le Kongo-Central réclame des garanties\n• Minembwe : Kinshasa accepte une trêve humanitaire, mais exige l’engagement de Kigali\n• Ebola : le Nord-Kivu approche les 4 000 cas confirmés\n• Cobalt : la RDC suspend ses exportations pour faire remonter les prix\n• Vrai ou faux : cette vidéo ne montre pas des commandos des FARDC\n\nLire le journal : https://lemarteaurdc.com"
 }
