@@ -244,8 +244,11 @@ footer p{margin:0 0 10px;max-width:70ch}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
-const RUBS=[['une','À la une'],['rdc','RDC'],['afrique','Afrique'],['monde','Monde'],['economie','Économie'],['verif','Vrai ou faux'],['opinions','Opinions']];
+const RUBS=[['une','À la une'],['rdc','Actualités nationales'],['economie','Économie et finances'],['enquetes','Enquêtes et reportages'],['sports','Sports'],['culture','Culture et société'],['inter','Afrique et international'],['verif','Vrai ou faux'],['opinions','Opinions']];
 const RNAME=Object.fromEntries(RUBS);
+const RSHORT={rdc:'Nationale',economie:'Économie',enquetes:'Enquêtes',sports:'Sports',culture:'Culture',inter:'International'};
+const RALIAS={afrique:'inter',monde:'inter',societe:'culture',sport:'sports',enquete:'enquetes',reportage:'enquetes'};
+const normRub=a=>{if(a&&RALIAS[a.rub])a.rub=RALIAS[a.rub];return a};
 const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const JOURS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
 const longDate=s=>{const [y,m,d]=String(s).split('-').map(Number);if(!y)return s;const dt=new Date(y,m-1,d);return `${JOURS[dt.getDay()]} ${d} ${MOIS[m-1]} ${y}`};
@@ -255,7 +258,7 @@ let IDX=[],ED=null,OPS=[],cur='';
 const cache={};
 const getJSON=async p=>{if(cache[p])return cache[p];const r=await fetch(p);if(!r.ok)throw new Error(r.status);return cache[p]=await r.json()};
 
-$('rubs').innerHTML=RUBS.map(([k,v])=>`<a href="#${k}" data-r="${k}">${v}</a>`).join('');
+$('rubs').innerHTML=RUBS.map(([k,v])=>`<a href="#${k}" data-r="${k}" title="${v}">${RSHORT[k]||v}</a>`).join('');
 
 const srcLine=a=>(a.sources||[]).length?`<div class="src">Sources : ${(a.sources||[]).map(s=>esc(s.nom)).join(', ')}</div>`:'';
 const span=(n,i)=>n===1?' full':(n%3===2&&i===0)||(n%3===1&&(i===0||i===n-1))?' big':'';
@@ -295,7 +298,7 @@ function front(){
     <div class="alire"><h3>À lire aussi</h3>${others.slice(0,4).map(a=>`<a href="#a-${esc(a.id)}"><small>${esc(RNAME[a.rub]||'')}</small>${esc(a.titre)}</a>`).join('')}</div>${waBox()}</div></section>`;
   const vf=ED.verif||[];
   if(vf.length)h+=`<section class="sec" id="s-verif"><header><h2>Vrai ou faux ?</h2><a href="#verif">Toutes les vérifications →</a></header><div class="vf">${vf.slice(0,2).map(v=>vcard(v)).join('')}</div></section>`;
-  for(const [k,v] of RUBS.slice(1,5)){
+  for(const [k,v] of RUBS.slice(1,7)){
     const l=others.filter(a=>a.rub===k);if(!l.length)continue;
     h+=`<section class="sec" id="s-${k}"><header><h2>${v}</h2><a href="#${k}">Toute la rubrique →</a></header><div class="cards">${l.map((a,i)=>card(a,span(l.length,i))).join('')}</div></section>`;
   }
@@ -337,7 +340,7 @@ let qt;$('q').oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{const v=$('q').va
 
 async function loadEd(d){
   if(cur===d&&ED)return;
-  ED=await getJSON(`editions/${d}.json`);cur=d;
+  ED=await getJSON(`editions/${d}.json`);cur=d;(ED.articles||[]).forEach(normRub);
   $('ed').value=d;
   $('edday').textContent='Édition du '+longDate(d);
   const m=ED.maj?new Date(ED.maj):null;
@@ -350,6 +353,7 @@ async function route(){
     let m=/^e-(\d{4}-\d{2}-\d{2})$/.exec(h);
     if(m&&IDX.includes(m[1])){await loadEd(m[1]);setNav('une');front();scrollTo(0,0);return}
     if(!ED)await loadEd(IDX[0]);
+    if(RALIAS[h]){location.replace('#'+RALIAS[h]);return}
     if(h==='reporters'){setNav('reporters');reporters();scrollTo(0,0);return}
     if(h==='redaction'){setNav('redaction');redaction();scrollTo(0,0);return}
     if(h.startsWith('a-')){setNav('');article(h.slice(2))}
@@ -436,7 +440,7 @@ async function send(){
 }
 // ---------- Espace rédaction (articles signés, validés par la rédaction en chef)
 let RED=[],VAL={},PRED={},redEdit=null;
-const RUBR=[['opinions','Éditorial / Opinion'],['rdc','RDC'],['afrique','Afrique'],['monde','Monde'],['economie','Économie']];
+const RUBR=[['enquetes','Enquêtes et reportages'],['rdc','Actualités nationales'],['economie','Économie et finances'],['sports','Sports'],['culture','Culture et société'],['inter','Afrique et international'],['opinions','Éditorial / Opinion']];
 function parseCorps(t){return String(t||'').replace(/\r/g,'').split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>{
   if(b.startsWith('## '))return ['h2',b.slice(3).trim()];
   if(b.startsWith('> '))return ['pull',b.slice(2).replace(/\n>\s?/g,' ').trim()];
@@ -469,7 +473,7 @@ function redaction(){
   if(redEdit)fillRed(RED.find(x=>x.id===redEdit));
   redList();
 }
-function fillRed(a){if(!a)return;$('rdt').textContent='Modifier l’article';$('rr').value=a.rub;$('rk').value=a.kicker||'';$('rt').value=a.titre||'';$('rc2').value=a.chapo||'';$('rb').value=corpsTxt(a.corps);$('ra').value=a.auteur||'';$('rl2').value=a.lieu||'';$('rs2').value=(a.sources||[]).map(s=>s.nom+(s.url?' | '+s.url:'')).join('\n');$('rpl').value=a.legende||'';$('rpc').value=a.credit||'';$('ru').checked=!!a.une}
+function fillRed(a){if(!a)return;normRub(a);$('rdt').textContent='Modifier l’article';$('rr').value=a.rub;$('rk').value=a.kicker||'';$('rt').value=a.titre||'';$('rc2').value=a.chapo||'';$('rb').value=corpsTxt(a.corps);$('ra').value=a.auteur||'';$('rl2').value=a.lieu||'';$('rs2').value=(a.sources||[]).map(s=>s.nom+(s.url?' | '+s.url:'')).join('\n');$('rpl').value=a.legende||'';$('rpc').value=a.credit||'';$('ru').checked=!!a.une}
 function redList(){
   const el=$('rlist2');if(!el)return;
   const l=RED.slice().sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0));
