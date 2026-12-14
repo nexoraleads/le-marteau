@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-14",
+ "maj": "2026-12-14T06:03:50+01:00",
+ "une": "tshisekedi-etat-de-la-nation",
+ "chiffre": {
+  "valeur": "18,5 millions",
+  "texte": "de personnes ont besoin d’une aide humanitaire en RDC, selon l’ONU.",
+  "article": "plan-humanitaire-financement"
+ },
+ "langues": {
+  "ln": "Lelo mokolo ya yambo, Mokonzi Félix Tshisekedi akopesa maloba na ye likoló ya ezalela ya ekólo liboso ya ba député mpe ba sénateur basangani na Congrès, na Palais du Peuple na Kinshasa. Bato bazali kozela ye mingi na likambo ya kimya na Est mpe na mikano ya mobu 2027.",
+  "sw": "Leo Jumatatu, Rais Félix Tshisekedi atatoa hotuba kuhusu hali ya taifa mbele ya wabunge na maseneta waliokutana katika Kongamano, kwenye Palais du Peuple mjini Kinshasa. Usalama mashariki mwa nchi na mipango ya mwaka 2027 ni miongoni mwa mada zinazotarajiwa."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du lundi 14 décembre 2026\n\n🔨 À la une : État de la Nation : Félix Tshisekedi face au Congrès ce lundi\n• Ituri : les combats atteignent un poste de santé de MSF à Plaine Savo\n• Sommet d’Abuja : la CEDEAO poursuit les négociations avec l’AES\n• Ligue 1 : Patient Mwamba offre la victoire à Mazembe à Likasi\n• Vrai ou faux : Fortunat Biselele n’a pas été assassiné\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "biselele-pas-assassine",
+   "verdict": "faux",
+   "affirmation": "Fortunat Biselele, proche collaborateur du président Tshisekedi, aurait été assassiné à Kinshasa.",
+   "explication": [
+    "La rumeur est partie d’un compte X nommé « RDC-Times » et a été vue des milliers de fois.",
+    "Joint par l’ACP, Fortunat Biselele a répondu qu’il se trouvait à Paris. Le cabinet présidentiel confirme qu’il est vivant, et l’Hôtel de ville de Kinshasa n’a signalé aucun assassinat par balles ces jours-là.",
+    "Verdict de l’ACP : faux."
+   ],
+   "ou": "X (Twitter), réseaux sociaux",
+   "sources": [
+    {
+     "nom": "ACP (debunkage)",
+     "url": "https://acp.cd/debunkage/faux-fortunat-biselele-proche-collaborateur-du-president-tshisekedi-nest-pas-assassine/"
+    }
+   ]
+  },
+  {
+   "id": "macron-deepfake-tshisekedi-traore",
+   "verdict": "faux",
+   "affirmation": "Dans une vidéo virale, Emmanuel Macron aurait attaqué Félix Tshisekedi et Ibrahim Traoré en affirmant que l’Afrique ne fonctionnerait pas sans la France.",
+   "explication": [
+    "Les vérificateurs n’ont trouvé aucun discours ni déclaration d’Emmanuel Macron contenant ces propos.",
+    "Les éléments disponibles indiquent une voix fabriquée par intelligence artificielle, plaquée sur des images liées au sommet Africa Forward de Nairobi en mai 2026, où son discours portait sur l’investissement.",
+    "Verdict de l’ACP : faux, contenu audiovisuel manipulé."
+   ],
+   "ou": "TikTok, groupes WhatsApp",
+   "sources": [
+    {
+     "nom": "ACP (debunkage)",
+     "url": "https://acp.cd/debunkage/faux-emmanuel-macron-na-pas-attaque-felix-tshisekedi-et-ibrahim-traore-dans-un-discours-viral/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "tshisekedi-etat-de-la-nation",
+   "rub": "rdc",
+   "kicker": "Politique · Kinshasa",
+   "titre": "État de la Nation : Félix Tshisekedi face au Congrès ce lundi",
+   "chapo": "Le président Félix Tshisekedi doit prononcer ce lundi, au Palais du Peuple à Kinshasa, son discours sur l’état de la Nation devant les députés et les sénateurs réunis en Congrès. La sécurité dans l’Est et les perspectives pour 2027 figurent parmi les thèmes attendus.",
+   "texte": [
+    "Le chef de l’État s’adresse ce lundi 14 décembre aux deux chambres du Parlement réunies en Congrès, au Palais du Peuple. Selon le site Congo-Press, l’exercice est prévu par l’article 77 de la Constitution, qui prévoit un message présidentiel sur l’état de la Nation devant le Parlement. L’heure du discours n’a pas été rendue publique dans les annonces consultées.",
+    "Pour préparer la séance, le vice-Premier ministre chargé de l’Intérieur, Jacquemain Shabani, a adressé vendredi un message officiel aux responsables de la police, de l’ANR, de la DGM et de l’administration territoriale, rapporte Reporter.cd.",
+    "Les médias congolais s’attendent à un bilan de l’année 2026 et à des orientations pour 2027. La crise sécuritaire dans l’Est, l’intégrité du territoire, les démarches diplomatiques en cours, mais aussi le pouvoir d’achat, l’emploi et les services de base devraient être au centre du propos. Aucune réaction de l’opposition n’était mentionnée dans ces annonces."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Reporter.cd",
+     "url": "https://www.reporter.cd/rdc-felix-tshisekedi-attendu-devant-le-congres-ce-lundi-14-decembre-pour-son-discours-sur-letat-de-la-nation/"
+    },
+    {
+     "nom": "Congo-Press",
+     "url": "https://www.congo-press.com/politique/etat-de-la-nation-felix-tshisekedi-devant-le-parlement-ce-14-decembre-les-priorites-nationales-au-centre-des-attentes/"
+    },
+    {
+     "nom": "RTNC",
+     "url": "https://rtnc.cd/rdc-le-president-de-la-republique-felix-tshisekedi-sexprimera-sur-letat-de-la-nation-lundi-14-decembre-devant-le-congres-sama-lukonde-president-du-senat/"
+    }
+   ]
+  },
+  {
+   "id": "ituri-msf-plaine-savo",
+   "rub": "rdc",
+   "kicker": "Sécurité · Ituri",
+   "titre": "Ituri : les combats atteignent un poste de santé de MSF à Plaine Savo",
+   "chapo": "Des armes explosives ont endommagé vendredi la pharmacie et une salle de vaccination de Médecins sans frontières dans le camp de déplacés de Plaine Savo, en territoire de Djugu. Patients et soignants ont dû fuir.",
+   "texte": [
+    "MSF a annoncé dimanche que des affrontements entre groupes armés avaient touché, le 11 décembre, son poste de santé installé dans ce camp qui abrite environ 76 000 personnes. L’organisation ne précise pas quels groupes étaient en cause. Des sources sécuritaires locales avaient signalé la veille des combats entre la CODECO et la CRP près du site.",
+    "Selon un bilan provisoire de MSF, les violences des quatre jours précédents ont fait au moins 18 morts et 30 blessés. Deux patients de l’ONG sont morts faute d’évacuation médicale. Son chef de mission, Frédéric Lai Manantsoa, souligne que le poste « est clairement identifié » et connu des acteurs armés.",
+    "MSF est le seul fournisseur d’eau du camp, qui n’a reçu aucune distribution de vivres depuis plusieurs mois. La MONUSCO dit avoir déployé des Casques bleus bangladais sur la colline de Pilli, avec patrouilles et surveillance par drone. Ces violences compliquent aussi la riposte contre Ebola dans la province."
+   ],
+   "lieu": "Djugu (Ituri)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/rdc-des-combats-touchent-un-poste-de-sante-de-msf-dans-un-camp-de-deplaces-en-ituri"
+    }
+   ]
+  },
+  {
+   "id": "bukavu-effondrement-immeuble",
+   "rub": "rdc",
+   "kicker": "Société · Sud-Kivu",
+   "titre": "Bukavu : un immeuble en chantier s’effondre, plusieurs morts",
+   "chapo": "Une maison de cinq étages en construction s’est écroulée dimanche après-midi dans la commune d’Ibanda, à Bukavu. Le bilan provisoire varie selon les sources, entre au moins cinq et près de sept morts.",
+   "texte": [
+    "Le drame s’est produit sur l’avenue Tanganyika, dans le quartier Nyalukemba, rapporte Actualite.cd. Selon des sources locales, une quinzaine d’ouvriers, le propriétaire et ses cinq enfants se trouvaient sur le chantier au moment de l’effondrement.",
+    "Parmi les victimes figurent des enfants du propriétaire et des ouvriers. Une source sur place évoque près de sept morts et un blessé, le propriétaire lui-même. Des témoins expliquent que des jeunes étaient venus couler une dalle.",
+    "La cause de l’effondrement n’est pas encore connue et aucune autorité ne s’était exprimée dimanche soir. Les recherches se poursuivaient dans les décombres."
+   ],
+   "lieu": "Bukavu (Sud-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/bukavu-des-morts-et-blesses-dans-lecroulement-dune-maison-en-construction-nguba"
+    }
+   ]
+  },
+  {
+   "id": "monusco-renouvellement-mandat",
+   "rub": "rdc",
+   "kicker": "Diplomatie · ONU",
+   "titre": "MONUSCO : à une semaine de l’échéance, Kinshasa plaide pour le renouvellement",
+   "chapo": "Le mandat de la mission de l’ONU expire le 20 décembre. Le groupe africain du Conseil de sécurité, dont la RDC, demande plus de souplesse opérationnelle, tandis que le FRN de Joseph Kabila réclame son départ.",
+   "texte": [
+    "Lors d’une séance du Conseil de sécurité le 9 décembre, la RDC, le Liberia et la Somalie (groupe dit A3) ont demandé que la MONUSCO puisse mener des déploiements ciblés, avec l’accord de Kinshasa, dans des zones sans présence permanente de l’État. Ils veulent aussi un rôle renforcé dans la surveillance du cessez-le-feu, y compris au Sud-Kivu, et dans l’application du protocole sur les FDLR.",
+    "Le groupe s’inquiète par ailleurs de la crise de liquidités des Nations unies et appelle les États à payer leurs contributions en totalité et à temps.",
+    "En face, le Front pour la refondation de la nation (FRN), mouvement dirigé par Joseph Kabila et que Kinshasa dit soutenu par le Rwanda, s’oppose à tout renouvellement et juge le bilan de la mission négatif après plus de vingt ans de présence. La décision du Conseil est attendue avant le 20 décembre."
+   ],
+   "lieu": "New York / Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/renouvellement-du-mandat-de-la-monusco-la3-plaide-pour-une-flexibilite-operationnelle-et"
+    }
+   ]
+  },
+  {
+   "id": "walikale-colline-machumbi",
+   "rub": "rdc",
+   "kicker": "Sécurité · Nord-Kivu",
+   "titre": "Walikale : le FRN s’empare de la colline Machumbi après des combats",
+   "chapo": "Après plusieurs heures d’affrontements samedi avec les wazalendo, les rebelles du FRN contrôlent désormais cette colline du territoire de Walikale, selon des sources coutumières locales.",
+   "texte": [
+    "Les combats ont éclaté le 12 décembre lorsque des patrouilles des deux camps se sont croisées sur la colline Machumbi, à la limite des groupements Luberike et Waloa Yungu. Des tirs d’armes lourdes et légères ont été entendus pendant des heures, rapporte Actualite.cd.",
+    "La colline, jusque-là tenue par les wazalendo, a changé de mains à plusieurs reprises en octobre et novembre. Selon des sources locales, le FRN chercherait à avancer vers Waloa Yungu. Aucun bilan humain n’était disponible et aucune des parties ne s’était exprimée."
+   ],
+   "lieu": "Walikale (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/walikale-le-frn-prend-le-controle-de-la-colline-machumbi-apres-des-affrontements-avec"
+    }
+   ]
+  },
+  {
+   "id": "plan-humanitaire-financement",
+   "rub": "rdc",
+   "kicker": "Humanitaire",
+   "titre": "Aide humanitaire : le plan 2026 financé à 53 %, 18,5 millions de personnes dans le besoin",
+   "chapo": "Le financement du plan de réponse humanitaire n’a progressé que de 2,5 points en trois mois, a indiqué le chef de la MONUSCO, James Swan, devant le Conseil de sécurité.",
+   "texte": [
+    "Le plan était financé à 50,5 % fin septembre et atteint 53 % en décembre. Selon James Swan, 18,5 millions de personnes ont aujourd’hui besoin d’assistance en RDC, contre environ 15 millions au lancement de l’appel en janvier, et le plan permet d’en aider 8,1 millions.",
+    "L’appel lancé le 28 janvier à Kinshasa portait sur 1,4 milliard de dollars. Révisé en juillet par OCHA pour intégrer la riposte à Ebola, dont l’Ituri est l’épicentre, il chiffre désormais les besoins à 2,13 milliards de dollars pour 10,8 millions de bénéficiaires visés.",
+    "L’accès humanitaire reste difficile à Minembwe, dans la Ruzizi, à Shabunda et à Walikale, selon le compte rendu d’Actualite.cd."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/rdc-le-financement-du-plan-humanitaire-2026-passe-de-505-en-septembre-53-en-decembre"
+    }
+   ]
+  },
+  {
+   "id": "arsp-moratoire-controles",
+   "rub": "economie",
+   "kicker": "Entreprises · Fiscalité",
+   "titre": "Fin d’année : l’ARSP suspend ses contrôles dans les entreprises jusqu’au 23 janvier",
+   "chapo": "L’Autorité de régulation de la sous-traitance applique le moratoire décidé par la Première ministre Judith Suminwa, qui interdit aux services de l’État de contrôler les entreprises pendant les fêtes.",
+   "texte": [
+    "Le moratoire court du 7 décembre 2026 au 23 janvier 2027. L’ARSP suspend ainsi, sur tout le territoire, ses missions de vérification du respect de la loi de juin 2026 sur la sous-traitance dans le secteur privé. Les contrôles doivent reprendre le 1er février pour clôturer les dossiers en cours.",
+    "La pause ne vaut pas amnistie : les entreprises notifiées après les contrôles de juillet, et sommées de présenter un plan correctif, restent tenues de le transmettre dans un délai de 30 jours, sous peine de sanctions."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/index.php/2026/12/13/larsp-suspend-ses-missions-de-controle-dans-les-entreprises-jusquau-23-janvier-2027"
+    }
+   ]
+  },
+  {
+   "id": "rdc-usa-minerais-competences",
+   "rub": "economie",
+   "kicker": "Mines · Partenariat",
+   "titre": "Minerais RDC–États-Unis : un analyste propose de mesurer les compétences congolaises",
+   "chapo": "Un an après l’accord de partenariat stratégique entre Kinshasa et Washington, une analyse publiée par l’Atlantic Council suggère de juger le partenariat sur la capacité des Congolais à faire tourner eux-mêmes les installations.",
+   "texte": [
+    "L’auteur, Teddy Roux, associé du cabinet Entrepreneurial Solutions Partners, estime que les indicateurs habituels (investissements, production, exportations, formations) ne disent pas si les équipes congolaises peuvent exploiter et entretenir seules des équipements complexes.",
+    "Il propose trois indicateurs publiés tous les six mois : les compétences démontrées des travailleurs congolais, la part de la maintenance spécialisée réalisée par des équipes locales, et le volume des contrats techniques confiés à des entreprises congolaises, avec un audit indépendant annuel.",
+    "Il cite l’étude de préfaisabilité d’une raffinerie financée par l’agence américaine USTDA avec l’entreprise congolaise Buenassa comme premier cas d’application, dans un contexte de concurrence avec la Chine pour les minerais critiques."
+   ],
+   "lieu": "Kinshasa / Washington",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/rdc-etats-unis-securiser-les-minerais-ne-suffit-pas-le-partenariat-doit-aussi-developper"
+    }
+   ]
+  },
+  {
+   "id": "mazembe-saint-luc-likasi",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Ligue 1 : entré en jeu, Patient Mwamba offre la victoire à Mazembe à Likasi",
+   "chapo": "Le TP Mazembe a battu l’AS Saint-Luc de Kananga (1-2) dimanche au stade Panda de Likasi, grâce à un but de son remplaçant Patient Mwamba.",
+   "texte": [
+    "Ndongala a ouvert le score de la tête sur un corner, avant que Mutombo n’égalise pour Saint-Luc à la 45e minute. En seconde période, Patient Mwamba, servi par Mika Michée, a donné l’avantage définitif aux Corbeaux.",
+    "Mazembe compte désormais 12 points en six matchs, avec quatre rencontres de retard. Saint-Luc reste bloqué à 11 points après dix journées."
+   ],
+   "lieu": "Likasi (Haut-Katanga)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/ligue-1-patient-mwamba-delivre-mazembe-face-saint-luc-likasi"
+    }
+   ]
+  },
+  {
+   "id": "wbla-cnss-caire",
+   "rub": "sports",
+   "kicker": "Basketball · WBLA",
+   "titre": "Basket féminin : battu par Al Ahly, le BC CNSS joue sa qualification mardi au Caire",
+   "chapo": "Le club congolais a perdu 93-64 contre les Égyptiennes d’Al Ahly lors de la première journée de la Women’s Basketball League Africa. Il affronte la FBA de Côte d’Ivoire mardi.",
+   "texte": [
+    "Engagé dans le groupe A de la WBLA 2026, disputé au Caire, le BC CNSS a été largement dominé en ouverture. Son entraîneur, Raven Mwimba, dit avoir analysé ce qui n’a pas fonctionné et promet une équipe combative.",
+    "Le match du mardi 15 décembre contre la Friend’s Basketball Association (FBA) sera décisif pour l’accès aux quarts de finale."
+   ],
+   "lieu": "Le Caire (Égypte)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/basketballwbla-vu-ce-qui-na-pas-marche-lors-de-notre-premier-match-et-va-se-battre"
+    }
+   ]
+  },
+  {
+   "id": "rumba-bilan-2026-europe",
+   "rub": "culture",
+   "kicker": "Musique · Rumba",
+   "titre": "Bilan 2026 : la rumba congolaise a rempli les grandes salles d’Europe",
+   "chapo": "De Paris à Bruxelles, les stars congolaises ont enchaîné les grandes scènes cette année, selon un bilan relayé par l’ACP à partir d’une analyse de l’écrivain Alain Mabanckou.",
+   "texte": [
+    "Ferré Gola a ouvert le bal à l’Accor Arena de Paris en avril, suivi de Zaïko Langa Langa au Zénith. Fally Ipupa a fêté ses 20 ans de carrière solo au Stade de France les 2 et 3 mai, devant 110 000 à 130 000 spectateurs par soir selon l’article.",
+    "À Bruxelles, Werrason s’est produit à Forest National en juillet et Koffi Olomidé a célébré ses 70 ans au stade Roi Baudouin, avec des chiffres de fréquentation qui varient selon les médias. JB Mpiana a joué à guichets fermés à l’Accor Arena le 14 novembre et annonce Paris La Défense Arena pour décembre 2027.",
+    "L’ACP souligne aussi le passage du chanteur de gospel Moïse Mbiye à l’Accor Arena en novembre, devant environ 20 000 personnes."
+   ],
+   "lieu": "Paris / Bruxelles",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/culture/bilan-2026-la-rumba-congolaise-au-controle-des-salles-mythiques-deurope/"
+    }
+   ]
+  },
+  {
+   "id": "cedeao-aes-abuja",
+   "rub": "inter",
+   "kicker": "Afrique de l’Ouest · Nigeria",
+   "titre": "Sommet d’Abuja : la CEDEAO poursuit les négociations avec l’AES",
+   "chapo": "Réunis dimanche à Abuja, les chefs d’État de la CEDEAO ont approuvé la poursuite des discussions avec le Mali, le Burkina Faso et le Niger, et prolongé jusqu’en juin le mandat de leur négociateur.",
+   "texte": [
+    "Les pourparlers ne visent plus un retour des trois pays sahéliens, sortis de l’organisation en janvier 2025, mais l’organisation de relations de voisinage et la préservation de l’intégration économique, selon l’AFP citée par Punch. Une nouvelle série de discussions est attendue au premier trimestre 2027.",
+    "Le vice-président nigérian Kashim Shettima a reconnu la persistance de divergences politiques et institutionnelles. Le sommet, présidé par le Sénégalais Bassirou Diomaye Faye, a aussi évoqué la Guinée-Bissau, où les élections ont été reportées à 2028."
+   ],
+   "lieu": "Abuja (Nigeria)",
+   "sources": [
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/la-cedeao-approuve-des-negociations-avec-l-alliance-des-etats-du-sahel"
+    }
+   ]
+  },
+  {
+   "id": "seisme-gansu-chine",
+   "rub": "inter",
+   "kicker": "Monde · Chine",
+   "titre": "Chine : un séisme de magnitude 5,8 fait des dizaines de morts dans le Gansu",
+   "chapo": "La secousse a frappé lundi à l’aube le district de Huining, dans le nord-ouest du pays. Les bilans publiés varient : au moins 37 ou 39 morts selon les versions, et 88 blessés.",
+   "texte": [
+    "Le tremblement de terre s’est produit à 5 h 13, heure de Pékin, à 10 km de profondeur, selon le Centre chinois des réseaux sismiques cité par l’agence Chine nouvelle.",
+    "Des maisons se sont effondrées et des habitants ont été piégés. Des éboulements ont coupé des routes rurales que les secours tentaient de rouvrir, d’après les médias d’État relayés par Al Jazeera."
+   ],
+   "lieu": "Gansu (Chine)",
+   "sources": [
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/un-seisme-dans-le-nord-ouest-chinois-fait-au-moins-39-morts"
+    }
+   ]
+  },
+  {
+   "id": "soudan-faim-aigue",
+   "rub": "inter",
+   "kicker": "Humanitaire · Soudan",
+   "titre": "Soudan : 19,5 millions de personnes en insécurité alimentaire aiguë",
+   "chapo": "Selon le Programme alimentaire mondial, environ 41 % de la population soudanaise souffre de faim aiguë, dont 5 millions de personnes en situation d’urgence.",
+   "texte": [
+    "Le PAM annonce devoir suspendre jusqu’à fin 2026 son aide d’urgence à 900 000 personnes, faute de moyens, et la plupart des familles encore aidées reçoivent moins de la moitié de leurs besoins minimaux.",
+    "Le risque de famine est signalé au Darfour et au Kordofan, où combats et restrictions de mouvement bloquent l’accès à la nourriture. Le pays compte environ 8,6 millions de déplacés internes."
+   ],
+   "lieu": "Soudan",
+   "sources": [
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/au-soudan-19-5-millions-de-personnes-souffrent-de-faim-aigue"
+    }
+   ]
+  },
+  {
+   "id": "mozambique-rovuma-lng",
+   "rub": "inter",
+   "kicker": "Économie · Mozambique",
+   "titre": "Mozambique : ExxonMobil s’apprêterait à valider 30 milliards de dollars pour Rovuma LNG",
+   "chapo": "Selon le Financial Times, cité par Reuters, le groupe américain pourrait approuver dans les prochaines semaines son grand projet gazier du Cabo Delgado. Aucune décision n’est encore officielle.",
+   "texte": [
+    "Le projet de gaz naturel liquéfié Rovuma LNG représenterait environ 30 milliards de dollars. ExxonMobil, qui a porté sa participation de 25 % à 50 % en novembre après un échange d’actifs avec Eni, vise une décision finale d’investissement avant la fin de l’année et un démarrage commercial en 2031.",
+    "D’après le quotidien britannique, le groupe accélère ses projets après les attaques de mars 2026 contre le complexe qatari de Ras Laffan, qui auraient retiré près d’un cinquième de la capacité mondiale de liquéfaction."
+   ],
+   "lieu": "Cabo Delgado (Mozambique)",
+   "sources": [
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/exxonmobil-approuverait-sous-peu-30-milliards-de-dollars-pour-rovuma-lng"
+    }
+   ]
+  },
+  {
+   "id": "refugies-burundi-dialogue",
+   "rub": "inter",
+   "kicker": "Diaspora · Burundi",
+   "titre": "Réfugiés congolais au Burundi : un appel pour être entendus au Dialogue national",
+   "chapo": "Depuis le site de Musenyi, un réfugié congolais demande au comité d’organisation du Dialogue national d’associer les exilés aux discussions.",
+   "texte": [
+    "Dans une lettre datée du 5 décembre, le journaliste Jérôme Byamungu Migayo s’adresse au professeur Florentin Mokonda Bonza, coordonnateur du comité. Il propose la désignation d’un représentant des réfugiés ou une consultation à distance avec ceux de Musenyi.",
+    "Il précise ne pas vouloir parler au nom de tous et plaide pour des consultations entre communautés : « Chaque communauté doit parler pour elle-même. » Il se dit prêt à témoigner ou à participer à des échanges en ligne."
+   ],
+   "lieu": "Musenyi (Burundi)",
+   "sources": [
+    {
+     "nom": "MediaCongo",
+     "url": "https://www.mediacongo.net/article-actualite-170347_dialogue_national_quid_de_la_participation_des_refugies_en_exil_au_burundi.html"
+    }
+   ]
+  }
+ ]
+}
