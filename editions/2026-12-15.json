@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-15",
+ "maj": "2026-12-15T06:06:44+01:00",
+ "une": "etat-nation-rwanda-kabila",
+ "chiffre": {
+  "valeur": "806",
+  "texte": "personnes rapatriées vers le Rwanda depuis décembre 2025, dont 218 combattants FDLR, selon le président.",
+  "article": "etat-nation-rwanda-kabila"
+ },
+ "langues": {
+  "ln": "Na Palais du Peuple, liboso ya ba député mpe ba sénateur, Mokonzi Félix Tshisekedi alobi ete basoda ya Rwanda bazali kaka na mabele ya Congo mpe asengi bálongwa noki. Alobeli mpe Joseph Kabila, oyo azali sikoyo mokambi ya etuluku ya batomboki FRN.",
+  "sw": "Mbele ya Bunge lililokutana katika Kongamano kwenye Palais du Peuple, Rais Félix Tshisekedi alisema wanajeshi wa Rwanda bado wako katika ardhi ya Kongo na akadai waondoke mara moja. Pia alimlenga Joseph Kabila, ambaye sasa anaongoza muungano wa waasi wa FRN."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du mardi 15 décembre 2026\n\n🔨 À la une : État de la Nation : Tshisekedi exige le retrait des troupes rwandaises\n• Budget 2027 : le Sénat ordonne de bloquer les dépenses sans crédits\n• Cinéma : « Rumba Royale » portera les couleurs de la RDC aux Oscars 2027\n• Sénégal : le député Cheikh Bara Ndiaye libéré, les poursuites suspendues\n• Vrai ou faux : Tshisekedi n’était pas à Uvira, la vidéo vient de Lubumbashi\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "uvira-tshisekedi-video-lubumbashi",
+   "verdict": "faux",
+   "affirmation": "Félix Tshisekedi se serait rendu à Uvira le 1er décembre pour remonter le moral des FARDC, vidéo de son cortège à l’appui.",
+   "explication": [
+    "Selon Balobaki Check, la vidéo de 49 secondes a été tournée à Lubumbashi, et non à Uvira.",
+    "Le maire d’Uvira et le président de la société civile locale ont démenti toute visite. Le 1er décembre, le président se trouvait à Kinshasa.",
+    "Verdict de Balobaki Check : l’information est fausse."
+   ],
+   "ou": "X (Twitter)",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/le-maire-duvira-dement-larrivee-de-felix-tshisekedi-dans-cette-ville-de-lest-de-la-rdc/"
+    }
+   ]
+  },
+  {
+   "id": "makala-inondation-image-ia",
+   "verdict": "faux",
+   "affirmation": "Une inondation aurait fait 200 morts dans la commune de Makala, à Kinshasa, selon une image partagée en ligne.",
+   "explication": [
+    "Le service de vérification de l’ACP indique que l’image a été générée par intelligence artificielle ; la publication porte d’ailleurs la mention « Contenu IA ».",
+    "Aucune source officielle ni aucun média fiable n’a signalé une telle inondation.",
+    "Verdict de l’ACP : faux."
+   ],
+   "ou": "Facebook",
+   "sources": [
+    {
+     "nom": "ACP (debunkage)",
+     "url": "https://acp.cd/debunkage/faux-aucune-inondation-na-fait-200-morts-a-makala-dans-la-ville-de-kinshasa/"
+    }
+   ]
+  },
+  {
+   "id": "marche-central-kinshasa-video-brazzaville",
+   "verdict": "faux",
+   "affirmation": "Une vidéo montrerait le Marché central de Kinshasa (Zando) couvert de saletés au lendemain de son inauguration.",
+   "explication": [
+    "L’ACP a établi que les images montrent un marché de Brazzaville, en République du Congo, et non Kinshasa.",
+    "Aucune communication officielle ne confirme que le Marché central de Kinshasa a déjà été inauguré.",
+    "Verdict de l’ACP : faux."
+   ],
+   "ou": "Facebook",
+   "sources": [
+    {
+     "nom": "ACP (debunkage)",
+     "url": "https://acp.cd/debunkage/faux-le-marche-central-de-kinshasa-nest-pas-encore-inaugure/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "etat-nation-rwanda-kabila",
+   "rub": "rdc",
+   "kicker": "Politique · Kinshasa",
+   "titre": "État de la Nation : Tshisekedi exige le retrait des troupes rwandaises",
+   "chapo": "Devant le Parlement réuni en Congrès, lundi au Palais du Peuple, Félix Tshisekedi a affirmé que des soldats rwandais restent présents sur le sol congolais et a réclamé leur départ immédiat. Il a aussi visé Joseph Kabila, qui dirige désormais la coalition rebelle FRN.",
+   "texte": [
+    "Le chef de l’État a consacré une large part de son discours annuel sur l’état de la Nation à la situation dans l’Est. S’appuyant sur les conclusions des experts de l’ONU, il a accusé le Rwanda de maintenir des troupes en RDC, contrairement à l’accord du 27 juin 2025 endossé à Washington en décembre 2025, et a demandé l’application intégrale de la résolution 2773 du Conseil de sécurité, rapportent le Journal de Kinshasa et Omerta Média. Kigali conteste régulièrement ces accusations.",
+    "Félix Tshisekedi a indiqué que 806 personnes ont été rapatriées vers le Rwanda depuis décembre 2025 : 218 combattants FDLR, 153 membres d’autres groupes armés et 435 dépendants. Il a rappelé qu’un plan de désarmement a été validé le 10 novembre, tout en affirmant que cinq des six zones où se trouveraient les FDLR sont contrôlées par des forces rwandaises ou leurs alliés.",
+    "Le président s’en est pris à l’ancien chef de l’État Joseph Kabila, qui a pris la tête du Front pour la refondation de la nation (FRN), coalition qui inclut le M23. Selon le Journal de Kinshasa, il a prévenu que les responsables de cette rébellion devront répondre de leurs actes devant la justice, tout en tendant la main à ceux qui déposent les armes. Le FRN n’avait pas réagi dans les sources consultées.",
+    "Sur le plan politique, il a défendu la loi référendaire promulguée le 9 novembre et fixé les limites du dialogue national annoncé en août : pas de partage du pouvoir, respect de l’ordre constitutionnel et pas d’amnistie pour les crimes graves. Aucune réaction de l’opposition n’était encore publiée dans les médias consultés lundi soir."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Journal de Kinshasa",
+     "url": "https://www.journaldekinshasa.com/felix-tshisekedi-trace-ses-priorites-securitaires-et-politiques-sur-letat-de-la-nation/"
+    },
+    {
+     "nom": "Omerta Média",
+     "url": "https://www.omertamedia.fr/rdc-tshisekedi-etat-nation-rwanda-kabila/"
+    },
+    {
+     "nom": "Infos-Express",
+     "url": "https://www.infos-express.com/etat-de-la-nation-f-tshisekedi-reaffirme-la-determination-de-la-rdc-a-defendre-son-territoire-et-exige-le-retrait-des-troupes-rwandaises/"
+    }
+   ]
+  },
+  {
+   "id": "etat-nation-cinq-priorites",
+   "rub": "rdc",
+   "kicker": "Politique · Kinshasa",
+   "titre": "Cinq priorités pour 2027-2028 : la feuille de route fixée par le président",
+   "chapo": "Dans le même discours, Félix Tshisekedi a présenté 2027 et 2028 comme des années d’accélération et a demandé au gouvernement un calendrier des réformes d’ici fin mars 2027.",
+   "texte": [
+    "Selon l’Agence congolaise de presse (ACP), le président a énuméré cinq priorités : la paix, la sécurité et le retour volontaire des déplacés ; la transformation de l’économie et l’emploi ; l’achèvement des grands chantiers d’ici 2028 ; les acquis sociaux et le capital humain ; enfin la performance de l’État, la discipline budgétaire et la lutte contre la corruption.",
+    "Il a chargé la Première ministre de lui soumettre, avant la fin du premier trimestre 2027, un calendrier consolidé des réformes et des projets prioritaires des deux prochaines années.",
+    "D’après le Journal de Kinshasa, le produit de la première émission d’obligations souveraines du pays doit financer cinq projets : la modernisation de la RN4, l’achèvement du barrage de Katende, une voie express entre l’aéroport de N’djili et le centre de Kinshasa, ainsi que la modernisation des aéroports de N’djili et de Luano. Le montant de l’émission n’était pas précisé."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/nation/rdc-president-tshisekedi-reaffirme-son-engagement-a-poursuivre-la-construction-des-infrastructures-universitaires/"
+    },
+    {
+     "nom": "Journal de Kinshasa",
+     "url": "https://www.journaldekinshasa.com/felix-tshisekedi-trace-ses-priorites-securitaires-et-politiques-sur-letat-de-la-nation/"
+    }
+   ]
+  },
+  {
+   "id": "kitona-muyaya-site-transit",
+   "rub": "rdc",
+   "kicker": "Sécurité · Kongo-Central",
+   "titre": "FDLR à Kitona : le gouvernement parle d’un simple site de transit",
+   "chapo": "Interrogé sur les inquiétudes exprimées au Kongo-Central, le porte-parole du gouvernement Patrick Muyaya assure que le site de Kitona n’accueillera pas de base permanente pour les ex-combattants FDLR.",
+   "texte": [
+    "Lors d’un point de presse lundi, Patrick Muyaya a présenté Kitona comme un centre de transit d’une capacité estimée entre 1 000 et 1 500 places, rapporte Actualite.cd. Il a expliqué que le choix du site avait été fait « au niveau stratégique ».",
+    "Le ministre a affirmé que les préoccupations sécuritaires des habitants sont prises en compte, promis des précisions dans les prochains jours et mis en garde contre toute manipulation ou exagération.",
+    "Le plan annoncé le 8 décembre avec la MONUSCO prévoit le désarmement et le cantonnement des FDLR, puis leur rapatriement au Rwanda ou leur réinstallation dans un pays tiers. Le Rwanda juge ce processus non conforme à l’accord de Washington."
+   ],
+   "lieu": "Kitona (Kongo-Central)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/inquietudes-sur-le-cantonnement-des-fdlr-kitona-une-decision-prise-au-niveau-strategique"
+    }
+   ]
+  },
+  {
+   "id": "haut-uele-adf-alerte-elus",
+   "rub": "rdc",
+   "kicker": "Sécurité · Haut-Uélé",
+   "titre": "Haut-Uélé : les élus alertent sur la progression des ADF à Wamba, Watsa et Rungu",
+   "chapo": "Les députés nationaux et sénateurs du Haut-Uélé ont lu à l’Assemblée nationale une déclaration sur l’aggravation des attaques des rebelles ADF dans trois territoires de la province.",
+   "texte": [
+    "Lue par le député Jean-Pierre Kezamudru, la déclaration rappelle que la première incursion des ADF remonte à mai, dans la chefferie d’Andobi, en territoire de Watsa. Depuis, les attaques ont fait des morts, des enlèvements et provoqué des déplacements massifs, selon Actualite.cd.",
+    "Les élus craignent des effets sur la riposte contre Ebola, sur l’année scolaire de milliers d’élèves, sur la sécurité alimentaire et sur l’économie locale.",
+    "Ils demandent au ministre de la Défense de neutraliser rapidement les ADF, l’envoi d’un chef d’état-major adjoint à Isiro, un meilleur partage du renseignement pour obtenir la libération des otages et une aide aux déplacés."
+   ],
+   "lieu": "Haut-Uélé",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/haut-uele-les-deputes-nationaux-et-senateurs-alertent-sur-laggravation-de-la-menace-des"
+    }
+   ]
+  },
+  {
+   "id": "matadi-kibala-maisons-sinistres",
+   "rub": "rdc",
+   "kicker": "Société · Kinshasa",
+   "titre": "Sinistrés de Matadi-Kibala : 4 maisons achevées sur les 1 000 promises",
+   "chapo": "Quatre ans après les inondations de décembre 2022, seules quatre maisons du programme destiné aux sinistrés sont terminées, et la facture pourrait atteindre 94,242 millions de dollars.",
+   "texte": [
+    "Répondant à une question orale du député Lambert Osango Nsenga, le ministre de l’Urbanisme et de l’Habitat, Alexis Gisaro, a détaillé l’avancement du chantier confié à la société turque Milvest à Vunda Mukilango (Mont-Ngafula) : 476 fondations posées, 312 maisons élevées et 4 achevées, rapporte Actualite.cd.",
+    "Le coût, d’abord estimé à 43,155 millions de dollars puis porté à 57,48 millions, devrait atteindre 94,242 millions. Le ministre explique cette hausse par des travaux supplémentaires de terrassement et d’accès.",
+    "Sur place, le média a constaté un chantier à l’arrêt depuis des mois. De nombreux sinistrés vivent toujours dans des églises et des écoles. Le député a proposé une visite parlementaire du site."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/dossier-des-1-000-maisons-des-sinistres-de-matadi-kibala-seules-quatre-achevees-le-cout"
+    }
+   ]
+  },
+  {
+   "id": "kasai-cholera-dekese",
+   "rub": "rdc",
+   "kicker": "Santé · Kasaï",
+   "titre": "Kasaï : le choléra fait 12 morts sur 62 cas dans le territoire de Dekese",
+   "chapo": "Les analyses de l’INRB ont confirmé une épidémie de choléra dans trois villages situés à la limite entre Dekese et le Sankuru.",
+   "texte": [
+    "Les villages touchés sont Benga, Longa et Ndjongo Port, selon Actualite.cd, qui fait état de 62 cas et 12 décès.",
+    "L’administrateur du territoire, Patrick Basa, a confirmé l’épidémie. Le conseil de sécurité local a été réuni, des équipes sont mobilisées et des campagnes de sensibilisation ont commencé. Il demande davantage d’appui aux autorités."
+   ],
+   "lieu": "Dekese (Kasaï)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/kasai-douze-deces-enregistres-sur-62-cas-de-cholera-dans-le-territoire-de-dekese"
+    }
+   ]
+  },
+  {
+   "id": "senat-budget-2027-depenses",
+   "rub": "economie",
+   "kicker": "Finances publiques",
+   "titre": "Budget 2027 : le Sénat ordonne de bloquer les dépenses sans crédits",
+   "chapo": "Le Sénat demande au gouvernement de refuser toute dépense qui dépasse les crédits disponibles et de rendre compte au Parlement chaque trimestre.",
+   "texte": [
+    "La recommandation figure dans le rapport de la commission Économie et finances, présenté par la sénatrice Vicky Katumwa, rapporte l’ACP. Le rapport relève que la masse salariale avoisine 1,4 milliard de dollars par mois, pour des recettes propres d’environ 1 milliard.",
+    "Les sénateurs demandent aussi la suppression de plus de 400 taxes parafiscales et la traçabilité de 22 millions de dollars de crédits carbone. Ils notent que la prévision de 524 milliards de francs congolais pour l’impôt sur les superprofits miniers est inférieure aux 624,9 milliards déjà perçus à fin juin 2026.",
+    "Le Sénat recommande une loi de finances rectificative dès la session de mars 2027. Le budget ayant été voté en termes différents par les deux chambres, une commission mixte paritaire a été mise en place."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/nation/budget-2027-le-senat-ordonne-le-blocage-des-depenses-depassant-les-credits-disponibles/"
+    }
+   ]
+  },
+  {
+   "id": "luiza-suspension-miniere",
+   "rub": "economie",
+   "kicker": "Mines · Kasaï-Central",
+   "titre": "Kasaï-Central : toutes les activités minières suspendues à Luiza",
+   "chapo": "Le gouverneur Joseph-Moïse Kambulu a suspendu jusqu’à nouvel ordre l’exploitation minière dans le territoire de Luiza, invoquant le désordre et l’insécurité dans le secteur.",
+   "texte": [
+    "La mesure a été prise par un arrêté provincial signé le 20 novembre à Kananga, dont le cabinet du gouverneur a confirmé l’authenticité, selon Actualite.cd.",
+    "Une commission interinstitutionnelle doit évaluer le secteur. Les ministres provinciaux de l’Intérieur, de la Sécurité et des Mines sont chargés de faire appliquer la décision, motivée par une exploitation jugée anarchique, des conflits et des préoccupations sur les droits des communautés."
+   ],
+   "lieu": "Luiza (Kasaï-Central)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/13/kasai-central-joseph-moise-kambulu-suspend-toutes-les-activites-minieres-luiza"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-programme-semaine",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : huit matchs cette semaine, Lupopo défend sa place de leader",
+   "chapo": "La Ligue 1 congolaise reprend ce mardi avec trois rencontres. Le leader Saint Eloi Lupopo reçoit Saint-Luc jeudi au stade de la Victoire de Lubumbashi.",
+   "texte": [
+    "Mardi, Simba affronte Blessing à 12 h (heure de Kinshasa), puis Butras reçoit AS New Soger et CS Manika, 2e, accueille Lubumbashi Sport à 14 h, selon le calendrier publié par Sport News Africa.",
+    "Mercredi, Maniema Union joue contre Rangers et le TP Mazembe, 5e, reçoit Malole. Jeudi, Don Bosco affronte Sanga Balende, 3e, Lupopo reçoit Saint-Luc et New Jack se mesure à l’AS Vita Club."
+   ],
+   "lieu": "RDC",
+   "sources": [
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-de-la-semaine-15-17-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "leopards-etranger-tshibwabwa-ongenda",
+   "rub": "sports",
+   "kicker": "Football · Congolais de l’étranger",
+   "titre": "Congolais de l’étranger : Tshibwabwa sauve Al Salmiya, Ongenda marque en Roumanie",
+   "chapo": "Deux joueurs congolais ont trouvé le chemin des filets ce week-end : Trésor Tshibwabwa au Koweït et Hervin Ongenda en Roumanie.",
+   "texte": [
+    "Au Koweït, le défenseur central Trésor Tshibwabwa, passé par Saint Eloi Lupopo, a égalisé dans le temps additionnel pour Al Salmiya face à Al Qadisiya (1-1), lors de la 11e journée. C’est son troisième but de la saison, rapporte Actualite.cd.",
+    "En Roumanie, Hervin Ongenda a inscrit le seul but de Botosani à la 28e minute, mais son équipe s’est inclinée 2-1 sur le terrain de Corvinul lors de la 19e journée. Botosani est 14e avec 16 points."
+   ],
+   "lieu": "Koweït, Roumanie",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/d1-koweit-tresor-tshibwabwa-sauve-al-salmiya-avec-son-3eme-de-la-saison"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/d1-roumanie-un-2eme-pour-hervin-ongenda-avec-botosani-malgre-le-revers-devant-corvinul"
+    }
+   ]
+  },
+  {
+   "id": "cinema-rumba-royale-oscars",
+   "rub": "culture",
+   "kicker": "Cinéma",
+   "titre": "Cinéma : « Rumba Royale » portera les couleurs de la RDC aux Oscars 2027",
+   "chapo": "Dans son discours sur l’état de la Nation, Félix Tshisekedi a salué la sélection du film « Rumba Royale » pour les Oscars et la mise en place du Centre national du cinéma congolais.",
+   "texte": [
+    "Selon l’ACP, ce thriller historique situé à Léopoldville en 1959, à la veille de l’indépendance, est coréalisé par Yohane Dean Lengol et Hamed Mobasser, avec Fally Ipupa dans le rôle principal. Il a été retenu par la commission nationale du film pour la catégorie du meilleur film international de la 99e cérémonie, prévue en mars 2027.",
+    "L’agence présente cette candidature comme la première du pays depuis « Macadam Tribu » de Zeka Laplaine en 1997. Le président a aussi demandé une réforme de la gestion des droits d’auteur, pour que les artistes congolais vivent mieux de leur travail. Le Centre national du cinéma congolais a été créé par décret en mars 2026."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/culture/discours-sur-letat-de-la-nation-un-nouvel-elan-pour-le-cinema-congolais/"
+    }
+   ]
+  },
+  {
+   "id": "burundi-kalinga-journaliste-libere",
+   "rub": "inter",
+   "kicker": "Médias · Burundi",
+   "titre": "Burundi : le journaliste congolais David Kalinga libéré, mais retenu à Bujumbura",
+   "chapo": "Arrêté le 21 novembre à son domicile de Bujumbura, le journaliste indépendant congolais a été relâché dimanche après plus de 20 jours de détention.",
+   "texte": [
+    "Les services de sécurité burundais lui reprochaient de supposés contacts avec des membres de la rébellion FRN, rapporte Actualite.cd. L’ONG Journaliste en danger (JED) dénonçait une détention sans inculpation, sans comparution devant un juge et sans avocat.",
+    "Son passeport et son matériel restent confisqués. Il n’est pas autorisé à quitter Bujumbura et doit rester à la disposition des services. Correspondant de plusieurs médias internationaux, il couvre la région des Grands Lacs."
+   ],
+   "lieu": "Bujumbura (Burundi)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/burundi-le-journaliste-congolais-david-kalinga-libere-apres-plus-de-20-jours-de"
+    }
+   ]
+  },
+  {
+   "id": "senegal-bara-ndiaye-libere",
+   "rub": "inter",
+   "kicker": "Politique · Sénégal",
+   "titre": "Sénégal : le député Cheikh Bara Ndiaye libéré, les poursuites suspendues",
+   "chapo": "Le parquet de Dakar a relâché lundi le député de Pastef, poursuivi pour diffamation et diffusion de fausses nouvelles, après une résolution de l’Assemblée nationale.",
+   "texte": [
+    "Cheikh Bara Ndiaye avait été arrêté le 11 décembre à l’aéroport Blaise-Diagne puis placé en garde à vue. L’Assemblée nationale a adopté le 13 décembre une résolution demandant la suspension des poursuites, en s’appuyant sur l’article 61 de la Constitution, selon Afreeque.",
+    "Le procureur Ibrahima Ndoye a ensuite suspendu les poursuites et ordonné sa libération. D’après son avocat, l’arrestation faisait suite à des plaintes de Cheikh Diba et de la chaîne SenTV."
+   ],
+   "lieu": "Dakar (Sénégal)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/le-parquet-libere-bara-ndiaye-et-suspend-ses-poursuites"
+    },
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612140237.html"
+    }
+   ]
+  },
+  {
+   "id": "tchad-arbitrage-savannah-exxon",
+   "rub": "inter",
+   "kicker": "Pétrole · Tchad",
+   "titre": "Tchad : N’Djamena revendique une victoire en arbitrage contre Savannah et ExxonMobil",
+   "chapo": "Le président Mahamat Idriss Déby Itno a annoncé lundi que la Cour internationale d’arbitrage de la CCI avait tranché en faveur du Tchad dans le litige pétrolier qui l’oppose à Savannah Energy et ExxonMobil.",
+   "texte": [
+    "Le différend remonte au rachat annoncé fin 2022 par le britannique Savannah des parts d’ExxonMobil dans les champs de Doba et dans l’oléoduc Tchad-Cameroun. Le Tchad avait nationalisé ces actifs en mars 2023, et Savannah réclamait plus d’un milliard de dollars de dommages, rapporte Impact.sn.",
+    "Le chef de l’État a parlé d’une décision historique. Les sentences complètes n’ont pas été publiées et les réactions des deux compagnies n’étaient pas encore connues."
+   ],
+   "lieu": "N’Djamena (Tchad)",
+   "sources": [
+    {
+     "nom": "Impact.sn",
+     "url": "https://www.impact.sn/Petrole-Ndjamena-revendique-une-victoire-historique-en-arbitrage-face-a-Savannah-Energy-et-ExxonMobil_a60249.html"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-atiku-attaque-port-harcourt",
+   "rub": "inter",
+   "kicker": "Élections · Nigeria",
+   "titre": "Nigeria : le camp Atiku dénonce des tirs, la police dit n’avoir aucune trace",
+   "chapo": "Le parti ADC affirme que le véhicule de l’opposant Atiku Abubakar a été visé par des hommes armés samedi à Port Harcourt. La police assure n’avoir reçu aucun signalement.",
+   "texte": [
+    "Selon l’ADC, des hommes armés de fusils AK-47 ont tiré sur la voiture du candidat pendant sa campagne dans l’État de Rivers, rapporte la revue de presse d’allAfrica. La police affirme ne disposer d’aucun élément ni rapport sur une telle attaque.",
+    "L’élection présidentielle nigériane est prévue le 16 janvier."
+   ],
+   "lieu": "Port Harcourt (Nigeria)",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612140237.html"
+    }
+   ]
+  },
+  {
+   "id": "burkina-proces-norbert-zongo",
+   "rub": "inter",
+   "kicker": "Justice · Burkina Faso",
+   "titre": "Burkina Faso : le procès de l’assassinat de Norbert Zongo attendu début 2027",
+   "chapo": "Vingt-huit ans après la découverte des corps du journaliste et de ses compagnons, le parquet de Ouagadougou annonce la fin de l’instruction.",
+   "texte": [
+    "Le procureur Bazié Bakouli Blaise a indiqué que la Cour de cassation a déclaré irrecevable, le 4 décembre, le pourvoi de Yaro Banagoulo et Wanga Christophe Kombacéré, selon la revue de presse d’allAfrica.",
+    "L’instruction étant close, le procès pourrait se tenir au cours du premier trimestre 2027."
+   ],
+   "lieu": "Ouagadougou (Burkina Faso)",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612140237.html"
+    }
+   ]
+  }
+ ]
+}
