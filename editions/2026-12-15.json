@@ -93,7 +93,13 @@
      "nom": "Infos-Express",
      "url": "https://www.infos-express.com/etat-de-la-nation-f-tshisekedi-reaffirme-la-determination-de-la-rdc-a-defendre-son-territoire-et-exige-le-retrait-des-troupes-rwandaises/"
     }
-   ]
+   ],
+   "photo": {
+    "src": "photos/wm-etat-nation-rwanda-kabila.jpg",
+    "legende": "Le drapeau de la République démocratique du Congo, adopté en 2006 (image d’illustration)",
+    "credit": "Image : Nightstallion / Wikimedia Commons, domaine public – https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
+    "lieu": "RDC"
+   }
   },
   {
    "id": "etat-nation-cinq-priorites",
@@ -135,7 +141,13 @@
      "nom": "Actualite.cd",
      "url": "https://actualite.cd/2026/12/14/inquietudes-sur-le-cantonnement-des-fdlr-kitona-une-decision-prise-au-niveau-strategique"
     }
-   ]
+   ],
+   "photo": {
+    "src": "photos/wm-kitona-muyaya-site-transit.jpg",
+    "legende": "Carte de la RDC situant la province du Kongo-Central (ex-Bas-Congo), en rouge (image d’illustration)",
+    "credit": "Image : Profoss, d’après Uwe Dedering / Wikimedia Commons, CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Bas-Congo_in_Democratic_Republic_of_the_Congo.svg",
+    "lieu": "Kongo-Central"
+   }
   },
   {
    "id": "haut-uele-adf-alerte-elus",
@@ -344,7 +356,13 @@
      "nom": "Impact.sn",
      "url": "https://www.impact.sn/Petrole-Ndjamena-revendique-une-victoire-historique-en-arbitrage-face-a-Savannah-Energy-et-ExxonMobil_a60249.html"
     }
-   ]
+   ],
+   "photo": {
+    "src": "photos/wm-tchad-arbitrage-savannah-exxon.jpg",
+    "legende": "Vue de N’Djamena sous un ciel d’orage, en 2014 (image d’illustration)",
+    "credit": "Image : Ken Doerr / Wikimedia Commons, CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg",
+    "lieu": "N’Djamena (Tchad)"
+   }
   },
   {
    "id": "nigeria-atiku-attaque-port-harcourt",
