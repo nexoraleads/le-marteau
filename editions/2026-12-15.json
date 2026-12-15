@@ -65,7 +65,14 @@
    ]
   }
  ],
- "photos": [],
+ "photos": [
+  {
+   "src": "photos/yn-etat-nation-parlementaires.jpg",
+   "legende": "Des sénateurs et des députés nationaux dans la salle du Congrès, au Palais du Peuple à Kinshasa, lors du discours sur l’état de la Nation, le 14 décembre 2026.",
+   "credit": "Photo : Yvon Ngalula / LE MARTEAU",
+   "lieu": "Palais du Peuple, Kinshasa"
+  }
+ ],
  "articles": [
   {
    "id": "etat-nation-rwanda-kabila",
@@ -95,10 +102,10 @@
     }
    ],
    "photo": {
-    "src": "photos/wm-etat-nation-rwanda-kabila.jpg",
-    "legende": "Le drapeau de la République démocratique du Congo, adopté en 2006 (image d’illustration)",
-    "credit": "Image : Nightstallion / Wikimedia Commons, domaine public – https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
-    "lieu": "RDC"
+    "src": "photos/yn-etat-nation-parlementaires.jpg",
+    "legende": "Des sénateurs et des députés nationaux dans la salle du Congrès, au Palais du Peuple à Kinshasa, lors du discours sur l’état de la Nation, le 14 décembre 2026.",
+    "credit": "Photo : Yvon Ngalula / LE MARTEAU",
+    "lieu": "Palais du Peuple, Kinshasa"
    }
   },
   {
