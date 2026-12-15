@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "maj": "2026-12-15T06:06:44+01:00",
+ "maj": "2026-12-15T13:32:07+01:00",
  "une": "etat-nation-rwanda-kabila",
  "chiffre": {
   "valeur": "806",
@@ -107,6 +107,38 @@
     "credit": "Photo : Yvon Ngalula / LE MARTEAU",
     "lieu": "Palais du Peuple, Kinshasa"
    }
+  },
+  {
+   "id": "belgique-perquisitions-famille-tshisekedi",
+   "rub": "rdc",
+   "kicker": "Justice · Belgique",
+   "titre": "Perquisitions en Belgique chez des proches de Tshisekedi : le parquet dément les montants",
+   "chapo": "Des médias belges affirment que près de 450 millions d’euros en espèces ont été découverts chez des membres de la famille du président congolais. Le parquet fédéral belge confirme des perquisitions le 14 octobre, mais dément ces montants.",
+   "texte": [
+    "Selon La DH et L’Avenir, qui citent notamment Jean-Pierre Muteba, ancien responsable de l’ITIE en RDC exilé au Kenya et présenté comme plaignant, au moins neuf résidences appartenant à des membres de la famille présidentielle ont été perquisitionnées le 14 octobre à Bruxelles et dans les deux Brabants. La Libre Belgique évoque près de 446 millions d’euros en espèces de plusieurs devises dans une villa d’Uccle, ainsi que de l’or, des diamants et des clés de voitures de luxe.",
+    "Interrogé mardi par l’agence Belga, le parquet fédéral a déclaré que ces informations sur des centaines de millions d’euros, de l’or et des diamants « ne correspondent pas à la réalité ». Il confirme que des perquisitions ont bien eu lieu le 14 octobre, mais indique que la nature et l’ampleur des saisies sont couvertes par le secret de l’instruction.",
+    "D’après L’Avenir, l’enquête porte sur des soupçons de blanchiment et fait suite à des plaintes déposées en juillet 2025 par des ONG et des personnalités de la société civile katangaise, représentées notamment par l’avocat Bernard Maingain. Les articles consultés ne mettent pas personnellement en cause le chef de l’État.",
+    "Aucune réaction de la présidence congolaise, du gouvernement ou de la famille n’était publiée dans les médias consultés mardi à la mi-journée. Le 30 octobre, à Moscou, Félix Tshisekedi avait mis la Belgique au défi de révéler ce qui avait été saisi, rappelle L’Avenir."
+   ],
+   "lieu": "Bruxelles (Belgique)",
+   "sources": [
+    {
+     "nom": "La Libre / Belga",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/15/le-parquet-dement-les-montants-des-perquisitions-de-tshisekedi-avances-dans-la-presse-DVDVC3AEEBEHDMRPVOCWTL3S3I/"
+    },
+    {
+     "nom": "L’Avenir",
+     "url": "https://www.lavenir.net/actu/2026/12/15/pres-de-450-millions-deuros-decouverts-dans-des-villas-belges-du-president-congolais-tshisekedi-ce-dossier-est-une-affaire-detat-DYWXEMMOQBAVXHUZWFKHLF47XI/"
+    },
+    {
+     "nom": "La DH",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/15/voitures-de-luxe-diamants-plus-de-450-millions-deuros-en-cash-enorme-coup-de-grappin-au-domicile-belge-du-president-congolais-felix-tshisekedi-JQWS74DQOZFVXN6WFG5C2YRRAE/"
+    },
+    {
+     "nom": "RTBF",
+     "url": "https://www.rtbf.be/article/la-revue-de-presse-une-montagne-de-cash-decouverte-dans-l-une-des-residences-du-president-de-la-rdc-a-bruxelles-11830261"
+    }
+   ]
   },
   {
    "id": "etat-nation-cinq-priorites",
