@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-16",
+ "maj": "2026-12-16T06:24:02+01:00",
+ "une": "ebola-mandima-511-deces",
+ "chiffre": {
+  "valeur": "511",
+  "texte": "décès d’Ebola dans la seule zone de santé de Mandima (Ituri), pour 781 cas confirmés depuis juin.",
+  "article": "ebola-mandima-511-deces"
+ },
+ "langues": {
+  "ln": "Na zone de santé ya Mandima, na Ituri, bato 511 bakufi na Ebola kati na bato 781 oyo bamonani na maladi yango. Monganga mokambi alobi ete likambo ezali naino makasi, mpe bato koleka 300 bakufi na bandako, mosika na lopitalo.",
+  "sw": "Katika eneo la afya la Mandima, mkoani Ituri, watu 511 wamefariki kwa Ebola kati ya wagonjwa 781 waliothibitishwa. Daktari mkuu wa eneo anasema hali bado ni ya kutisha, na zaidi ya vifo 300 vimetokea nyumbani, mbali na vituo vya afya."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du mercredi 16 décembre 2026\n\n🔨 À la une : Ebola en Ituri : 511 morts sur 781 cas confirmés dans la zone de Mandima\n• Bukavu : l’effondrement d’un immeuble en chantier fait au moins 22 morts\n• Recensement et mines : la BAD accorde 90 millions de dollars à la RDC\n• Ouganda : l’opposant Mugisha Muntu arrêté sur ordre du chef de l’armée\n• Vrai ou faux : non, la France n’a pas envoyé de soldats à Rubaya\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "france-soldats-rubaya-photo-1994",
+   "verdict": "faux",
+   "affirmation": "La France aurait déployé des soldats aux côtés du FRN (ex-AFC/M23) et de militaires rwandais pour sécuriser la mine de Rubaya, au Nord-Kivu.",
+   "explication": [
+    "Balobaki Check juge ces allégations infondées.",
+    "La photo présentée comme preuve date de l’opération Turquoise, au Rwanda en 1994 ; elle est signée d’un photographe de l’AFP.",
+    "Aucune source crédible ne confirme une telle présence. L’ambassade de France avait expliqué en février 2026 que des militaires français à Kisangani y menaient une formation bilatérale à la demande de Kinshasa.",
+    "Une autre image, censée montrer l’arrestation de 15 Français en RDC, a été générée par intelligence artificielle, selon le même fact-checkeur."
+   ],
+   "ou": "WhatsApp et réseaux sociaux",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/rdc-la-desinformation-comme-outil-de-fragilisation-des-relations-diplomatiques/"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "src": "photos/rmxpgthz98vsr.jpg",
+   "legende": "Excellence Monseigneur Timothée Bodika, évêque de Kikwit\nDIX ANS D'ÉPISCOPAT, UN RENDEZ-VOUS DE FOI, DE MÉMOIRE ET D'ESPÉRANCE\n\nLa visite pastorale de Monseigneur Timothée Bodika, au-delà d'une célébration, un moment de communion et de renouveau pour l'Église locale.\n\nLa mission catholique de Kingungi, dans le diocèse de Kikwit, s'apprête à vivre un moment particulier de son histoire spirituelle.",
+   "credit": "Photo : Alex Müller / LE MARTEAU",
+   "lieu": "Kikwit"
+  }
+ ],
+ "articles": [
+  {
+   "id": "ebola-mandima-511-deces",
+   "rub": "rdc",
+   "kicker": "Santé · Ituri",
+   "titre": "Ebola en Ituri : 511 morts sur 781 cas confirmés dans la zone de Mandima",
+   "chapo": "Six mois après le premier cas, la zone de santé de Mandima, dans le territoire de Mambasa, reste l’épicentre de l’épidémie en Ituri. Plus de 300 des décès sont survenus hors des structures de soins, selon le médecin-chef de zone.",
+   "texte": [
+    "Le médecin-chef de la zone de santé de Mandima, le Dr Job Bakwata, a dressé lundi 14 décembre un bilan de 781 cas confirmés d’Ebola, dont 511 décès. Selon lui, 270 personnes infectées ont survécu. Le premier cas avait été notifié le 5 juin 2026.",
+    "Le responsable sanitaire juge la situation « toujours alarmante ». Plus de 300 malades sont morts dans la communauté, loin des centres de santé et des centres de traitement Ebola (CTE) ; seule une petite partie des décès a été enregistrée dans les structures médicales.",
+    "Le Dr Bakwata appelle la population à consulter dès les premiers signes de la maladie et à respecter les mesures de prévention. À Beni, au Nord-Kivu, dix patients guéris ont encore quitté le CTE mardi.",
+    "Au sommet du G20 à Miami, le président burundais Évariste Ndayishimiye, président en exercice de l’Union africaine, a demandé aux bailleurs de débloquer les fonds promis pour la riposte."
+   ],
+   "lieu": "Mandima, Mambasa (Ituri)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/ebola-en-ituri-511-deces-sur-781-cas-confirmes-dans-la-zone-de-sante-de-mandima"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/index.php/2026/12/15/beni-encore-dix-patients-gueris-debola-quittent-le-cte-le-personnel-soignant-rassure-sur"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/sommet-du-g20-le-burundi-porte-la-voix-de-la-rdc-appelant-la-paix-dans-lest-du-pays-et"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-ebola-mandima-511-deces.jpg",
+    "legende": "Vue aérienne de la forêt de l’Ituri, en 2015 (image d’illustration)",
+    "credit": "Image : MONUSCO Photos (Abel Kavanagh) / Wikimedia Commons, CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_(20874628148).jpg",
+    "lieu": "Ituri"
+   }
+  },
+  {
+   "id": "bukavu-immeuble-effondre-22-morts",
+   "rub": "rdc",
+   "kicker": "Drame · Sud-Kivu",
+   "titre": "Bukavu : l’effondrement d’un immeuble en chantier fait au moins 22 morts",
+   "chapo": "Un bâtiment de cinq niveaux s’est écroulé dimanche dans le quartier Nyakukemba. Le bilan, encore provisoire, s’est alourdi mardi.",
+   "texte": [
+    "L’immeuble, situé sur l’avenue Tanganyika, au quartier Nyakukemba, s’est effondré dimanche 13 décembre vers midi alors que des ouvriers travaillaient sur sa partie inachevée. Une cinquantaine de personnes s’y trouvaient, selon les premiers témoignages.",
+    "Le chef de quartier, Makila Kajibwami, a confirmé mardi qu’au moins 22 corps avaient été retirés des décombres. Quinze survivants ont été secourus, dont douze sont soignés dans des structures sanitaires de la ville. Le propriétaire et plusieurs de ses enfants étaient présents au moment du drame.",
+    "Les recherches se poursuivent pour retrouver d’éventuelles autres victimes. Les autorités locales ont annoncé l’interdiction de faire travailler des enfants sur les chantiers et de couler des dalles le dimanche."
+   ],
+   "lieu": "Bukavu (Sud-Kivu)",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/15/effondrement-dun-immeuble-bukavu-le-bilan-provisoire-passe-22-morts"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/sud-kivu-le-bilan-de-leffondrement-dun-immeuble-bukavu-passe-22-morts-et-12-blesses"
+    }
+   ]
+  },
+  {
+   "id": "monusco-mandat-renouvellement",
+   "rub": "rdc",
+   "kicker": "Diplomatie · ONU",
+   "titre": "Mandat de la MONUSCO : Kinshasa veut une mission recentrée, le FRN dit non",
+   "chapo": "Le mandat de la mission onusienne expire le 20 décembre. Les négociations sont en cours à New York, et les positions congolaises divergent.",
+   "texte": [
+    "Le mandat actuel de la MONUSCO, renouvelé pour un an par la résolution 2808 du Conseil de sécurité en décembre 2025, prend fin dimanche 20 décembre. Les discussions sur son renouvellement se tiennent à New York.",
+    "Devant le Parlement réuni en Congrès lundi, Félix Tshisekedi a indiqué que la RDC plaiderait pour une mission plus efficace, centrée sur la protection des civils et sur l’appui à la mise en œuvre des engagements de paix.",
+    "Le Front pour la refondation de la Nation (FRN), le mouvement de Joseph Kabila, s’oppose au contraire au renouvellement. Il juge le bilan de la mission négatif après plus de vingt ans et souhaite qu’elle poursuive son retrait, position exprimée début novembre à Goma devant le chef de la MONUSCO, James Swan.",
+    "Sur le terrain, la mission a annoncé avoir facilité depuis le 11 décembre le rapatriement volontaire au Rwanda de 53 personnes, dont 25 combattants FDLR et 28 dépendants."
+   ],
+   "lieu": "Kinshasa / New York",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/renouvellement-du-mandat-de-la-monusco-felix-tshisekedi-veut-notamment-une-mission"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/est-de-la-rdc-encore-une-vingtaine-de-combattants-fdlr-et-leurs-dependants-rapatries-au"
+    }
+   ]
+  },
+  {
+   "id": "assemblee-cnsa-loi-habilitation",
+   "rub": "rdc",
+   "kicker": "Parlement · Kinshasa",
+   "titre": "Assemblée nationale : le CNSA supprimé, le gouvernement habilité sur 16 matières",
+   "chapo": "Les députés ont voté l’abrogation de la loi sur le CNSA et accordé au gouvernement le droit de légiférer par ordonnances-lois, en écartant trois réformes sensibles.",
+   "texte": [
+    "L’Assemblée nationale a adopté lundi une proposition de loi organique, portée par le député André Mbata, qui abroge la loi de 2018 organisant le Conseil national de suivi de l’Accord et du processus électoral (CNSA). Le texte a obtenu 371 voix pour, une contre et une abstention. Ses partisans invoquent la fin de la mission de cet organe né de l’accord de la Saint-Sylvestre et la réduction des dépenses publiques. Le texte part au Sénat.",
+    "Les élus ont aussi voté la loi d’habilitation qui permet au gouvernement de légiférer pendant les vacances parlementaires. Sur 19 matières proposées par le ministre d’État à la Justice, Guillaume Ngefa, 16 ont été retenues.",
+    "Les réformes de la cyberdéfense, de la Direction générale de migration (DGM) et de l’Agence nationale de renseignements (ANR) ont été rejetées, faute d’urgence selon les députés, et renvoyées à la session de mars 2027. Plusieurs élus ont critiqué la transmission tardive du projet ; le ministre a assuré que le gouvernement ne demandait pas « un blanc-seing ».",
+    "Les ordonnances-lois devront être ratifiées avant le 30 mars 2027, faute de quoi elles deviendront caduques."
+   ],
+   "lieu": "Palais du Peuple, Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/assemblee-nationale-les-deputes-decident-dabroger-la-loi-portant-organisation-du-cnsa"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/projet-de-loi-dhabilitation-la-reforme-de-la-dgm-de-lanr-et-de-la-cyberdefense-recalee"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/15/rdc-lassemblee-nationale-adopte-une-proposition-de-loi-visant-supprimer-le-cnsa"
+    }
+   ]
+  },
+  {
+   "id": "kivu-combats-frn-masisi-uvira",
+   "rub": "rdc",
+   "kicker": "Sécurité · Nord et Sud-Kivu",
+   "titre": "Kivu : les wazalendo reprennent Kibabi, combats FARDC-FRN sur les hauts plateaux d’Uvira",
+   "chapo": "Mardi, les affrontements ont repris sur deux fronts, à Masisi et dans les hauts plateaux d’Uvira, selon des sources locales.",
+   "texte": [
+    "Dans le territoire de Masisi (Nord-Kivu), des combattants wazalendo ont attaqué tôt mardi des positions du FRN et les ont chassés de l’agglomération de Kibabi et de la colline stratégique de Chugi, selon des sources locales citées par Actualite.cd. Cette avancée les rapproche de Rubaya, zone minière riche en coltan tenue par le FRN. Aucun bilan ni communiqué officiel n’a été publié.",
+    "Au Sud-Kivu, des combats opposent depuis mardi matin les FARDC et le FRN dans plusieurs villages des hauts plateaux d’Uvira, dont Lugeje, Kigoma et Kanga, où le FRN aurait lancé l’attaque. Un habitant décrit des tirs d’armes lourdes depuis le matin.",
+    "Depuis le 1er décembre, Lemera et Mulenge sont signalés sous contrôle du FRN. À Walikale, Radio Okapi fait état de centaines de nouveaux déplacés à la suite de combats entre wazalendo et FRN."
+   ],
+   "lieu": "Masisi et Uvira",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/masisi-les-combattants-du-frn-deloges-de-kibabi-et-de-la-colline-strategique-de-chugi"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/hauts-plateaux-duvira-fardc-et-frn-saffrontent-dans-plusieurs-villages"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/15/actualite/securite/combats-wazalendo-frn-des-centaines-de-nouveaux-deplaces-enregistres"
+    }
+   ]
+  },
+  {
+   "id": "ituri-gouverneur-appel-groupes-armes",
+   "rub": "rdc",
+   "kicker": "Sécurité · Ituri",
+   "titre": "Ituri : le gouverneur somme les groupes armés de rejoindre le désarmement",
+   "chapo": "De retour de Kinshasa, le général Gaby Kasongo a prévenu que les comportements subversifs ne seraient plus tolérés, alors que l’insécurité persiste à Djugu.",
+   "texte": [
+    "Le gouverneur militaire de l’Ituri, le général-major Gaby Kasongo, s’est exprimé mardi 15 décembre à Bunia à son retour de Kinshasa, où il participait au comité de pilotage du projet STAR-EST.",
+    "Il a appelé les groupes armés encore actifs à déposer les armes et à intégrer le programme de désarmement, démobilisation et réinsertion (DDR), en affirmant que l’État restait ouvert à ceux qui le feraient volontairement. « Il est temps de choisir la paix et de revenir à la République », a-t-il déclaré.",
+    "Il a aussi demandé aux communautés de ne pas céder à la manipulation ni aux discours de haine. Dans le territoire de Djugu, de récentes attaques ont fait des morts et provoqué de nouveaux déplacements ; près de 3 000 civils se sont réfugiés auprès de la MONUSCO à Gina, selon Radio Okapi."
+   ],
+   "lieu": "Bunia (Ituri)",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/16/actualite/securite/le-gouverneur-de-lituri-aux-groupes-armes-il-est-temps-de-choisir-la"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/15/actualite/securite/ituri-pres-de-3-000-civils-trouvent-refuge-aupres-de-la-monusco-gina"
+    }
+   ]
+  },
+  {
+   "id": "bad-90-millions-recensement",
+   "rub": "economie",
+   "kicker": "Financement · Recensement",
+   "titre": "Recensement et mines : la BAD accorde 90 millions de dollars à la RDC",
+   "chapo": "Le conseil du Groupe de la Banque africaine de développement a approuvé à Abidjan un prêt pour le deuxième recensement général et la gouvernance du secteur minier.",
+   "texte": [
+    "Le financement, un prêt du Fonds africain de développement, soutient le Projet d’appui au recensement et à la gouvernance économique (PARGE). Sur les 90 millions de dollars, 65 millions iront aux opérations du recensement et 25 millions au renforcement du secteur minier. Le gouvernement congolais y ajoute 30 millions.",
+    "Le dernier recensement du pays date de 1984. Selon le président Tshisekedi, qui a appelé lundi la population à se faire recenser, le dénombrement général est prévu en juillet 2027, avec des résultats attendus avant la fin de cette année-là.",
+    "Le projet est mené en parallèle avec des financements de la Banque mondiale, de l’UNFPA, de l’UNICEF et de l’État. Une table ronde des partenaires avait recueilli en mars plus de 200 millions de dollars de promesses, selon Radio Okapi."
+   ],
+   "lieu": "Abidjan / Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/rdc-la-bad-approuve-un-financement-de-90-millions-usd-pour-le-recensement-et-la"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/15/actualite/societe/embouteillages-kinshasa-aucune-autorite-publique-ne-peut-saffranchir-du"
+    }
+   ]
+  },
+  {
+   "id": "recettes-publiques-hausse-cobalt",
+   "rub": "economie",
+   "kicker": "Finances publiques",
+   "titre": "Recettes en hausse de 14 %, cobalt suspendu : les chiffres économiques du président",
+   "chapo": "Dans son discours sur l’état de la Nation, Félix Tshisekedi a avancé plusieurs indicateurs, que la presse locale souligne ne pas avoir pu vérifier de façon indépendante.",
+   "texte": [
+    "Selon le chef de l’État, les recettes publiques cumulées atteignent environ 27 195 milliards de francs congolais, en hausse de 14 % sur un an. Il a fixé l’objectif de porter les recettes intérieures à 13 % du PIB.",
+    "Il a confirmé que les exportations de cobalt sont de nouveau suspendues depuis le 30 novembre et a cité une production de cuivre de plus de 3,8 millions de tonnes cette année. Le gel des prix à la pompe aurait coûté 374 millions de dollars sur les neuf premiers mois.",
+    "Le président a reconnu que ces performances ne se ressentaient pas encore assez dans la vie quotidienne des Congolais. Il a aussi annoncé la sortie du pays de la liste grise du GAFI, où il figurait depuis 2022."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/14/felix-tshisekedi-annonce-une-hausse-de-14-des-recettes-publiques-confirme-la-suspension"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-mazembe-malole-lupopo",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Mazembe reçoit Malole ce mercredi, Lupopo face à Saint-Luc jeudi",
+   "chapo": "La semaine de championnat se poursuit avec trois rencontres mercredi et jeudi, dont l’affiche du leader à Lubumbashi.",
+   "texte": [
+    "Ce mercredi 16 décembre, le TP Mazembe (5e) accueille Malole (8e), tandis que Maniema Union (9e) reçoit Rangers (12e), les deux matchs à 13 h GMT.",
+    "Jeudi, le leader Saint-Éloi Lupopo, 18 points, joue Saint-Luc au stade de la Victoire à Lubumbashi. Le même jour, Don Bosco reçoit Sanga Balende (3e) et New Jack accueille l’AS Vita Club.",
+    "Mardi, trois matchs étaient programmés, dont CS Manika (2e) contre Lubumbashi Sport."
+   ],
+   "lieu": "Lubumbashi / Kindu / Kinshasa",
+   "sources": [
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-de-la-semaine-15-17-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "senegal-u17-bronze-mondial",
+   "rub": "sports",
+   "kicker": "Football · Mondial U17",
+   "titre": "Mondial U17 : le Sénégal décroche le bronze, première médaille mondiale de son histoire",
+   "chapo": "Les Lionceaux ont battu la France 1-0 dimanche à Doha dans le match pour la troisième place. Leur attaquant Séga Fall Mbodji termine meilleur buteur.",
+   "texte": [
+    "Le Sénégal a pris la troisième place de la Coupe du monde des moins de 17 ans au Qatar en s’imposant 1-0 face à la France, dimanche 13 décembre. C’est la première médaille mondiale du pays, toutes catégories de football confondues, selon Africanews.",
+    "L’unique but est l’œuvre de Séga Fall Mbodji, 17 ans, joueur de Génération Foot, qui finit le tournoi avec 8 buts et le Soulier d’or. Les sources divergent sur la minute du but (48e ou 50e).",
+    "Entraînés par Lamine Sané, les jeunes Sénégalais avaient été éliminés en demi-finale par l’Espagne aux tirs au but, après un match nul 0-0."
+   ],
+   "lieu": "Doha (Qatar)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/mondial-u17-le-senegal-decroche-sa-premiere-medaille-mondiale"
+    },
+    {
+     "nom": "Africanews",
+     "url": "https://www.africanews.com/2026/12/14/senegal-take-third-place-in-u-17-fifa-world-cup-italy-crowned-champions/"
+    }
+   ]
+  },
+  {
+   "id": "steve-muanza-classement-chercheurs",
+   "rub": "culture",
+   "kicker": "Science · Recherche",
+   "titre": "Classement des chercheurs congolais : le physicien Steve Muanza en tête",
+   "chapo": "Le cabinet AxantiX a publié un palmarès des 100 chercheurs congolais les plus cités, établi à partir de plus de 23 000 profils.",
+   "texte": [
+    "Le classement s’appuie sur les données de la base OpenAlex consultées le 4 décembre, pour 23 039 chercheurs rattachés à des institutions congolaises. Il pondère l’indice h (50 %), les citations (25 %) et le nombre de publications (25 %).",
+    "Le physicien des particules Steve Muanza, affilié à l’Université de Kinshasa et au Centre de physique des particules de Marseille, arrive premier avec plus de 2 300 publications. Il dirige depuis 2022 le Commissariat général à l’énergie atomique. Suivent Jean Bisimwa Nachega, Antoinette Tshefu et Jean-Jacques Muyembe-Tamfum.",
+    "La santé et la biomédecine dominent avec 53 chercheurs sur 100. Quarante-quatre ont leur affiliation principale à l’étranger, et l’Université de Kinshasa place 37 noms."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/14/recherche-scientifique-steve-muanza-en-tete-du-classement-des-100-chercheurs-congolais"
+    }
+   ]
+  },
+  {
+   "id": "eloquence-360-finale-kinshasa",
+   "rub": "culture",
+   "kicker": "Jeunesse · Université",
+   "titre": "Concours Éloquence 360 : douze étudiants qualifiés pour la finale du 23 décembre",
+   "chapo": "La deuxième édition du concours interuniversitaire d’art oratoire a tenu sa demi-finale dimanche à Kinshasa sur le thème des « identités plurielles ».",
+   "texte": [
+    "Sur les 20 demi-finalistes, 12 ont obtenu leur place pour la finale, prévue le 23 décembre. Ils avaient été retenus à l’issue de duels préliminaires organisés les 5 et 6 décembre entre 60 candidats formés et sélectionnés par écrit.",
+    "Les participants ont plaidé sur le thème « Les identités plurielles ». Un qualifié, Flory Mayala, a jugé la demi-finale nettement plus relevée que les premiers tours."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/15/2e-edition-du-concours-interuniversitaire-eloquence-360-12-candidats-qualifies-pour-la"
+    }
+   ]
+  },
+  {
+   "id": "ouganda-arrestation-mugisha-muntu",
+   "rub": "inter",
+   "kicker": "Ouganda · Politique",
+   "titre": "Ouganda : l’opposant Mugisha Muntu arrêté sur ordre du chef de l’armée",
+   "chapo": "L’ancien commandant de l’armée, président de l’ANT, est détenu pour des faits présumés de subversion et doit comparaître devant la cour martiale.",
+   "texte": [
+    "L’armée ougandaise a confirmé la détention de Gregory Mugisha Muntu, 68 ans, ex-chef de l’armée (1989-1998) et fondateur de l’Alliance for National Transformation (ANT). Les accusations précises n’ont pas été rendues publiques ; selon The New Times, il est soupçonné de subversion.",
+    "Le chef d’état-major, le général Muhoozi Kainerugaba, a affirmé sur X avoir personnellement ordonné l’arrestation, évoquant la peine de mort et d’autres interpellations possibles. Une responsable de l’ANT, Alice Alaso, dit ne pas avoir pu joindre l’opposant pendant plusieurs heures.",
+    "En janvier 2025, la Cour suprême avait jugé les tribunaux militaires incompétents pour juger des civils, mais une loi promulguée en novembre 2026 a rétabli cette possibilité dans certains cas."
+   ],
+   "lieu": "Kampala (Ouganda)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/le-chef-de-l-armee-ougandaise-fait-arreter-l-opposant-mugisha-muntu"
+    },
+    {
+     "nom": "The Observer",
+     "url": "https://observer.ug/news/muhoozi-arrests-former-army-commander-maj-gen-mugisha-muntu/"
+    }
+   ]
+  },
+  {
+   "id": "afrique-du-sud-kemi-seba-proches-inculpes",
+   "rub": "inter",
+   "kicker": "Afrique du Sud · Justice",
+   "titre": "Pretoria : trois proches de Kemi Seba inculpés pour tentative de corruption",
+   "chapo": "La police sud-africaine affirme avoir déjoué un projet de versement de 50 000 dollars à un magistrat pour obtenir la libération de l’activiste et de son fils.",
+   "texte": [
+    "Deux avocats et un proche de l’activiste panafricaniste Kemi Seba ont été arrêtés le 14 décembre, a annoncé l’unité d’élite de la police, les Hawks. Selon elle, une opération d’infiltration a mis au jour un plan de paiement en deux tranches de 25 000 dollars.",
+    "L’organisation Urgences panafricanistes, dirigée par Kemi Seba, rejette l’accusation et affirme que la rencontre visait à préparer les garanties d’une libération sous caution.",
+    "Kemi Seba et son fils sont détenus en Afrique du Sud depuis avril. Le Bénin réclame son extradition, l’accusant d’avoir soutenu une tentative de coup d’État ; l’audience est reportée au 3 février 2027."
+   ],
+   "lieu": "Pretoria (Afrique du Sud)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/trois-proches-de-kemi-seba-inculpes-pour-corruption-a-pretoria"
+    },
+    {
+     "nom": "Africanews",
+     "url": "https://www.africanews.com/2026/12/15/south-african-police-foil-alleged-50000-bid-to-secure-kemi-sebas-release/"
+    }
+   ]
+  },
+  {
+   "id": "senegal-budget-2027-decret",
+   "rub": "inter",
+   "kicker": "Sénégal · Finances",
+   "titre": "Sénégal : le président Faye met en vigueur le budget 2027 par décret",
+   "chapo": "Après le rejet du projet de loi de finances par l’Assemblée nationale en novembre, le chef de l’État a tranché par décret.",
+   "texte": [
+    "Le président Bassirou Diomaye Faye a signé le 14 décembre le décret n° 2026-2809 qui rend applicable la loi de finances 2027, selon un communiqué de la présidence relayé par la presse sénégalaise.",
+    "Le 18 novembre, les députés avaient rejeté le projet : sa première partie avait recueilli 128 voix contre, 18 pour et 3 abstentions."
+   ],
+   "lieu": "Dakar (Sénégal)",
+   "sources": [
+    {
+     "nom": "allAfrica (revue de presse)",
+     "url": "https://fr.allafrica.com/stories/202612150303.html"
+    }
+   ]
+  },
+  {
+   "id": "congo-brazzaville-totalenergies-yanga-sendji",
+   "rub": "inter",
+   "kicker": "Congo-Brazzaville · Pétrole",
+   "titre": "Congo-Brazzaville : TotalEnergies cède ses parts de deux champs pétroliers à Perenco",
+   "chapo": "Le groupe français vend sa participation de 65 % dans les champs offshore matures de Yanga et Sendji, sous réserve des autorisations.",
+   "texte": [
+    "TotalEnergies EP Congo a conclu la vente de ses 65 % dans Yanga et Sendji à Perenco Congo, selon le Windhoek Observer repris par Afreeque. Ces champs, en production depuis 1981 et 1983, produisent ensemble environ 6 000 barils par jour.",
+    "Le groupe présente l’opération comme une réorganisation de son portefeuille au profit d’actifs moins coûteux et moins émetteurs, et dit rester engagé au Congo, où il exploite le champ de Moho-Bilondo. La finalisation dépend du feu vert des autorités."
+   ],
+   "lieu": "Pointe-Noire (Congo)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/totalenergies-cede-65-de-deux-champs-petroliers-congolais"
+    },
+    {
+     "nom": "Windhoek Observer",
+     "url": "https://observer24.com.na/totalenergies-divests-interest-in-congo-oil-fields/"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-congo-brazzaville-totalenergies-yanga-sendji.jpg",
+    "legende": "Vue de Pointe-Noire et de l’océan Atlantique depuis un immeuble, en 2019 (image d’illustration)",
+    "credit": "Image : Allen Chouyy / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:%E9%BB%91%E8%A7%92%E6%B5%B7%E6%99%AF.jpg",
+    "lieu": "Pointe-Noire (Congo)"
+   }
+  },
+  {
+   "id": "maroc-premiere-ambassadrice-israel",
+   "rub": "inter",
+   "kicker": "Maroc · Diplomatie",
+   "titre": "Maroc : Zineb Bentahila nommée première ambassadrice en Israël",
+   "chapo": "Le roi Mohammed VI a désigné lundi une ambassadrice, une première depuis le rétablissement des relations fin 2020.",
+   "texte": [
+    "Jusqu’ici, le Maroc et Israël n’entretenaient que des bureaux de liaison depuis la reprise de leurs relations dans le cadre des accords d’Abraham.",
+    "Selon Africa Radio, cité dans la revue de presse d’allAfrica, le Premier ministre israélien a salué une « étape importante »."
+   ],
+   "lieu": "Rabat (Maroc)",
+   "sources": [
+    {
+     "nom": "allAfrica (revue de presse)",
+     "url": "https://fr.allafrica.com/stories/202612150303.html"
+    }
+   ]
+  }
+ ]
+}
