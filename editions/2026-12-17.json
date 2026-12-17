@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-17",
+ "maj": "2026-12-17T07:40:00+01:00",
+ "une": "sondage-ebuteli-limite-deux-mandats",
+ "chiffre": {
+  "valeur": "67 %",
+  "texte": "des Congolais sondés par GeoPoll pour Ebuteli veulent garder la limite de deux mandats présidentiels.",
+  "article": "sondage-ebuteli-limite-deux-mandats"
+ },
+ "langues": {
+  "ln": "Ankete ya GeoPoll mpo na Ebuteli emonisi ete 67 % ya Bakongomani balingi kobatela ndelo ya mandat mibale mpo na mokonzi ya ekolo. Bato mibale kati na misato balingi mpe kobatela Constitution ya sikoyo, ezala na mbongwana to te.",
+  "sw": "Utafiti wa GeoPoll kwa ajili ya Ebuteli unaonyesha kwamba asilimia 67 ya Wakongo wanataka kudumisha kikomo cha mihula miwili ya urais. Theluthi mbili ya waliohojiwa pia wanataka kubaki na Katiba ya sasa, iwe imerekebishwa au la."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du jeudi 17 décembre 2026\n\n🔨 À la une : Constitution : 67 % des Congolais veulent garder la limite de deux mandats\n• Le CSAC suspend la diffusion de TV5 Monde en RDC pour 78 jours\n• Walikale : bombardements attribués au FRN et nouvel afflux de déplacés\n• Ligue 1 : l’AS Simba renverse Blessing FC (3-2) dans le derby de Kolwezi\n• Kagame dénonce les sanctions de l’UE contre sa nouvelle ministre des Mines\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "sondage-ebuteli-limite-deux-mandats",
+   "rub": "rdc",
+   "kicker": "Politique · Constitution",
+   "titre": "Constitution : 67 % des Congolais veulent garder la limite de deux mandats",
+   "chapo": "Selon la deuxième vague d’un sondage GeoPoll réalisé pour l’institut Ebuteli, deux Congolais sur trois sont favorables au maintien de la limite de deux mandats présidentiels. Une majorité équivalente souhaite conserver la Constitution actuelle, révisée ou non.",
+   "texte": [
+    "Les résultats, publiés mercredi 16 décembre, portent sur une enquête menée du 27 octobre au 18 novembre 2026. Sur la question de la loi fondamentale, 38 % des personnes interrogées veulent en réviser certaines dispositions et 29 % la garder telle quelle, soit 67 % qui restent dans le cadre actuel. Elles sont 32 % à souhaiter une nouvelle Constitution.",
+    "Le maintien de la limite de deux mandats est soutenu par 67 % des sondés, dont 45 % s’y disent très favorables ; 31 % y sont opposés. Même parmi les partisans d’un changement de Constitution, 56 % veulent garder cette limite, selon Ebuteli.",
+    "Le niveau d’études pèse sur les réponses : le remplacement de la Constitution est soutenu par 40 % des personnes ayant au plus le niveau primaire, contre 24 % des diplômés du supérieur. Selon Mediacongo, le même sondage indique que 83 % des Congolais font confiance au président Félix Tshisekedi, mais que 63 % jugent négativement la direction prise par le pays.",
+    "Le débat constitutionnel a été relancé par le chef de l’État en mai 2026, et la loi fixant les conditions d’organisation du référendum a été promulguée le 9 novembre. L’article 220 de la Constitution actuelle exclut le nombre et la durée des mandats présidentiels de toute révision."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/16/rdc-constitution-67-des-congolais-souhaitent-maintenir-la-limitation-deux-mandats"
+    },
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170720_sondage_tshisekedi_beneficie_de_83_de_confiance_mais_63_des_congolais_jugent_negativement_la_direction_du_pays_selon_ebuteli.html"
+    }
+   ]
+  },
+  {
+   "id": "csac-suspension-tv5-monde-78-jours",
+   "rub": "rdc",
+   "kicker": "Médias · Kinshasa",
+   "titre": "Le CSAC suspend la diffusion de TV5 Monde en RDC pour 78 jours",
+   "chapo": "Le régulateur congolais des médias a décidé mercredi 16 décembre de couper la diffusion de la chaîne francophone internationale sur tout le territoire, avec effet immédiat.",
+   "texte": [
+    "La décision a été prise par le bureau du Conseil supérieur de l’audiovisuel et de la communication (CSAC), présidé par Christian Bosembe, selon des informations reprises des agences Reuters et EFE.",
+    "Le site Mediacongo rattache cette sanction à une « atteinte présumée à l’honneur du chef de l’État ». D’autres médias évoquent deux manquements éditoriaux reprochés à la chaîne. Le contenu précis des griefs n’a pas été détaillé dans les sources consultées, et aucune réaction de TV5 Monde n’y figurait au moment de la publication.",
+    "Cette mesure s’ajoute à plusieurs sanctions prononcées ces derniers mois par le CSAC contre des médias nationaux et étrangers."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Panorama Papers (Reuters, EFE)",
+     "url": "https://panoramapapers.com/%F0%9F%87%A8%F0%9F%87%A9-rdc-medias-tv5-monde-suspendue-pour-78-jours-par-le-csac/"
+    },
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170710_atteinte_presumee_a_l_honneur_du_chef_de_l_etat_le_csac_suspend_tv5_monde_en_rdc.html"
+    }
+   ]
+  },
+  {
+   "id": "walikale-bombardements-deplaces-busurungi",
+   "rub": "rdc",
+   "kicker": "Sécurité · Nord-Kivu",
+   "titre": "Walikale : bombardements attribués au FRN et nouvel afflux de déplacés",
+   "chapo": "Des positions de l’armée et des Wazalendo ont été visées mardi à Faringo et à Luola, selon des sources locales. Plus au sud, des familles fuyant les combats de Ziralo continuent d’arriver à Busurungi.",
+   "texte": [
+    "Selon des sources locales citées par Actualite.cd, des combattants du Front pour la Refondation de la Nation (FRN) ont largué mardi 15 décembre des bombes sur des positions à Faringo, une colline proche de Nzanganano (Masisi), et à Luola, dans le groupement Kisimba, à une vingtaine de kilomètres de Pinga (Walikale). Les deux sites restent sous le contrôle des forces gouvernementales et des Wazalendo, d’après ces mêmes sources. Aucun bilan n’était disponible.",
+    "Depuis début décembre, la zone connaît des attaques répétées : un drone a été abattu par l’armée le 8 décembre et la colline de Machumbi est tombée le 12 décembre, selon le même média.",
+    "À Busurungi, dans le groupement Waloa Loanda, de nouveaux déplacés venus de Ziralo (Kalehe, Sud-Kivu) affluent depuis dimanche. Ils fuient les affrontements entre le FRN et les Wazalendo signalés depuis le 11 décembre. Hébergés dans des familles d’accueil, des églises et des écoles, ils manquent de nourriture, de soins et d’abris.",
+    "Le chef de localité, le Mwami Hubert Shebirongo, demande un recensement rapide des déplacés afin d’organiser l’aide."
+   ],
+   "lieu": "Walikale (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/16/nord-kivu-le-frn-bombarde-simultanement-les-positions-de-larmee-faringo-et-luola"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/16/walikale-de-nouveaux-deplaces-de-ziralo-affluent-busurungi-les-besoins-humanitaires"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/15/actualite/securite/combats-wazalendo-frn-des-centaines-de-nouveaux-deplaces-enregistres"
+    }
+   ]
+  },
+  {
+   "id": "butembo-contestation-general-chiko-tshitambwe",
+   "rub": "rdc",
+   "kicker": "Sécurité · Grand-Kivu",
+   "titre": "Butembo : la société civile conteste la nomination du général Chiko Tshitambwe",
+   "chapo": "La coordination de la société civile de Butembo demande au président Tshisekedi de réexaminer le choix du nouveau commandant des opérations militaires au Nord-Kivu, au Sud-Kivu et au Maniema.",
+   "texte": [
+    "Dans une déclaration rendue publique mardi 15 décembre, le président de la coordination, le pasteur Mathe Saa-Nane, remet en cause la nomination, début décembre, du général-major Chiko Tshitambwe à la tête des opérations dans le Grand-Kivu.",
+    "La société civile rappelle qu’il commandait les opérations sur l’axe de Rwindi et de Kanyabayonga lors de la chute de ces localités face au M23, en mars 2024. Elle s’appuie notamment sur un rapport d’experts de l’ONU évoquant un retrait de troupes ayant laissé armes et munitions à la rébellion.",
+    "Le texte précise que l’officier n’est pas tenu pour seul responsable de ces revers, mais réclame une évaluation de son parcours opérationnel. Aucune réaction de l’armée ou de la présidence n’était rapportée."
+   ],
+   "lieu": "Butembo (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/16/est-de-la-rdc-la-societe-civile-de-butembo-conteste-la-nomination-du-general-chiko"
+    }
+   ]
+  },
+  {
+   "id": "rdc-wcs-accord-de-siege-conservation",
+   "rub": "rdc",
+   "kicker": "Environnement · Kinshasa",
+   "titre": "Conservation : la RDC signe un accord de siège avec la Wildlife Conservation Society",
+   "chapo": "Le gouvernement et l’ONG de conservation WCS ont formalisé mardi à Kinshasa une coopération entamée à la fin des années 1950.",
+   "texte": [
+    "La cérémonie de signature, mardi 15 décembre, était présidée par la ministre d’État Thérèse Kayikwamba. La WCS était représentée par son représentant pays, Joël Wengamulay, selon un communiqué du ministère des Affaires étrangères cité par l’ACP.",
+    "L’accord s’inscrit aux côtés de l’action de l’Institut congolais pour la conservation de la nature (ICCN). La ministre a salué l’appui de l’organisation à la stratégie nationale « 30x30 » et souhaité étendre la coopération à la restauration des écosystèmes, à la formation des jeunes et aux financements innovants de la conservation."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/science-sante-environnement/signature-dun-accord-de-siege-entre-la-rdc-et-la-wildlife-conservation-society-wcs"
+    }
+   ]
+  },
+  {
+   "id": "mukoko-rapport-semestriel-economie-territoires",
+   "rub": "economie",
+   "kicker": "Économie · Kinshasa",
+   "titre": "Daniel Mukoko présente un premier rapport sur l’« économie-archipel » congolaise",
+   "chapo": "Le vice-Premier ministre chargé de l’Économie nationale a dévoilé mardi un rapport semestriel qui découpe le pays en sept bassins économiques pour mesurer les écarts entre territoires.",
+   "texte": [
+    "Présenté le 15 décembre à l’Immeuble du Gouvernement, à Kinshasa, ce premier « Rapport semestriel sur l’économie et les territoires » couvre la période de janvier à juin 2026. Il remplace la lecture par les 26 provinces par sept bassins, dont Kinshasa-Kongo-Central, le Grand Katanga et le Grand Kasaï.",
+    "Daniel Mukoko Samba parle d’« économie-archipel » pour décrire des marchés intérieurs mal reliés entre eux. Le document analyse aussi le pouvoir d’achat à partir d’un panier de ménage et du salaire minimum.",
+    "Selon le ministre, plus de 90 % du cuivre quitte le pays sous forme de cathodes. D’après Mediacongo, qui cite le rapport, les produits miniers ont représenté 99,85 % des exportations congolaises au premier semestre 2026."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/16/rdcdaniel-mukoko-samba-presente-le-premier-rapport-semestriel-sur-leconomie-et-les"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/15/actualite/economie/economie-daniel-mukoko-veut-transformer-leconomie-archipel-de-la-rdc"
+    },
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170716_commerce_exterieur_les_produits_miniers_representent_99_85_des_exportations_congolaises_au_premier_semestre_de_2026_rapport.html"
+    }
+   ]
+  },
+  {
+   "id": "tshisekedi-diversification-economie-chiffres",
+   "rub": "economie",
+   "kicker": "Économie · État de la nation",
+   "titre": "Croissance, réserves, électricité : les chiffres avancés pour diversifier l’économie",
+   "chapo": "Devant le Congrès, Félix Tshisekedi a redit vouloir réduire la dépendance du pays aux industries extractives, en misant sur l’agriculture, la transformation locale et l’industrialisation.",
+   "texte": [
+    "Selon l’agence APA, le chef de l’État a annoncé lundi 14 décembre une croissance attendue de 5,2 % en 2026 et des réserves internationales d’environ 7,5 milliards de dollars. Les recettes publiques auraient atteint quelque 27 195 milliards de francs congolais à fin octobre, en hausse de 14 %.",
+    "Il a fixé l’objectif de doubler les recettes courantes de l’État d’ici 2028 et de porter l’accès à l’électricité de 21,5 % en 2025 à 62 % en 2030. La production de cuivre dépasserait 3,8 millions de tonnes cette année.",
+    "Parmi les projets cités figurent des usines de précurseurs de batteries dans le Grand Katanga, le port en eau profonde de Banana, le corridor de Lobito et le label « Made in Congo ». « Encore faut-il mieux les dépenser », a-t-il ajouté à propos des ressources publiques. Ces chiffres sont ceux du discours et n’ont pas été vérifiés de façon indépendante."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "APA News",
+     "url": "https://fr.apanews.net/governance/rdc-tshisekedi-veut-accelerer-la-diversification-de-leconomie/"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-simba-blessing-derby-kolwezi",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Ligue 1 : l’AS Simba renverse Blessing FC (3-2) dans le derby de Kolwezi",
+   "chapo": "Menée à deux reprises, l’AS Simba s’est imposée au stade Dominique Diur lors de la 10e journée de la phase préliminaire. Les deux clubs comptent désormais 15 points.",
+   "texte": [
+    "Blessing FC a ouvert le score dès la 7e minute par Swedi Kalunga. Kinda Kalombo a égalisé quatre minutes plus tard, avant que Maleba Ngoy ne redonne l’avantage aux visiteurs à la 25e minute.",
+    "Après la pause, Teji Lutunadio a remis les deux équipes à égalité sur penalty (52e), à la suite d’une faute sur Dazi Lumeka. Augustin Lomalisa a donné la victoire à Simba à la 75e minute.",
+    "Au terme de dix matches de cette 32e édition de la Linafoot, Simba et Blessing FC sont à égalité de points."
+   ],
+   "lieu": "Kolwezi (Lualaba)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/15/ligue-1-las-simba-renverse-blessing-fc-dans-le-derby-de-kolwezi"
+    }
+   ]
+  },
+  {
+   "id": "congo-na-biso-pollution-plastique-fleuve",
+   "rub": "culture",
+   "kicker": "Jeunesse · Environnement",
+   "titre": "« Congo na biso » : 300 jeunes ambassadeurs contre le plastique dans le fleuve",
+   "chapo": "Des militants écologistes ont lancé mercredi une campagne citoyenne contre la pollution plastique du fleuve Congo, qui mise sur la jeunesse pour changer les comportements.",
+   "texte": [
+    "La campagne prévoit de former 300 jeunes ambassadeurs chargés de sensibiliser les communautés riveraines, selon Mediacongo, qui reprend Radio Okapi.",
+    "Au-delà des opérations de nettoyage, ses promoteurs veulent agir sur les habitudes de consommation et sur la réduction des déchets plastiques issus des activités industrielles."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Mediacongo / Radio Okapi",
+     "url": "https://www.mediacongo.net/article-actualite-170722_des_activistes_environnementaux_lancent_la_campagne_congo_na_biso_contre_la_pollution_plastique_du_fleuve_congo.html"
+    }
+   ]
+  },
+  {
+   "id": "rwanda-kagame-sanctions-ue-alice-uwase",
+   "rub": "inter",
+   "kicker": "Diplomatie · Rwanda",
+   "titre": "Kagame dénonce les sanctions de l’UE contre sa nouvelle ministre des Mines",
+   "chapo": "En installant Alice Uwase, sanctionnée par l’Union européenne pour un commerce présumé de minerais venus de RDC, le président rwandais a estimé que son pays était injustement visé.",
+   "texte": [
+    "Paul Kagame s’exprimait mardi 15 décembre à Kigali lors de la prestation de serment d’Alice Uwase, nouvelle ministre des Ressources minières et ancienne directrice de l’Office rwandais des mines, du pétrole et du gaz, rapporte le quotidien The New Times.",
+    "L’UE a récemment sanctionné la responsable pour un commerce illicite présumé de minerais en provenance de la RDC. Le président rwandais juge le récit européen éloigné de la réalité et affirme que ces sanctions visent à punir le Rwanda."
+   ],
+   "lieu": "Kigali (Rwanda)",
+   "sources": [
+    {
+     "nom": "The New Times / allAfrica",
+     "url": "https://allafrica.com/stories/202612160134.html"
+    },
+    {
+     "nom": "allAfrica, revue de presse",
+     "url": "https://fr.allafrica.com/stories/202612160259.html"
+    }
+   ]
+  },
+  {
+   "id": "cote-divoire-dissolution-cei",
+   "rub": "inter",
+   "kicker": "Politique · Côte d’Ivoire",
+   "titre": "Côte d’Ivoire : les députés entérinent la dissolution de la commission électorale",
+   "chapo": "L’Assemblée nationale a ratifié mercredi à l’unanimité l’ordonnance supprimant la Commission électorale indépendante (CEI), créée en 2001.",
+   "texte": [
+    "Réunis à Abidjan sous la présidence de Jérôme Patrick Achi, les députés ont validé l’ordonnance gouvernementale du 6 mai 2026 et abrogé la loi d’octobre 2001 qui avait institué la CEI. Aucun élu ne s’y est opposé.",
+    "Selon le rapporteur général Jacob Assougba, cité par l’agence ivoirienne AIP, le gouvernement a pris cette décision après des critiques sur la conduite de l’institution lors des derniers scrutins. Un nouvel organe électoral doit être mis en place ; ses règles de fonctionnement seront fixées ultérieurement."
+   ],
+   "lieu": "Abidjan (Côte d’Ivoire)",
+   "sources": [
+    {
+     "nom": "Afreeque (AIP)",
+     "url": "https://afreeque.com/fr/news/les-deputes-ivoiriens-enterinent-la-dissolution-de-la-cei"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-fievre-lassa-283-deces",
+   "rub": "inter",
+   "kicker": "Santé · Nigeria",
+   "titre": "Nigeria : la fièvre de Lassa a fait 283 morts depuis le début de l’année",
+   "chapo": "Le Centre nigérian de contrôle des maladies (NCDC) recense 1 266 cas confirmés en 2026, répartis dans 26 États.",
+   "texte": [
+    "Selon les données du NCDC relayées par allAfrica, la maladie a touché 123 zones de gouvernement local. Les semaines 47 et 48 ont chacune ajouté 20 nouveaux cas confirmés.",
+    "Le taux de létalité cumulé s’établit à 22,4 %."
+   ],
+   "lieu": "Abuja (Nigeria)",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://allafrica.com/stories/202612160082.html"
+    },
+    {
+     "nom": "allAfrica, revue de presse",
+     "url": "https://allafrica.com/stories/202612160166.html"
+    }
+   ]
+  },
+  {
+   "id": "zambie-zambeze-sept-corps-migrants",
+   "rub": "inter",
+   "kicker": "Migrations · Zambie",
+   "titre": "Zambie : sept corps, dont six Éthiopiens, repêchés dans le Zambèze",
+   "chapo": "Les victimes, âgées de 19 à 39 ans, ont été retrouvées dans le district de Kazungula, près de la frontière avec le Botswana.",
+   "texte": [
+    "Selon la police zambienne, citée par allAfrica, il s’agit de six ressortissants éthiopiens et d’un Zambien, soupçonné de les avoir aidés à traverser le fleuve.",
+    "En raison de leur état de décomposition, les sept corps ont été inhumés sur place."
+   ],
+   "lieu": "Kazungula (Zambie)",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://allafrica.com/stories/202612160100.html"
+    },
+    {
+     "nom": "allAfrica, revue de presse",
+     "url": "https://allafrica.com/stories/202612160166.html"
+    }
+   ]
+  },
+  {
+   "id": "senegal-jojdakar-employes-impayes",
+   "rub": "inter",
+   "kicker": "Sport · Sénégal",
+   "titre": "Dakar 2026 : les employés du comité des JOJ réclament leurs salaires",
+   "chapo": "Des centaines d’employés du comité d’organisation des Jeux olympiques de la jeunesse attendent toujours leur paie de novembre et leurs indemnités de fin de contrat.",
+   "texte": [
+    "Selon RFI, cité par la revue de presse d’allAfrica, une pétition lancée mardi 15 décembre donne deux jours à l’employeur pour régler les sommes dues, y compris les congés non pris.",
+    "Faute de paiement, les salariés du Cojoj prévoient de saisir l’inspection du travail, puis le tribunal du travail."
+   ],
+   "lieu": "Dakar (Sénégal)",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612160259.html"
+    }
+   ]
+  }
+ ]
+}
