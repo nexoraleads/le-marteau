@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-18",
+ "maj": "2026-12-18T06:15:10+01:00",
+ "une": "referendum-ceni-mesures-application-c64",
+ "chiffre": {
+  "valeur": "12 000",
+  "texte": "tonnes de cathodes de cuivre congolais arrivées aux États-Unis par le corridor de Lobito.",
+  "article": "lobito-cuivre-congolais-etats-unis"
+ },
+ "langues": {
+  "ln": "CENI endimi na mokolo ya misato, na mongongo moko, mibeko mpo na kosalela mobeko ya referendum oyo mokonzi asimbaki na 9 novembre. Na mokolo oyo elandaki, lisanga ya opposition C64 efundi mokonzi Félix Tshisekedi ete alingi kotikala na bokonzi, kasi bato ya lisanga na ye bandimi te.",
+  "sw": "CENI ilipitisha Jumatano, kwa kauli moja, hatua za utekelezaji wa sheria ya kura ya maoni iliyotangazwa tarehe 9 Novemba. Siku iliyofuata, muungano wa upinzani C64 ulimshutumu Rais Félix Tshisekedi kwa kutaka kubaki madarakani, jambo ambalo kambi yake inapinga."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du vendredi 18 décembre 2026\n\n🔨 À la une : Référendum : la CENI adopte ses mesures d’application, la C64 crie au maintien au pouvoir\n• Beni : deux tentatives d’incendie contre des centres Ebola, quatre interpellés\n• Corridor de Lobito : 12 000 tonnes de cuivre congolais arrivées aux États-Unis\n• Ligue 1 : le TP Mazembe écrase l’AS Malolé (6-1) au stade Kamalondo\n• Vrai ou faux : non, Tshisekedi n’était pas à Uvira le 1er décembre\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "tshisekedi-uvira-video-convoi",
+   "verdict": "faux",
+   "affirmation": "Félix Tshisekedi serait arrivé à Uvira le 1er décembre pour remonter le moral des FARDC, vidéo d’un convoi présidentiel à l’appui.",
+   "explication": [
+    "Selon Balobaki Check, la vidéo de 49 secondes est sortie de son contexte : elle a été tournée à Lubumbashi, où le président se trouvait fin novembre.",
+    "Le maire d’Uvira, Kapenda Kaky Kifara, a démenti toute arrivée du chef de l’État, de même que le président de la société civile locale.",
+    "D’après la présidence, Félix Tshisekedi était à Kinshasa le 1er décembre, où il ouvrait une table ronde sur la réforme fiscale."
+   ],
+   "ou": "X (ex-Twitter)",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/le-maire-duvira-dement-larrivee-de-felix-tshisekedi-dans-cette-ville-de-lest-de-la-rdc/"
+    }
+   ]
+  },
+  {
+   "id": "soldats-francais-rubaya-frn",
+   "verdict": "faux",
+   "affirmation": "Des soldats français combattraient aux côtés du FRN et de militaires rwandais pour sécuriser la mine de Rubaya, au Nord-Kivu.",
+   "explication": [
+    "Balobaki Check juge ces allégations infondées : aucune source crédible, ni dans les canaux officiels de l’armée ni dans les médias, ne les confirme.",
+    "La photo présentée comme preuve date de 1994 : elle a été prise au Rwanda lors de l’opération Turquoise par un photographe de l’AFP.",
+    "Des images montrant de prétendus ressortissants français arrêtés par les FARDC ont, elles, été générées par intelligence artificielle."
+   ],
+   "ou": "WhatsApp et réseaux sociaux",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/rdc-la-desinformation-comme-outil-de-fragilisation-des-relations-diplomatiques/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "referendum-ceni-mesures-application-c64",
+   "rub": "rdc",
+   "kicker": "Politique · Référendum",
+   "titre": "Référendum : la CENI adopte ses mesures d’application, la C64 crie au maintien au pouvoir",
+   "chapo": "La CENI a adopté mercredi, à l’unanimité, les mesures d’application de la loi sur le référendum promulguée le 9 novembre. Le lendemain, la coalition d’opposition C64 a accusé le président Félix Tshisekedi de vouloir se maintenir au pouvoir, ce que son camp conteste.",
+   "texte": [
+    "La plénière de la Commission électorale nationale indépendante s’est tenue le mercredi 16 décembre à son siège de Kinshasa, sous la présidence de Denis Kadima. Elle intervient près d’un mois après la promulgation, le 9 novembre, de la loi n° 26/045 fixant les conditions d’organisation d’un référendum, issue d’une proposition du député Paul-Gaspard Ngondankoy et votée par les deux chambres. Selon la CENI, les nouvelles dispositions précisent les structures opérationnelles temporaires et doivent renforcer la transparence et la crédibilité du scrutin ; pour le vote et le dépouillement, la loi renvoie à la loi électorale.",
+    "Jeudi 17 décembre, la Coalition Article 64 (C64) a publié une déclaration dénonçant une « fuite en avant » du pouvoir. Elle accuse le chef de l’État de préparer les conditions d’un maintien au-delà des limites constitutionnelles, trois jours après son discours sur l’état de la Nation devant le Congrès. La coalition affirme qu’elle ne participera pas aux consultations populaires et juge unilatéral le processus de dialogue national, malgré la nomination d’un coordonnateur le 3 décembre.",
+    "La C64 pose trois exigences : un engagement solennel à renoncer à toute modification permettant un troisième mandat et le respect du calendrier électoral de 2028 ; la libération des prisonniers politiques et le retour des exilés ; un dialogue inclusif sous la médiation de la CENCO et de l’ECC. Le camp présidentiel, de son côté, présente la loi référendaire comme un retour au peuple souverain et rejette tout lien avec l’avenir politique du président, selon Actualite.cd."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/referendum-en-rdc-la-ceni-adopte-les-mesures-dapplication-de-la-loi-promulguee"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/17/actualite/politique/rdc-la-c64-accuse-felix-tshisekedi-de-chercher-se-maintenir-au"
+    }
+   ]
+  },
+  {
+   "id": "kivu-frappes-drones-civils-tues-katobi-sange",
+   "rub": "rdc",
+   "kicker": "Sécurité · Nord-Kivu et Sud-Kivu",
+   "titre": "Drones et obus : au moins sept civils tués à Katobi et Sange, frappes sur Kavumu",
+   "chapo": "Les frappes aériennes et les tirs d’artillerie se sont multipliés mercredi et jeudi dans les deux Kivu. Des civils ont été tués dans le Masisi et dans la plaine de la Ruzizi, tandis que l’aéroport de Kavumu a été visé par l’armée, selon des sources locales.",
+   "texte": [
+    "À Katobi, dans le groupement Bashali Mokoto (territoire de Masisi), quatre civils ont été tués et plusieurs autres grièvement blessés jeudi vers 13 heures, selon des sources citées par Actualite.cd. Un drone attribué au Front pour la refondation de la Nation (FRN) visait des positions des FARDC et des Wazalendo ; une bombe a manqué sa cible et est tombée sur un attroupement. Les blessés ont été évacués vers l’hôpital général de référence de Pinga, dans le territoire de Walikale.",
+    "Au Sud-Kivu, trois membres d’une même famille – un homme, sa femme et leur enfant – ont péri mercredi après-midi à Sange (territoire d’Uvira), touchés par des obus que des sources locales disent tirés depuis Luvungi et Luberizi, des localités contrôlées par le FRN. Des habitants de Sange, Kabunambo et Nyakabere ont quitté leurs maisons ; la journée de jeudi a été plus calme.",
+    "Dans la nuit de mercredi à jeudi, des habitants de Kavumu, près de Bukavu, ont rapporté qu’un drone des FARDC avait largué des bombes sur des positions du FRN à l’aéroport, avec trois explosions dans son enceinte. Aucun bilan n’était connu, et ni l’armée ni le FRN ne se sont exprimés publiquement, selon Actualite.cd."
+   ],
+   "lieu": "Masisi, Uvira et Kabare",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/masisi-un-bombardement-attribue-au-frn-fait-quatre-morts-parmi-les-civils-katobi"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/plaine-de-la-ruzizi-des-tirs-dartillerie-font-trois-morts-au-sein-dune-meme-famille"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/rdc-des-frappes-de-drone-de-larmee-laeroport-de-kavumu"
+    }
+   ]
+  },
+  {
+   "id": "beni-ebola-tentatives-incendie-centres",
+   "rub": "rdc",
+   "kicker": "Santé · Beni",
+   "titre": "Beni : deux tentatives d’incendie contre des centres Ebola, quatre interpellés",
+   "chapo": "Deux centres de prise en charge d’Ebola ont été visés dans la nuit de mercredi à jeudi à Beni, au Nord-Kivu. Les forces de sécurité ont évité des dégâts majeurs et la police a interpellé quatre jeunes.",
+   "texte": [
+    "La première tentative a eu lieu vers 21 heures au centre de Kanzulinzuli, dans l’ouest de la ville, où la police a tiré en l’air pour disperser les assaillants. Selon la police, un objet enflammé lancé depuis une école voisine a été arrêté par un arbre, mais un bureau d’un comité communautaire de riposte situé en face a pris feu. Peu après, le centre de traitement de Médecins sans frontières (MSF) de Byahutu a été visé à son tour.",
+    "MSF a dénoncé jeudi des attaques « inacceptables » et indiqué que son centre de Byahutu, qui soigne 36 patients, a été ciblé pour la troisième fois en 40 jours. Aucun blessé n’a été signalé et les soins se poursuivent, selon l’ONG.",
+    "Le chargé de communication du commissariat urbain, Nasson Murara, a condamné ces actes et annoncé que les suspects seraient présentés à la justice. Ces faits surviennent au lendemain de manifestations tendues de mouvements citoyens, qui dénonçaient la persistance de l’épidémie et réclamaient le paiement de primes dues aux agents de la riposte, selon Radio Okapi."
+   ],
+   "lieu": "Beni",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/17/actualite/securite/deux-tentatives-dincendie-contre-des-centres-de-traitement-ebola-beni"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/ebola-msf-condamne-de-nouvelles-attaques-contre-ses-structures-sanitaires-beni"
+    }
+   ]
+  },
+  {
+   "id": "kongo-central-motion-censure-bilolo",
+   "rub": "rdc",
+   "kicker": "Provinces · Kongo-Central",
+   "titre": "Kongo-Central : des députés déposent une motion de censure contre le gouvernement Bilolo",
+   "chapo": "Un groupe de députés provinciaux a déposé jeudi une motion de censure visant le gouvernement de la gouverneure Grâce Nkuanga Masuangi Bilolo. Des pétitions ont aussi été introduites contre deux membres du bureau de l’Assemblée provinciale.",
+   "texte": [
+    "Les signataires avancent quatre griefs : le non-respect présumé des recommandations de la Cour des comptes, des soupçons de détournement de fonds publics qu’ils disent relevés dans des rapports de l’Inspection générale des finances, l’absence de sanctions contre les responsables de deux régies financières provinciales malgré des irrégularités constatées par une commission parlementaire, et l’insécurité persistante, notamment le long de la route nationale n° 1.",
+    "Selon eux, ces reproches ont rompu la confiance entre l’exécutif et l’Assemblée, à qui ils demandent d’adopter la motion. Parallèlement, des pétitions visent le vice-président et le questeur de l’Assemblée provinciale.",
+    "Il s’agit à ce stade d’accusations des signataires, qui doivent être examinées selon la procédure parlementaire ; la réaction de la gouverneure n’était pas connue jeudi soir. La motion arrive trois jours après le discours sur l’état de la Nation, où le chef de l’État avait insisté sur la stabilité des institutions provinciales, rappelle Mediacongo."
+   ],
+   "lieu": "Matadi",
+   "sources": [
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170757_crise_institutionnelle_au_kongo_central_motion_de_censure_contre_grace_bilolo_et_petitions_contre_le_bureau_de_l_assemblee_provinciale.html"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-kongo-central-motion-censure-bilolo.jpg",
+    "legende": "Carte de la RDC situant la province du Kongo-Central (ex-Bas-Congo), en rouge (image d’illustration)",
+    "credit": "Image : Profoss, d’après Uwe Dedering / Wikimedia Commons, CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Bas-Congo_in_Democratic_Republic_of_the_Congo.svg",
+    "lieu": "Kongo-Central"
+   }
+  },
+  {
+   "id": "nord-kivu-penurie-actes-de-naissance",
+   "rub": "rdc",
+   "kicker": "Société · Nord-Kivu",
+   "titre": "Nord-Kivu : plus d’un an sans actes de naissance dans les bureaux d’état civil",
+   "chapo": "Les bureaux d’état civil de la partie du Nord-Kivu contrôlée par le gouvernement ne délivrent plus d’actes de naissance faute de registres, dénonce le Réseau pour les droits de l’homme (REDHO). Certaines communes évoquent une pénurie qui dure depuis 14 mois.",
+   "texte": [
+    "À Butembo, le coordonnateur du REDHO, Muhindo Wasivinywa, dit avoir constaté l’absence de registres dans les bureaux visités après des alertes de parents. Une mère raconte avoir déclaré son nouveau-né dans le délai légal de 90 jours sans pouvoir obtenir le document.",
+    "Les explications divergent. Un agent de l’état civil relie la pénurie à la chute de Goma aux mains du M23/AFC. Le coordonnateur de l’état civil de la ville de Butembo, Nzuva Kihanda, parle d’un problème de financement : les registres étaient fournis avec l’appui de l’UNICEF, qui a pris fin, et Kinshasa a refusé que les communes les impriment localement, s’agissant d’un registre national.",
+    "Le REDHO demande aux élus de faire pression sur le gouvernement pour trouver une solution rapide, selon Actualite.cd."
+   ],
+   "lieu": "Butembo",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-dune-annee-enfants-et-parents"
+    }
+   ]
+  },
+  {
+   "id": "haut-katanga-cholera-kasumbalesa-sakania",
+   "rub": "rdc",
+   "kicker": "Santé · Haut-Katanga",
+   "titre": "Haut-Katanga : six cas de choléra, dont un décès, à Kasumbalesa et Sakania",
+   "chapo": "Six cas de choléra, dont un mortel, ont été enregistrés en trois jours dans les zones de santé de Kasumbalesa et de Sakania. Les autorités locales appellent à renforcer l’hygiène.",
+   "texte": [
+    "Le bourgmestre de Kasumbalesa, André Kapampa, a demandé mercredi aux habitants de respecter strictement les règles d’hygiène et mis en garde quiconque entraverait la campagne de sensibilisation.",
+    "La médecin cheffe des zones de santé concernées, la Dr Bijou Makonko, recommande de se laver les mains au savon ou à la cendre. Des points de chloration de l’eau doivent être installés aux robinets et autres points d’approvisionnement, avec la mairie.",
+    "Les familles sont invitées à ne pas manipuler le corps d’une personne décédée après des diarrhées ou des vomissements et à faire appel aux équipes médicales pour un enterrement sécurisé, selon Radio Okapi."
+   ],
+   "lieu": "Kasumbalesa",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/17/actualite/sante/haut-katanga-6-cas-de-cholera-dont-un-deces-enregistres-kasumbalesa-et"
+    }
+   ]
+  },
+  {
+   "id": "lobito-cuivre-congolais-etats-unis",
+   "rub": "economie",
+   "kicker": "Mines · Corridor de Lobito",
+   "titre": "Corridor de Lobito : 12 000 tonnes de cuivre congolais arrivées aux États-Unis",
+   "chapo": "Une cargaison de 12 000 tonnes de cathodes de cuivre congolais, embarquée au port angolais de Lobito, est arrivée le 9 décembre à La Nouvelle-Orléans. L’agence américaine DFC y voit la première livraison de ce type vers les États-Unis par ce corridor.",
+   "texte": [
+    "L’annonce a été faite jeudi par la Société américaine de financement du développement (DFC). L’essentiel du métal est destiné à des industriels américains. En novembre, 12 143 tonnes de cathodes avaient été acheminées de la région de Kolwezi jusqu’à Lobito par la société Lobito Atlantic Railway (LAR), puis chargées directement sur un vraquier.",
+    "La DFC finance LAR à hauteur de 553 millions de dollars. Cette société détient une concession de 30 ans sur la voie ferrée et le terminal minéralier de Lobito, soit environ 1 300 km de rails jusqu’à Luau, à la frontière avec la RDC ; la Banque de développement de l’Afrique australe participe aussi au projet.",
+    "Selon la DFC, la capacité du port doit passer à 4,6 millions de tonnes, dix fois plus qu’aujourd’hui, et le coût du transport des minerais critiques pourrait baisser jusqu’à 30 %. Pour les producteurs congolais, cette route offre une alternative aux ports de l’océan Indien, souligne Mediacongo."
+   ],
+   "lieu": "Kolwezi – Lobito",
+   "sources": [
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170765_corridor_de_lobito_une_cargaison_de_12_000_tonnes_de_cuivre_congolais_est_arrivee_aux_etats_unis.html"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-lobito-cuivre-congolais-etats-unis.jpg",
+    "legende": "Grues et navires dans le port de Lobito, en Angola, en 2015 (image d’illustration)",
+    "credit": "Image : David Stanley / Wikimedia Commons, CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Porto_do_Lobito_-_Angola_2015.jpg",
+    "lieu": "Lobito (Angola)"
+   }
+  },
+  {
+   "id": "inga-3-capacite-financement-avril-2027",
+   "rub": "economie",
+   "kicker": "Énergie · Inga",
+   "titre": "Inga 3 : capacité et financement du barrage seront fixés en avril 2027",
+   "chapo": "Le gouvernement arrêtera en avril 2027 la capacité de production d’Inga 3 et le mode de financement de ses infrastructures communes, a annoncé jeudi le vice-Premier ministre Daniel Mukoko Samba. Plusieurs scénarios entre 3 300 et 5 000 MW sont à l’étude.",
+   "texte": [
+    "Le choix final reposera surtout sur les études du cabinet AECOM, attendues en février 2027. Les infrastructures communes doivent servir à Inga 3 et aux futures centrales Inga 4 à Inga 8 ; le gouvernement veut les construire dès la première phase.",
+    "La principale question reste ouverte : ces ouvrages seront-ils entièrement financés par l’État ou réalisés en partenariat avec des investisseurs privés ? Une loi spécifique sur Inga est prévue, ainsi que le recrutement d’un consultant stratégique d’ici janvier 2027 au plus tard.",
+    "La deuxième réunion du comité mixte RDC–États-Unis sur Inga est programmée en avril 2027 à Kinshasa. Selon le vice-Premier ministre, le potentiel total du site est estimé à 42 000 MW, alors qu’Inga 1 et Inga 2 produisent ensemble environ 2 200 MW, rapporte Mediacongo."
+   ],
+   "lieu": "Inga (Kongo-Central)",
+   "sources": [
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170763_inga_3_en_avril_2027_rdc_fixera_la_capacite_de_production_et_le_mode_de_financement_du_projet.html"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-mazembe-ecrase-malole-6-1",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Ligue 1 : le TP Mazembe écrase l’AS Malolé (6-1) au stade Kamalondo",
+   "chapo": "Le TP Mazembe s’est largement imposé mercredi face à l’AS Malolé (6-1) à Lubumbashi, après avoir marqué trois fois dans les douze premières minutes.",
+   "texte": [
+    "Joël Molindo a ouvert le score dès la 2e minute, suivi de Josué Kazema deux minutes plus tard et de Dieubeni Ndongala à la 12e. Molindo a doublé la mise à la 47e sur une passe de Patient Mwamba, avant la réduction du score de Bitangalo pour Malolé (63e). Fortunat Mpululu (68e) et Patient Mwamba (80e) ont complété la marque.",
+    "Pour sa première titularisation, le gardien Mohamed Traoré a arrêté un penalty. Dieu Kalonji était lui aussi titulaire pour la première fois et Miguel Quintais a joué ses premières minutes sous le maillot noir et blanc.",
+    "Avec ce succès, Mazembe remonte à la 4e place du groupe A avec 15 points en 7 matchs ; Malolé est 8e avec 12 points en 11 rencontres, selon Radio Okapi."
+   ],
+   "lieu": "Lubumbashi",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/17/actualite/sport/linafoot-ligue-1-le-tp-mazembe-ecrase-las-malole-6-1-lubumbashi"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-lupopo-saint-luc-triple-mukeya",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Ligue 1 : triplé de Mukeya, Lupopo étrille Saint-Luc de Kananga (6-1)",
+   "chapo": "Le FC Saint-Éloi Lupopo a renoué avec la victoire jeudi en battant l’AS Saint-Luc de Kananga 6-1 au stade Frédéric-Kibassa-Maliba de Lubumbashi, pour la 12e journée.",
+   "texte": [
+    "Mukeya a inscrit trois buts (12e, 74e et 79e minutes) et a été désigné homme du match. Sumbu (21e), Matukala (45e+4) et Mydo (55e) ont également marqué pour les Cheminots.",
+    "Cette large victoire met fin à une série sans succès et permet à Lupopo de conserver sa place au classement de sa zone dans la phase préliminaire de la 32e édition du championnat, selon Actualite.cd."
+   ],
+   "lieu": "Lubumbashi",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/ligue-1-grace-un-triple-de-mukeya-lupopo-ecrase-saint-luc-de-kananga-et-renoue-avec-la"
+    }
+   ]
+  },
+  {
+   "id": "caf-c2-maniema-union-cr-belouizdad",
+   "rub": "sports",
+   "kicker": "Football · Coupe de la CAF",
+   "titre": "Coupe de la CAF : Maniema Union défie le CR Belouizdad ce soir à Alger",
+   "chapo": "L’AS Maniema Union affronte le CR Belouizdad vendredi à 20 heures (heure de Kinshasa) au stade Nelson-Mandela d’Alger, pour la 3e journée de la phase de groupes de la Coupe de la Confédération.",
+   "texte": [
+    "Dans le groupe C, les quatre équipes – Maniema Union, Singida Black Stars, CR Belouizdad et Red Arrows – comptent chacune 3 points après deux journées, ce qui rend la rencontre décisive.",
+    "En conférence de presse, l’entraîneur camerounais de Maniema Union, Mauril Mesack Njoya, a assuré que ses joueurs voulaient « donner le meilleur » d’eux-mêmes pour obtenir un résultat positif, tout en saluant la qualité du football algérien, selon Actualite.cd."
+   ],
+   "lieu": "Alger",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/caf-c2-nous-voulons-donner-le-meilleur-de-nous-memes-pour-engranger-un-resultat-positif"
+    },
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-17-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "fondation-panzi-maison-dorcas-166-femmes",
+   "rub": "culture",
+   "kicker": "Société · Formation",
+   "titre": "Fondation Panzi : 166 femmes et filles diplômées à la Maison Dorcas",
+   "chapo": "La Fondation Panzi du Dr Denis Mukwege a clôturé jeudi son deuxième cycle de formation professionnelle de l’année à la Maison Dorcas. 166 femmes et filles ont reçu un certificat et un kit de démarrage.",
+   "texte": [
+    "Les formations couvraient huit métiers : couture, savonnerie, pâtisserie, maroquinerie, soins esthétiques, menuiserie, bijouterie et informatique. Les kits doivent permettre aux bénéficiaires de lancer des activités génératrices de revenus.",
+    "Avec cette promotion, la fondation porte à 315 le nombre de femmes et de filles formées et accompagnées en 2026, après une première cohorte de 149 en juillet.",
+    "La Maison Dorcas est présentée comme un centre de transit, de formation et d’autonomisation pour les survivantes. Elle s’inscrit dans le modèle de prise en charge de Panzi, qui associe volets médical, psychosocial, juridique et réinsertion socio-économique, selon Actualite.cd."
+   ],
+   "lieu": "Bukavu",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/17/rdc-166-femmes-diplomees-la-maison-dorcas-la-fondation-panzi-porte-315-le-nombre-de"
+    }
+   ]
+  },
+  {
+   "id": "nouveaux-boss-kinshasa-jeunes-entrepreneurs",
+   "rub": "culture",
+   "kicker": "Jeunesse · Entrepreneuriat",
+   "titre": "« Les Nouveaux Boss » : dix jeunes entrepreneurs en lice ce vendredi à Kinshasa",
+   "chapo": "Le concours panafricain d’entrepreneuriat « Les Nouveaux Boss » tient vendredi à Kinshasa la troisième étape de sélection de sa deuxième saison. Dix candidats auront 90 secondes chacun pour convaincre le jury.",
+   "texte": [
+    "Après Abidjan et Ben Guérir, au Maroc, l’émission accueille des porteurs de projets venus de la RDC, du Congo-Brazzaville et du Cameroun. Leurs idées touchent à la billetterie numérique, à l’agriculture, aux emballages écologiques, à la transformation alimentaire et aux soins de la peau.",
+    "Le jury réunit Nicole Sulu (réseau Makutano), Michel Losembe et Fely Samuna. Seuls quatre candidats décrocheront un « Golden Pass » pour un accompagnement en Côte d’Ivoire, avant une finale devant des investisseurs internationaux. La dernière étape de sélection aura lieu à Cotonou le 25 décembre.",
+    "L’épisode de Kinshasa doit être diffusé vendredi à 22 heures, heure de Kinshasa, sur TV5MONDE Afrique ainsi que sur YouTube et TV5MONDE+, selon Actualite.cd. La diffusion de TV5 Monde a toutefois été suspendue en RDC par le CSAC depuis le 16 décembre, pour 78 jours."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/16/rdc-les-nouveaux-boss-pose-ses-valises-kinshasa-pour-la-troisieme-etape-de-selection-de"
+    },
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170710_atteinte_presumee_a_l_honneur_du_chef_de_l_etat_le_csac_suspend_tv5_monde_en_rdc.html"
+    }
+   ]
+  },
+  {
+   "id": "ouganda-general-muntu-arrete-cour-martiale",
+   "rub": "inter",
+   "kicker": "Afrique de l’Est · Ouganda",
+   "titre": "Ouganda : l’opposant Mugisha Muntu arrêté, Muhoozi évoque la peine de mort",
+   "chapo": "Le général à la retraite Mugisha Muntu, ancien chef de l’armée devenu opposant, a été arrêté et doit comparaître devant la cour martiale générale. Le chef de l’armée, Muhoozi Kainerugaba, dit vouloir réclamer la peine de mort contre lui.",
+   "texte": [
+    "Le porte-parole militaire, le colonel Chris Magezi, a confirmé la détention dans un communiqué publié le mardi 15 décembre, sans préciser de date d’audience. Muntu est poursuivi pour activités subversives et d’autres infractions contre l’État, des charges formulées de manière générale, sans détail des faits reprochés.",
+    "Selon la chronologie rapportée par plusieurs médias, Muhoozi avait annoncé le 12 décembre son intention de le faire arrêter, avant de suspendre l’opération le 14 sur conseil du général à la retraite Henry Tumukunde, puis de l’ordonner à nouveau le lendemain. Aucune demande formelle de peine de mort n’a été annoncée dans la procédure.",
+    "Mugisha Muntu a dirigé l’armée ougandaise de 1989 à 1998 sous Yoweri Museveni, puis le Forum pour le changement démocratique, avant de fonder en 2019 l’Alliance pour la transformation nationale (ANT), d’après Afreeque."
+   ],
+   "lieu": "Kampala",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/muhoozi-veut-reclamer-la-peine-de-mort-contre-mugisha-muntu"
+    },
+    {
+     "nom": "The Rio Times",
+     "url": "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-17-2026/"
+    }
+   ]
+  },
+  {
+   "id": "allemagne-reconnait-genocide-namibie-onu",
+   "rub": "inter",
+   "kicker": "Diplomatie · Namibie",
+   "titre": "À l’ONU, l’Allemagne reconnaît avoir commis un génocide en Namibie",
+   "chapo": "Devant l’Assemblée générale des Nations unies, un représentant allemand a reconnu le génocide commis par l’Allemagne en Namibie à l’époque coloniale, rapporte le quotidien namibien New Era.",
+   "texte": [
+    "Lors d’une réunion consacrée à la décolonisation, le représentant de Berlin a cité le soutien à la recherche universitaire indépendante, la création en mars 2026 d’un conseil national de coordination pour la restitution d’objets culturels et de restes humains, ainsi que le dialogue avec les anciennes colonies.",
+    "La représentante namibienne, Loide Jason Nghifikitifo, a plaidé pour un traitement durable des conséquences du colonialisme. L’Afrique du Sud, Cuba et le Burkina Faso, au nom de la Confédération des États du Sahel, ont aussi pris la parole.",
+    "Pour le secrétaire général de l’ONU, son adjoint a rappelé que plus de 80 territoires ont accédé à l’indépendance depuis 1945 et que 17 territoires non autonomes figurent encore sur la liste des Nations unies, selon Afreeque, qui cite New Era."
+   ],
+   "lieu": "New York",
+   "sources": [
+    {
+     "nom": "New Era",
+     "url": "https://neweralive.na/germany-acknowledges-committing-genocide-in-namibia/"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-allemagne-reconnait-le-genocide-commis-en-namibie"
+    }
+   ]
+  },
+  {
+   "id": "angola-qatarenergy-bloc-28",
+   "rub": "inter",
+   "kicker": "Économie · Angola",
+   "titre": "Angola : QatarEnergy entre dans le bloc pétrolier 28 avec 27,5 % des parts",
+   "chapo": "QatarEnergy a acquis 27,5 % des intérêts d’Azule Energy dans le contrat de partage de production du bloc offshore 28, en Angola. Le ministre du Pétrole a autorisé la cession par décret.",
+   "texte": [
+    "Après l’opération, Azule Energy conserve 32,5 % du bloc, tandis que Tip Top Energy et la société nationale Sonangol gardent 20 % chacune. Le concessionnaire national n’a pas exercé son droit de préemption, selon l’hebdomadaire angolais Expansão.",
+    "Le groupe qatari avait déjà signé en septembre des accords pour 30 % des blocs 8 et 22 du bassin de la Kwanza, aux côtés de Shell et de Sonangol.",
+    "Cette arrivée intervient alors que la production angolaise, qui avait culminé à 1,9 million de barils par jour en 2008, est tombée à environ 1,04 million en 2025, et que les réserves prouvées et probables ont reculé de 35,8 % entre 2020 et 2024, selon Afreeque."
+   ],
+   "lieu": "Luanda",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/qatarenergy-acquiert-27-5-du-bloc-petrolier-28-en-angola"
+    }
+   ]
+  },
+  {
+   "id": "kenya-aviation-greve-23-decembre",
+   "rub": "inter",
+   "kicker": "Transports · Kenya",
+   "titre": "Kenya : réunion d’urgence pour éviter une grève de l’aviation le 23 décembre",
+   "chapo": "L’Autorité de l’aviation civile du Kenya (KCAA) a convoqué jeudi une réunion d’urgence de son conseil pour tenter d’éviter une grève annoncée à partir du 23 décembre, en pleine période des fêtes.",
+   "texte": [
+    "Le syndicat des travailleurs de l’aviation (KAWU) a déposé le 16 décembre un préavis de sept jours. Il menace d’arrêter le travail si trois conventions collectives en suspens ne sont pas conclues ; certaines de ses revendications remontent à 2015.",
+    "Le président du conseil, Brown Ondego, a confirmé la réunion ; la KCAA dit vouloir poursuivre les discussions par les voies institutionnelles. Une grève du secteur en septembre avait perturbé l’aéroport international Jomo-Kenyatta de Nairobi et bloqué des voyageurs, selon Afreeque, qui cite Kenyans.co.ke."
+   ],
+   "lieu": "Nairobi",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-autorite-kenyane-de-l-aviation-tente-d-eviter-la-greve-du-23-decembre"
+    },
+    {
+     "nom": "Kenyans.co.ke",
+     "url": "https://www.kenyans.co.ke/news/130350-kcaa-convenes-emergency-board-meeting-ahead-aviation-workers-strike"
+    }
+   ]
+  }
+ ]
+}
