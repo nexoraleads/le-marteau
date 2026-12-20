@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-20",
+ "maj": "2026-12-20T06:13:34+01:00",
+ "une": "monusco-mandat-prolonge-2027-resolution-2845",
+ "chiffre": {
+  "valeur": "755 millions",
+  "texte": "de dollars débloqués par le FMI pour la RDC après deux revues de ses programmes.",
+  "article": "fmi-755-millions-dollars-rdc"
+ },
+ "langues": {
+  "ln": "Conseil de sécurité ya ONU ebakisi na mokolo ya mitano, na mongongo moko, mandat ya MONUSCO tii na 20 décembre 2027. MONUSCO ekotala mpe soki bato batosi kosilisa bitumba, mpe ekoki kozonga na Sud-Kivu soki mibeko mosusu esalemi.",
+  "sw": "Baraza la Usalama la Umoja wa Mataifa liliongeza Ijumaa, kwa kauli moja, muda wa MONUSCO hadi tarehe 20 Desemba 2027. Ujumbe huo sasa utafuatilia pia usitishaji wa mapigano na unaweza kurudi Kivu Kusini kwa masharti."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du dimanche 20 décembre 2026\n\n🔨 À la une : MONUSCO : l’ONU prolonge la mission d’un an et lui confie la surveillance du cessez-le-feu\n• Est de la RDC : Washington réclame une pause humanitaire d’un mois, renouvelable\n• Le FMI débloque environ 755 millions de dollars pour la RDC après deux revues\n• Coupe de la CAF : Maniema Union battu 2-0 à Alger par le CR Belouizdad\n• Vrai ou faux : non, cette vidéo ne montre pas Kabila en Ouganda\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "kabila-ouganda-obseques-chameleone-video-namibie",
+   "verdict": "faux",
+   "affirmation": "Une vidéo montrerait Joseph Kabila arrivant en Ouganda pour les obsèques du chanteur José Chameleone.",
+   "explication": [
+    "Selon Balobaki Check, la vidéo date de fin février 2025 : elle montre l’arrivée de Joseph Kabila à Windhoek, en Namibie, pour les obsèques de Sam Nujoma.",
+    "Les détails visibles (drapeau sur le cercueil, catafalque, toiture) ne correspondent pas à la cérémonie officielle ougandaise du Kololo Ceremonial Grounds.",
+    "Ni le FRN ni les médias ougandais consultés ne mentionnent un tel déplacement ; sa participation aux obsèques n’est pas établie. La vidéo a cumulé plus de 220 000 vues."
+   ],
+   "ou": "TikTok, X et Facebook",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/joseph-kabila-en-ouganda-pour-les-obseques-de-lartiste-chameleon-attention-la-video-montre-en-realite-lancien-president-de-la-rdc-en-namibie/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "monusco-mandat-prolonge-2027-resolution-2845",
+   "rub": "rdc",
+   "kicker": "ONU · Est de la RDC",
+   "titre": "MONUSCO : l’ONU prolonge la mission d’un an et lui confie la surveillance du cessez-le-feu",
+   "chapo": "Le Conseil de sécurité de l’ONU a prolongé vendredi, à l’unanimité, le mandat de la MONUSCO jusqu’au 20 décembre 2027. La mission devra aussi surveiller le cessez-le-feu et pourrait revenir au Sud-Kivu sous conditions.",
+   "texte": [
+    "La résolution 2845 (2026), rédigée par la France, a été adoptée vendredi 18 décembre à New York. Elle remplace le mandat précédent, qui arrivait à échéance ce 20 décembre. La protection des civils reste la priorité de la mission et le plafond de 11 500 militaires n’est pas relevé.",
+    "Principale nouveauté : la surveillance et la vérification du cessez-le-feu deviennent une tâche prioritaire, en lien avec le mécanisme entre Kinshasa et l’AFC/M23 et le processus de Doha. Le texte ouvre aussi la voie à une base de taille limitée au Sud-Kivu, province que la mission avait quittée en juin 2024 à la demande de Kinshasa, à condition notamment que soient garanties la liberté de circulation et l’accès aux aéroports.",
+    "La MONUSCO devra en outre appuyer le protocole signé fin juillet entre Kinshasa et les FDLR, et dispose d’une plus grande souplesse face aux ADF. Pour le représentant de la France, Jérôme Bonnafont, les parties au conflit « en seront les premières responsables ».",
+    "Le FRN, la coalition rebelle dirigée par Joseph Kabila qui contrôle de larges zones du Nord et du Sud-Kivu, s’était opposé à ce renouvellement : selon Actualite.cd, il juge la mission en échec et réclame son retrait."
+   ],
+   "lieu": "New York / Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/rdc-monusco-ce-qui-change-et-ce-qui-reste-inchange-dans-son-nouveau-mandat"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/est-de-la-rdc-la-france-presente-le-renouvellement-du-mandat-de-la-monusco"
+    }
+   ]
+  },
+  {
+   "id": "washington-pause-humanitaire-un-mois-est",
+   "rub": "rdc",
+   "kicker": "Diplomatie · Kivu",
+   "titre": "Est de la RDC : Washington réclame une pause humanitaire d’un mois, renouvelable",
+   "chapo": "Les États-Unis ont appelé vendredi à l’ONU à une suspension des hostilités d’un mois dans l’Est pour laisser passer l’aide. Kinshasa pose comme condition un engagement du Rwanda, qui rejette la faute sur le gouvernement congolais.",
+   "texte": [
+    "L’appel a été lancé par le diplomate américain Jeff Bartos lors du vote sur la MONUSCO, le 18 décembre. Washington souhaite une pause des hostilités d’un mois, renouvelable, dans le cadre du processus de Doha. « Nous appelons également le Rwanda à approuver la pause des hostilités », a-t-il déclaré, selon l’ACP.",
+    "Selon Bénin Web TV, le représentant américain a demandé à Kinshasa d’accepter cette pause sans condition et de présenter rapidement son calendrier de désarmement et de cantonnement des FDLR. Il a aussi estimé que la MONUSCO ne pouvait pas, seule, ramener la paix.",
+    "Le gouvernement congolais avait dit le 14 décembre soutenir le principe d’une pause humanitaire au Nord et au Sud-Kivu, à condition que le Rwanda s’engage publiquement à la respecter. Son porte-parole, Patrick Muyaya, accuse Kigali de commander le FRN et le M23.",
+    "Kigali conteste : son ministre des Affaires étrangères, Olivier Nduhungirehe, affirme que le FRN a accepté une pause à Minembwe et renvoie Kinshasa à ses responsabilités. À ce stade, aucun accord de cessation des combats n’a été annoncé."
+   ],
+   "lieu": "New York / Kinshasa / Kigali",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/nation/rdc-washington-appelle-kigali-a-approuver-une-pause-humanitaire-renouvelable-dans-lest/"
+    },
+    {
+     "nom": "Bénin Web TV",
+     "url": "https://beninwebtv.com/est-de-la-rdc-washington-demande-une-pause-humanitaire-dun-mois/"
+    },
+    {
+     "nom": "Demócrata",
+     "url": "https://www.democrata.es/fr/international/la-rdc-accepte-une-pause-humanitaire-d-un-mois-dans-l-est-si-le-rwanda-s-engage-a-la-respecter/"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/kigali-accuse-l-americain-erik-prince-de-semer-le-chaos-en-rdc"
+    }
+   ]
+  },
+  {
+   "id": "bukavu-inhumation-28-victimes-immeuble",
+   "rub": "rdc",
+   "kicker": "Drame · Sud-Kivu",
+   "titre": "Bukavu : les 28 victimes de l’effondrement d’un immeuble inhumées à la Ruzizi",
+   "chapo": "Les 28 personnes mortes dans l’effondrement d’un immeuble de cinq étages en construction, le 13 décembre à Bukavu, ont été enterrées samedi. Parmi elles figurent plusieurs adolescents venus travailler sur le chantier.",
+   "texte": [
+    "Le bâtiment s’est écroulé le dimanche 13 décembre alors qu’il était encore en chantier. Le premier bilan faisait état de sept morts sur place ; il a ensuite été porté à 28 décès, avec 18 blessés, selon Actualite.cd.",
+    "Plusieurs des victimes étaient des jeunes de 15 à 17 ans, venus pour le coulage du béton. Les bilans successifs ont varié selon les sources au fil de la semaine.",
+    "Les corps ont été levés samedi 19 décembre, puis une messe a été célébrée à l’hôpital provincial général de référence de Bukavu avant l’inhumation au cimetière de la Ruzizi. Les causes de l’effondrement n’ont pas encore été rendues publiques."
+   ],
+   "lieu": "Bukavu (Sud-Kivu)",
+   "photo": {
+    "legende": "Vue de Bukavu et d’une baie du lac Kivu depuis les hauteurs de la ville, en 2020 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Bukavu,_DR_congo,_2020.jpg",
+    "lieu": "Bukavu (Sud-Kivu)",
+    "src": "photos/wm-bukavu-inhumation-28-victimes-immeuble.jpg"
+   },
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/sud-kivu-enterrement-de-28-victimes-de-leffondrement-dun-immeuble-de-5-etages-bukavu"
+    },
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170679_bukavu_le_bilan_de_l_effondrement_a_nguba_passe_a_22_morts.html"
+    }
+   ]
+  },
+  {
+   "id": "ituri-codeco-11-civils-tues-boki",
+   "rub": "rdc",
+   "kicker": "Sécurité · Ituri",
+   "titre": "Ituri : au moins 11 civils tués à Boki, dans une attaque attribuée à la CODECO",
+   "chapo": "Des miliciens attribués à la CODECO ont attaqué vendredi à l’aube le village de Boki, en territoire de Djugu. La société civile compte au moins 11 morts, dont deux femmes et une fillette de quatre ans.",
+   "texte": [
+    "L’attaque s’est produite vers 5 heures du matin le 18 décembre, dans le groupement Buku (chefferie des Bahema Nord), près du centre commercial de Largu. Les victimes ont été surprises dans leurs maisons, selon le bilan provisoire de la société civile locale. Les autorités avancent pour leur part un bilan d’au moins neuf civils tués, selon Radio Okapi.",
+    "Les assaillants, venus selon les mêmes sources des secteurs de Walendu Pitsi, Djatsi et Tatsi, auraient emporté plus de 200 chèvres et quatre motos. La société civile des Bahema Nord demande aux responsables de la CODECO de livrer les auteurs à la justice ; la milice n’a pas réagi.",
+    "Les FARDC et des casques bleus de la MONUSCO se sont déployés après l’alerte, ce qui aurait limité les pertes à Largu et autour du site de déplacés de Drodro. Un député provincial de Djugu appelle le gouvernement à prendre ses responsabilités."
+   ],
+   "lieu": "Djugu (Ituri)",
+   "photo": {
+    "legende": "Vue aérienne de la forêt de l’Ituri, en 2015 (image d’illustration)",
+    "credit": "Image : MONUSCO Photos (Abel Kavanagh) / Wikimedia Commons, CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_(20874628148).jpg",
+    "lieu": "Ituri",
+    "src": "photos/wm-ituri-codeco-11-civils-tues-boki.jpg"
+   },
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/ituri-11-civils-tues-dans-une-attaque-attribuee-la-codeco-djugu"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/18/actualite/securite/attaque-de-largu-les-autorites-annoncent-un-bilan-dau-moins-9-civils"
+    }
+   ]
+  },
+  {
+   "id": "csac-suspension-tv5monde-rsf",
+   "rub": "rdc",
+   "kicker": "Médias · Kinshasa",
+   "titre": "TV5MONDE suspendue 78 jours en RDC : RSF dénonce une sanction « abusive »",
+   "chapo": "Le CSAC a suspendu TV5MONDE pour 78 jours sur tout le territoire après des reportages sur une perquisition en Belgique visant des proches du chef de l’État. Reporters sans frontières demande la levée immédiate de la mesure.",
+   "texte": [
+    "Le Conseil supérieur de l’audiovisuel et de la communication a pris cette décision le 16 décembre, à titre conservatoire et avec effet immédiat. Il reproche à la chaîne ses reportages des 15 et 16 décembre sur une perquisition menée en octobre en Belgique, évoquant des chiffres non vérifiés et l’absence de droit de réponse.",
+    "Selon le régulateur, ces contenus pouvaient porter atteinte à l’honneur du président Félix Tshisekedi et de sa famille. Le ministre de la Communication, Patrick Muyaya, a jugé la décision légitime.",
+    "RSF la qualifie au contraire de « manifestement abusive ». Le chercheur Trésor Kibangula (Ebuteli) s’est interrogé sur sa proportionnalité. Selon Actualite.cd, TV5MONDE n’avait pas encore réagi publiquement."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/rdc-rsf-denonce-la-suspension-de-tv5monde-pour-78-jours-et-exige-la-levee-de-la-sanction"
+    }
+   ]
+  },
+  {
+   "id": "kinshasa-stk-bus-gratuits-nuit",
+   "rub": "rdc",
+   "kicker": "Transport · Kinshasa",
+   "titre": "Kinshasa lance sa Société de transport, avec des bus gratuits la nuit",
+   "chapo": "Le gouvernement provincial a lancé samedi la Société de transport de Kinshasa (STK), financée sur fonds propres. Le gouverneur Daniel Bumba promet des bus gratuits de 23 h à 5 h dès la mise en service.",
+   "texte": [
+    "Le lancement a eu lieu le 19 décembre sur le boulevard Triomphal. Selon Mediacongo, la province a acheté les bus sans prêt ni partenaire financier, dans le cadre de son programme « Kinshasa Ezo Bonga ».",
+    "La capitale compte près de 11 millions de déplacements par jour. Les autorités provinciales visent une flotte de 3 190 véhicules d’ici 2033 : bus sur les grands axes, minibus entre communes et taxis pour la proximité.",
+    "Outre la gratuité nocturne, le gouverneur a annoncé la gratuité pour les élèves sur leurs trajets scolaires à partir de la rentrée de septembre 2027. Les usagers se plaignent depuis longtemps d’attentes interminables, de véhicules surchargés et du « demi-terrain »."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170833_kinshasa_la_societe_de_transport_de_kinshasa_stk_lancee_sur_fonds_propres_de_la_province_avec_des_bus_gratuits_la_nuit.html"
+    }
+   ]
+  },
+  {
+   "id": "fmi-755-millions-dollars-rdc",
+   "rub": "economie",
+   "kicker": "Finances publiques",
+   "titre": "Le FMI débloque environ 755 millions de dollars pour la RDC après deux revues",
+   "chapo": "Le conseil d’administration du FMI a validé vendredi deux revues des programmes conclus avec Kinshasa, ce qui libère environ 755 millions de dollars. L’institution demande en retour de mieux maîtriser la masse salariale.",
+   "texte": [
+    "Selon Radio Okapi, la somme se répartit entre la Facilité élargie de crédit (environ 489 millions de dollars, quatrième revue) et la Facilité pour la résilience et la durabilité (environ 266 millions, troisième revue). Le site Afreeque évoque pour sa part 771 millions de dollars.",
+    "Le FMI accorde aussi un accès supplémentaire à ses financements pour aider le pays à faire face à l’épidémie d’Ebola. Il note que les objectifs de fin juin 2026 ont été en grande partie atteints.",
+    "L’institution prévoit une croissance supérieure à 5 % en 2026 et une inflation légèrement au-dessus de 9 % en fin d’année. Son directeur général adjoint, Kenji Okamura, a salué la sortie de la RDC de la liste grise du GAFI."
+   ],
+   "lieu": "Washington / Kinshasa",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/19/actualite/economie/rdc-le-fmi-debloque-environ-755-millions-de-dollars-apres-deux-revues"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/le-fmi-debloque-771-millions-de-dollars-pour-la-rd-congo"
+    }
+   ]
+  },
+  {
+   "id": "amf-rdc-bourse-decret",
+   "rub": "economie",
+   "kicker": "Marchés financiers",
+   "titre": "Bourse de Kinshasa : le décret créant l’Autorité des marchés financiers adopté",
+   "chapo": "Le Conseil des ministres a adopté vendredi le décret qui organise l’AMF-RDC, futur gendarme de la Bourse. Aucune action ne peut encore être achetée ni vendue à Kinshasa.",
+   "texte": [
+    "Présenté par le ministre des Finances, Doudou Fwamba, le texte applique la loi sur les marchés boursiers du 20 août 2026. L’AMF-RDC aura des pouvoirs d’agrément, de contrôle, d’enquête et de sanction, et luttera contre le blanchiment avec la CENAREF.",
+    "Le décret prévoit aussi une médiation pour les litiges, une coopération avec la Banque centrale et un accompagnement des entreprises candidates à la cotation. Les caisses de retraite et autres investisseurs institutionnels sont appelés à participer.",
+    "Il reste à installer le régulateur et à fixer les règles de transaction avant les premiers échanges, selon Actualite.cd."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/marche-boursier-en-rdc-une-nouvelle-etape-franchie-avec-ladoption-du-projet-de-decret"
+    }
+   ]
+  },
+  {
+   "id": "caf-c2-maniema-union-battu-belouizdad",
+   "rub": "sports",
+   "kicker": "Coupe de la CAF",
+   "titre": "Coupe de la CAF : Maniema Union battu 2-0 à Alger par le CR Belouizdad",
+   "chapo": "Le club de Kindu a concédé vendredi sa deuxième défaite d’affilée en phase de groupes. Il reste bloqué à trois points, contre six pour le leader algérois.",
+   "texte": [
+    "Au stade Nelson-Mandela, Yousri Bouzok a ouvert le score sur penalty juste avant la pause (45e+6), puis Mohamed Ben Hammouda a doublé la mise à la 68e minute. Maniema Union avait déjà perdu face aux Zambiens de Red Arrows.",
+    "L’entraîneur Mauril Mesack Njoya reconnaît des « naïvetés » de jeunesse mais estime que rien n’est joué. Ses joueurs disputeront deux des trois matchs retour à domicile, à Kinshasa, à commencer par la réception de Red Arrows."
+   ],
+   "lieu": "Alger",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/18/caf-c2-avec-un-2eme-revers-de-suite-maniema-union-sous-pression"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/caf-c2-tirer-les-lecons-et-rebondir-kinshasa-le-mot-dordre-de-mauril-mesack-njoya-apres"
+    }
+   ]
+  },
+  {
+   "id": "boxe-bakole-27-fevrier-zuffa",
+   "rub": "sports",
+   "kicker": "Boxe · Poids lourds",
+   "titre": "Boxe : Martin Bakole pourrait remonter sur le ring le 27 février 2027",
+   "chapo": "Selon Sky Sports, le poids lourd congolais combattrait fin février lors d’un gala de son nouveau promoteur, Zuffa Boxing. Son adversaire n’est pas encore connu.",
+   "texte": [
+    "Martin Bakole reste sur une victoire par arrêt de l’arbitre au troisième round contre l’Américain Deontay Wilder.",
+    "Selon Actualite.cd, deux pistes sont évoquées : une revanche face au Nigérian Efe Ajagba ou un combat pour la ceinture IBF de Daniel Dubois, qui doit la défendre contre Joseph Parker."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/boxe-la-date-du-prochain-combat-de-martin-bakole-devoilee"
+    }
+   ]
+  },
+  {
+   "id": "goma-osee-elektra-hip-hop-crise",
+   "rub": "culture",
+   "kicker": "Musique · Goma",
+   "titre": "Goma : Osée Elektra et des artistes débattent du rôle du hip-hop en temps de crise",
+   "chapo": "Avant son spectacle « Debout – La parade II », le rappeur et slameur Osée Elektra a réuni des artistes au Foyer culturel de Goma. Thème : la responsabilité sociale des créateurs face au conflit.",
+   "texte": [
+    "Le débat, intitulé « Impact social : le hip-hop en période de crise », associait le plasticien Justin Kasereka, cofondateur de la galerie Gomart, et le danseur Faraja Batumike, cofondateur de Vijana Up.",
+    "Les intervenants ont défendu l’engagement des artistes sans réduire leur création à la guerre. Le spectacle, programmé le 19 décembre au Foyer culturel, prolonge « La Parade des soldats », présentée en décembre 2024."
+   ],
+   "lieu": "Goma (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/18/goma-avant-son-concert-osee-elektra-interroge-le-hip-hop-dans-son-role-social-face-la"
+    }
+   ]
+  },
+  {
+   "id": "kigali-accuse-erik-prince-est-rdc",
+   "rub": "inter",
+   "kicker": "Diplomatie · Rwanda",
+   "titre": "Kigali accuse l’Américain Erik Prince d’attiser le conflit dans l’Est de la RDC",
+   "chapo": "Le ministre rwandais des Affaires étrangères reproche au fondateur de Blackwater d’épauler l’armée congolaise avec des drones. Ces accusations n’ont pas été vérifiées de façon indépendante.",
+   "texte": [
+    "Olivier Nduhungirehe affirme que des équipes liées à Erik Prince sont présentes au Sud-Kivu et apportent un appui technique aux forces spéciales congolaises autour d’Uvira, selon Afreeque, qui cite Mediacongo.",
+    "Il accuse aussi les FARDC de bloquer l’aide humanitaire à Minembwe et de frapper des civils par drone, et Kinshasa de renforcer son soutien aux FDLR. Kinshasa accuse de son côté le Rwanda de commander le FRN et le M23, ce que Kigali conteste.",
+    "Ces déclarations interviennent alors que Washington presse les deux capitales d’accepter une pause humanitaire d’un mois."
+   ],
+   "lieu": "Kigali",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/kigali-accuse-l-americain-erik-prince-de-semer-le-chaos-en-rdc"
+    },
+    {
+     "nom": "Mediacongo",
+     "url": "https://www.mediacongo.net/article-actualite-170829_guerre_dans_l_est_kigali_accuse_l_americain_erik_prince_et_ses_mercenaires_de_semer_le_chaos.html"
+    }
+   ]
+  },
+  {
+   "id": "cameroun-kamto-candidature-invalidee-mfoundi",
+   "rub": "inter",
+   "kicker": "Cameroun · Élections",
+   "titre": "Cameroun : la liste de Maurice Kamto rejetée pour les législatives de février 2027",
+   "chapo": "Le Conseil constitutionnel a annulé l’acceptation de la liste du MRC dans le Mfoundi, à Yaoundé. L’opposant ne pourra pas se présenter dans cette circonscription aux législatives du 7 février.",
+   "texte": [
+    "Saisi par le ministre de l’Administration territoriale et par le RDPC au pouvoir, le Conseil a ordonné le 18 décembre le rejet de la liste. Le rapporteur a relevé qu’un seul des 14 candidats était originaire du Mfoundi.",
+    "L’avocat du MRC, Hippolyte Meli, dénonce des critères contestables. La décision est définitive. Selon l’opposition, plus de 140 recours ont été déposés contre les listes du MRC."
+   ],
+   "lieu": "Yaoundé",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/legislatives-2027-au-cameroun-la-candidature-de-maurice-kamto-invalidee"
+    }
+   ]
+  },
+  {
+   "id": "madagascar-rajoelina-france-exfiltration",
+   "rub": "inter",
+   "kicker": "Madagascar",
+   "titre": "Madagascar : Andry Rajoelina affirme que la France l’a aidé à quitter le pays en 2025",
+   "chapo": "Dans un entretien diffusé par France 24, l’ancien président malgache dit avoir été exfiltré avec l’aide de Paris le 14 octobre 2025. Il est visé par des mandats d’arrêt internationaux.",
+   "texte": [
+    "Andry Rajoelina explique être parti pour éviter un affrontement, après les manifestations de la « Génération Z » et l’intervention de militaires. Il dénonce une ingérence étrangère, sans nommer de pays.",
+    "La justice malgache le poursuit avec l’ancien Premier ministre Christian Ntsay dans une affaire de cinq Boeing 777 transférés en Iran. Un mandat d’arrêt a été émis le 4 décembre, suivi de deux mandats internationaux le lendemain."
+   ],
+   "lieu": "Antananarivo",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-ex-president-malgache-rajoelina-confirme-l-aide-de-la-france-a-son-depart"
+    }
+   ]
+  },
+  {
+   "id": "malawi-pam-deficit-2-millions-personnes",
+   "rub": "inter",
+   "kicker": "Malawi · Humanitaire",
+   "titre": "Malawi : faute de fonds, le PAM craint de priver d’aide plus de 2 millions de personnes",
+   "chapo": "Le Programme alimentaire mondial annonce un manque de 35,8 millions de dollars pour la période de décembre à mai. Le camp de réfugiés de Dzaleka est déjà touché.",
+   "texte": [
+    "Au camp de réfugiés de Dzaleka, dans le district de Dowa, le nombre de bénéficiaires de l’aide alimentaire est passé de 65 000 à 35 000, selon le PAM cité par Afreeque.",
+    "Environ 2,6 millions de Malawiens sont en insécurité alimentaire. Le gouvernement affirme de son côté que la réponse à la période de soudure n’est pas affectée."
+   ],
+   "lieu": "Lilongwe",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/le-pam-craint-de-priver-2-millions-de-malawiens-d-aide-alimentaire"
+    }
+   ]
+  }
+ ]
+}
