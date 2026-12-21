@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-21",
+ "maj": "2026-12-21T06:14:30+01:00",
+ "une": "sange-frn-fardc-versions-contraires",
+ "chiffre": {
+  "valeur": "156 000",
+  "texte": "C’est le nombre de déplacés, au moins, dans le territoire d’Uvira depuis le 20 novembre, selon l’OCHA.",
+  "article": "sange-frn-fardc-versions-contraires"
+ },
+ "langues": {
+  "ln": "Bato mingi ya esika balobi ete batomboki ya FRN bazwaki na mokolo ya lomingo mboka Sange, na nord ya Uvira. Limpinga ya mboka mpe guvernema ya etuka ya Sud-Kivu baboyi makambo yango.",
+  "sw": "Vyanzo kadhaa vya eneo hilo vinasema waasi wa FRN waliteka Jumapili mji mdogo wa Sange, kaskazini mwa Uvira. Jeshi na serikali ya jimbo la Kivu Kusini wanakanusha habari hizo."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du lundi 21 décembre 2026\n\n🔨 À la une : Sange, verrou d’Uvira : des sources locales annoncent sa chute, l’armée dément\n• Ebola : le chef de l’OMS réclame une trêve et se rend à Mabalako\n• Électricité : 60 jours pour un plan destiné à attirer les investisseurs\n• Basket féminin : le BC CNSS termine 5e d’Afrique en battant 1° de Agosto\n• Vrai ou faux : la vidéo de Fally Ipupa et Léa Salamé dans un bureau est truquée par IA\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "fally-ipupa-lea-salame-video-bureau-ia",
+   "verdict": "faux",
+   "affirmation": "Une vidéo montrerait le chanteur Fally Ipupa et la journaliste française Léa Salamé ensemble dans un bureau.",
+   "explication": [
+    "Selon Balobaki Check, la séquence a été fabriquée à l’aide de l’intelligence artificielle : elle ne montre pas une vraie rencontre entre les deux personnalités.",
+    "Les vérificateurs ont retrouvé la version d’origine sur le compte TikTok du créateur Lebreziani, où elle est signalée comme générée par IA. Son auteur explique avoir voulu faire rire.",
+    "La vidéo est apparue après la polémique née en France d’une danse, bien réelle, du chanteur avec la journaliste sur France 2 le 21 novembre."
+   ],
+   "ou": "Instagram, X, TikTok",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/fally-ipupa-lea-salame-quand-une-video-authentique-attire-une-autre-manipulee-par-lintelligence-artificielle/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "sange-frn-fardc-versions-contraires",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Sange, verrou d’Uvira : des sources locales annoncent sa chute, l’armée dément",
+   "chapo": "Plusieurs sources locales affirment que les rebelles du FRN ont pris dimanche la cité de Sange, au nord d’Uvira. L’armée et le gouvernement provincial du Sud-Kivu démentent.",
+   "texte": [
+    "Des combats ont éclaté dimanche 20 décembre dans la plaine de la Ruzizi. Selon des sources locales jointes par Actualite.cd, le FRN, coalition dirigée par Joseph Kabila et issue de l’AFC/M23, est entré dans Sange et les FARDC s’en sont retirées. La cité se trouve sur la route nationale 5, à 36 km d’Uvira selon ce média, 38,5 km selon Une.cd.",
+    "L’armée parle de « fausses rumeurs ». Le capitaine Sylvain Bijanu, porte-voix de la 33e région militaire, affirme en revanche que quatre drones ont visé des civils à Sange dimanche. Le porte-parole du gouvernement provincial, Didier Kabi, assure que les FARDC tiennent leurs positions, dénonce une campagne de désinformation et appelle au calme.",
+    "La situation exacte sur place n’a pas pu être établie de façon indépendante, et aucun bilan n’a été communiqué. Une source évoque une progression des rebelles vers Runingu et Kiliba. Certaines sources présentent Kiliba comme la dernière position avant Uvira, où siègent actuellement les institutions provinciales.",
+    "L’OCHA comptait jeudi plus de 156 000 déplacés dans le territoire d’Uvira depuis le 20 novembre. Le soutien du Rwanda à la rébellion est documenté par l’ONU ; Kigali le conteste."
+   ],
+   "lieu": "Sange (Sud-Kivu)",
+   "photo": {
+    "src": "photos/wm-sange-frn-fardc-versions-contraires.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   },
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/20/sud-kivu-ce-que-lon-sait-de-la-situation-sange"
+    },
+    {
+     "nom": "Une.cd",
+     "url": "https://www.une.cd/sud-kivu-la-cite-de-sange-situee-a-moins-de-40-km-duvira-passe-sous-controle-du-frn"
+    },
+    {
+     "nom": "Une.cd",
+     "url": "https://www.une.cd/sud-kivu-le-gouvernement-provincial-dement-la-chute-de-sange"
+    }
+   ]
+  },
+  {
+   "id": "ebola-tedros-treve-mabalako",
+   "rub": "rdc",
+   "kicker": "Santé · Ebola",
+   "titre": "Ebola : le chef de l’OMS réclame une trêve et se rend à Mabalako",
+   "chapo": "En visite en RDC, le Dr Tedros Adhanom Ghebreyesus demande une pause des combats dans toutes les régions touchées. L’épidémie a fait 6 800 morts depuis mai, selon l’OMS.",
+   "texte": [
+    "Après Kinshasa, Rwampara et Beni, le directeur général de l’OMS s’est rendu dimanche à Mabalako, au Nord-Kivu. Deux attaques y ont tué près de 100 civils en novembre et déplacé environ 34 000 personnes. Cinq malades d’Ebola et un millier de contacts à haut risque ont pris la fuite.",
+    "Au 18 décembre, l’organisation recensait plus de 13 500 cas confirmés de cette épidémie due au virus Bundibugyo. Elle compte aussi 138 attaques contre les soins de santé, qui ont fait 7 morts et 42 blessés. Six décès sur dix surviennent hors des centres de traitement.",
+    "L’OMS rappelle que le taux de survie peut atteindre 80 % quand les malades sont soignés tôt. À Rwampara, en Ituri, le Dr Tedros a inauguré le cinquième site de l’essai vaccinal Tumaini, qui a déjà recruté plus de 755 participants. Son message : « Le meilleur remède, c’est la paix »."
+   ],
+   "lieu": "Mabalako (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "ONU Info",
+     "url": "https://news.un.org/fr/story/2026/12/1160046"
+    }
+   ]
+  },
+  {
+   "id": "referendum-mbata-250000-signatures",
+   "rub": "rdc",
+   "kicker": "Politique · Constitution",
+   "titre": "Référendum : l’Union sacrée veut 250 000 signatures avant le 31 décembre",
+   "chapo": "Le secrétaire permanent de l’Union sacrée, André Mbata, demande aux partis de la majorité de collecter les signatures nécessaires pour déclencher un référendum constitutionnel.",
+   "texte": [
+    "Dans un message aux chefs des partis et regroupements de la coalition au pouvoir, André Mbata les presse de signer les premiers et de mobiliser leurs militants. La collecte doit couvrir Kinshasa, les provinces, la diaspora et les territoires occupés des deux Kivu. Les cartons de signatures sont attendus au plus tard le 31 décembre.",
+    "Selon Une.cd, la loi sur le référendum promulguée en novembre prévoit une pétition d’au moins 250 000 Congolais, déposée auprès du chef de l’État. Celui-ci mettrait ensuite en place une commission, avant la convocation d’une Constituante.",
+    "Le projet est disputé. Comme nous l’avons rapporté le 18 décembre, la coalition d’opposition C64 y voit une manœuvre de maintien au pouvoir."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Une.cd",
+     "url": "https://www.une.cd/referendum-en-rdc-andre-mbata-appelle-les-membres-de-lunion-sacree-a-collecter-250-000-signatures-avant-le-31-decembre"
+    }
+   ]
+  },
+  {
+   "id": "kongo-central-shabani-convoque-19-deputes",
+   "rub": "rdc",
+   "kicker": "Politique · Kongo-Central",
+   "titre": "Kongo-Central : le ministre de l’Intérieur convoque le bureau et 19 députés",
+   "chapo": "Motion de censure contre le gouvernement Bilolo, pétitions contre deux membres du bureau : face à la crise à l’Assemblée provinciale, Jacquemain Shabani appelle les élus à Kinshasa.",
+   "texte": [
+    "Le vice-Premier ministre chargé de l’Intérieur a convoqué le président de l’Assemblée provinciale, les membres du bureau et 19 députés pétitionnaires, selon un message officiel daté du 17 décembre et cité par la presse. Il y est question de « consultations », sans ordre du jour précis.",
+    "La veille, deux pétitions réunissant chacune 19 signatures, selon leurs initiateurs, avaient été déposées contre le vice-président de l’Assemblée, Pierre Kabangu Nsalambi, et la questeure, Rachel Diazanguka Nsona.",
+    "Le 17 décembre, une motion de censure a en outre visé le gouvernement du gouverneur Grâce Bilolo. Ses auteurs invoquent des soupçons de détournement, le non-respect présumé de recommandations de la Cour des comptes et l’insécurité sur la nationale 1. L’article consulté ne donne pas la réaction des personnes visées."
+   ],
+   "lieu": "Matadi / Kinshasa",
+   "sources": [
+    {
+     "nom": "Mediacongo.net",
+     "url": "https://www.mediacongo.net/article-actualite-170786_tension_a_l_assemblee_provinciale_du_kongo_central_jacquemain_shabani_convoque_les_19_deputes_petitionnaires.html"
+    }
+   ]
+  },
+  {
+   "id": "kinshasa-67-carrefours-embouteillages-fetes",
+   "rub": "rdc",
+   "kicker": "Vie quotidienne · Kinshasa",
+   "titre": "Kinshasa : 67 carrefours réorganisés contre les embouteillages des fêtes",
+   "chapo": "Le gouverneur Daniel Bumba a ordonné samedi le déplacement d’arrêts de bus et de marchés pirates. Le stationnement prolongé des poids lourds le long des chaussées est interdit.",
+   "texte": [
+    "Les mesures ont été arrêtées lors d’une réunion spéciale du comité provincial de sécurité. Des équipes mixtes de la police se relaieront dans 67 carrefours jugés sensibles, avec l’appui de la brigade de régulation routière.",
+    "Selon le ministre provincial des Transports, Jésus-Noël Sheke, la régie des fourrières doit aussi évacuer sans délai les épaves et les véhicules abandonnés. Les contrevenants s’exposent à des sanctions."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/19/festivites-de-fin-dannee-daniel-bumba-ordonne-la-delocalisation-des-arrets-et-la"
+    }
+   ]
+  },
+  {
+   "id": "electricite-incitations-60-jours",
+   "rub": "economie",
+   "kicker": "Énergie · Investissements",
+   "titre": "Électricité : 60 jours pour un plan destiné à attirer les investisseurs",
+   "chapo": "Félix Tshisekedi a demandé vendredi au gouvernement des incitations pour les investisseurs du secteur électrique. Un rapport est attendu dans les 60 jours.",
+   "texte": [
+    "La demande a été formulée lors de la 105e réunion du Conseil des ministres. Le secteur est ouvert au privé depuis une loi de 2014, mais les investissements restent insuffisants. Le président veut des règles prévisibles, des procédures lisibles et des contrats respectés.",
+    "Les pistes citées comprennent des allègements fiscaux et douaniers, des tarifs plus prévisibles et des partenariats entre producteurs d’électricité et entreprises minières. L’objectif affiché est de soutenir l’industrie, dont la transformation des minerais sur place.",
+    "Les ministres de l’Électricité et des Mines doivent d’abord consulter la Chambre des mines, la FEC, la SNEL, le régulateur et les producteurs indépendants. Le rapport devra dresser la liste des obstacles et des projets prioritaires."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/20/rdc-un-delai-de-60-jours-accorde-au-gouvernement-pour-mettre-en-place-des-mesures"
+    }
+   ]
+  },
+  {
+   "id": "hub-national-commerce-numerique-addinn",
+   "rub": "economie",
+   "kicker": "Commerce · Numérique",
+   "titre": "Commerce : Kinshasa prépare un hub national pour numériser les formalités",
+   "chapo": "Le ministère du Commerce extérieur a réuni vendredi services de l’État et entreprises autour d’un futur hub national. But affiché : réduire les délais et les coûts des échanges.",
+   "texte": [
+    "Le ministre Julien Paluku explique que la réforme permettra aux systèmes informatiques des différents services de communiquer entre eux. Elle doit être intégrée au nouveau code du commerce.",
+    "La société tunisienne ADDINN, spécialisée dans la numérisation, doit apporter son expertise. Son président, Dhia Hedfi, estime que l’outil facilitera les échanges dans la zone de libre-échange continentale africaine. L’ambassadeur de Tunisie a pris part à l’atelier.",
+    "Le compte rendu du ministère consulté ne donne ni coût ni date de mise en service."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Ministère du Commerce extérieur",
+     "url": "https://commerce.gouv.cd/detailsActualites?id=960"
+    }
+   ]
+  },
+  {
+   "id": "basket-cnss-cinquieme-wbla",
+   "rub": "sports",
+   "kicker": "Basket · WBLA",
+   "titre": "Basket féminin : le BC CNSS termine 5e d’Afrique en battant 1° de Agosto",
+   "chapo": "Au Caire, les Congolaises ont dominé dimanche le club angolais 58-44 dans le match pour la cinquième place de la Women’s Basketball League Africa.",
+   "texte": [
+    "Les deux équipes étaient à égalité à la pause (31-31). Le CNSS a fait la différence au troisième quart-temps, remporté 13 à 2. Djelika Tounkara a terminé avec 16 points et 10 rebonds.",
+    "La veille, le club de Kinshasa avait renversé les Ivoiriennes de la FBA (59-48) grâce à un dernier quart-temps gagné 20-4. Il avait perdu contre cette même équipe en phase de groupes (45-60)."
+   ],
+   "lieu": "Le Caire (Égypte)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/20/basketballwbla-le-bc-cnss-decroche-la-5e-place-en-dominant-le-1deg-de-agosto"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/index.php/2026/12/19/basketballwbla-le-bc-cnss-dompte-la-fba-et-soffre-une-finale-pour-la-5e-place"
+    }
+   ]
+  },
+  {
+   "id": "tennis-essiso-coupe-du-congo",
+   "rub": "sports",
+   "kicker": "Tennis · Coupe du Congo",
+   "titre": "Tennis : Moïse Essiso, du Nord-Kivu, remporte la 11e Coupe du Congo",
+   "chapo": "Le joueur du Nord-Kivu a battu samedi le Kinois Arnold Ikondo en trois sets, en finale messieurs seniors, sur les courts du Cercle de Kinshasa.",
+   "texte": [
+    "Moïse Essiso a gagné la première manche 6-2, avant de céder la deuxième sur le même score. Il s’est imposé 6-3 dans le set décisif.",
+    "La compétition était organisée par la Fédération de tennis de la RDC, que dirige Georges Koshi."
+   ],
+   "lieu": "Gombe (Kinshasa)",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/20/tennis-moise-essiso-sacre-champion-de-la-11-edition-de-la-coupe-du-congo"
+    }
+   ]
+  },
+  {
+   "id": "kasai-89-ecoles-secondaires-paaf",
+   "rub": "culture",
+   "kicker": "Éducation · Grand Kasaï",
+   "titre": "Éducation : 89 écoles secondaires en chantier dans les deux Kasaï",
+   "chapo": "Les travaux ont été lancés pour 42 établissements publics au Kasaï-Central et 47 au Kasaï-Oriental, avec un financement de la Banque mondiale.",
+   "texte": [
+    "La ministre de l’Éducation nationale, Raïssa Malu, a posé la première pierre mercredi à Kananga. Au Kasaï-Oriental, le gouverneur Jean-Paul Mbwebwa Kapo a fait de même vendredi dans le territoire de Tshilenge.",
+    "Les plans prévoient notamment des salles de classe, des laboratoires, des cantines et un accès à l’eau. Au Kasaï-Central, les travaux doivent durer dix mois. Pour le Kasaï-Oriental, la source consultée ne donne pas de date d’achèvement.",
+    "Ces chantiers relèvent du PAAF, un projet consacré à l’apprentissage et à l’autonomisation des filles, qui prévoit 145 écoles dans dix provinces. Il s’agit aussi de préparer la gratuité en 7e et 8e années, annoncée pour septembre 2027."
+   ],
+   "lieu": "Kananga / Tshilenge",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/19/kasai-central-lancement-des-travaux-de-construction-de-42-ecoles-secondaires-dans-le"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/19/kasai-oriental-les-travaux-de-construction-de-47-ecoles-secondaires-publiques-lances"
+    }
+   ]
+  },
+  {
+   "id": "burundi-dement-drones-frn-minembwe",
+   "rub": "inter",
+   "kicker": "Burundi · Est de la RDC",
+   "titre": "Drones à Minembwe : l’armée burundaise rejette les accusations du FRN",
+   "chapo": "Les rebelles du FRN accusent le Burundi d’avoir servi de base à des frappes au Sud-Kivu. L’armée burundaise parle d’allégations mensongères et se dit prête à défendre son territoire.",
+   "texte": [
+    "Dans un communiqué de samedi, le FRN affirme que des bombardements sur Minembwe et Rugezi ont fait 12 morts et 35 blessés. Ce bilan n’a pas été vérifié de façon indépendante. La rébellion dit vouloir en tirer « toutes les conséquences », des propos lus par la presse comme une menace de riposte.",
+    "Le porte-parole de l’armée burundaise, le général de brigade Gaspard Baratuza, a démenti dimanche. Il répond notamment aux accusations sur l’usage de l’aéroport de Bujumbura, régi selon lui par les normes internationales. Le chef de la diplomatie, Édouard Bizimana, avait déjà écarté toute responsabilité de son pays.",
+    "Des troupes burundaises combattent aux côtés des FARDC dans la plaine de la Ruzizi. Le 9 décembre, le FRN disait avoir obtenu de Gitega des assurances de neutralité."
+   ],
+   "lieu": "Bujumbura / Minembwe",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/20/rdc-larmee-burundaise-rejette-les-accusations-du-frn-et-se-dit-prete-defendre-son"
+    },
+    {
+     "nom": "Mediacongo.net",
+     "url": "https://www.mediacongo.net/article-actualite-170850_guerre_a_l_est_menace_par_le_frn_le_burundi_refuse_de_ceder_a_l_intimidation.html"
+    }
+   ]
+  },
+  {
+   "id": "tshisekedi-ndjamena-deby-facilitation",
+   "rub": "inter",
+   "kicker": "Tchad · Diplomatie",
+   "titre": "Tchad : Tshisekedi à N’Djaména, au lendemain du lancement d’une facilitation",
+   "chapo": "Le président congolais est arrivé samedi soir au Tchad pour une visite de travail et a rencontré Mahamat Idriss Déby. Un ministre congolais vient d’y être chargé de consulter les exilés.",
+   "texte": [
+    "Félix Tshisekedi a été accueilli à l’aéroport par le Premier ministre Allah Maye Halina. Selon des médias tchadiens, les deux présidents se sont ensuite entretenus au Palais Toumaï. Ni le programme détaillé ni les résultats de l’entretien n’ont été rendus publics.",
+    "La veille, le ministre congolais du Tourisme, Didier Mazenga, avait annoncé le début de sa mission de facilitation au Tchad. Le président Déby la lui a confiée le 7 décembre. Il pourra consulter les exilés politiques et politico-militaires.",
+    "Félix Tshisekedi avait lui-même été désigné en 2022 facilitateur de la transition tchadienne par les États d’Afrique centrale."
+   ],
+   "lieu": "N’Djaména",
+   "sources": [
+    {
+     "nom": "APA News",
+     "url": "https://fr.apanews.net/diplomacy/tchad-rdc-felix-tshisekedi-en-visite-de-travail-a-ndjamena/"
+    },
+    {
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/chad-tshisekedi-ndjamena-working-visit-deby-talks-mazenga-facilitation-exiles-20261220"
+    },
+    {
+     "nom": "Mediacongo.net",
+     "url": "https://www.mediacongo.net/article-actualite-170851_rdc_tchad_felix_tshisekedi_a_n_djamena_pour_consolider_un_partenariat_strategique.html"
+    }
+   ]
+  },
+  {
+   "id": "bruxelles-diaspora-congolaise-contre-marche",
+   "rub": "inter",
+   "kicker": "Diaspora · Belgique",
+   "titre": "Bruxelles : la diaspora congolaise se mobilise contre une marche rivale",
+   "chapo": "Des associations congolaises ont organisé vendredi une contre-marche pacifique à Bruxelles. Elles visaient une manifestation qu’elles attribuent à des ressortissants rwandais.",
+   "texte": [
+    "Le Front uni pour la RDC, la Ligue des patriotes et l’association Le Chant du Coq reprochent aux organisateurs de l’autre marche d’utiliser les symboles congolais pour des messages hostiles à Kinshasa. Ils les accusent aussi d’instrumentaliser la communauté banyamulenge.",
+    "Les participants ont affiché leur soutien aux autorités et à l’armée congolaises. Ils réclament le retrait des troupes rwandaises, l’application de la résolution 2773 de l’ONU et des sanctions contre Paul Kagame et Joseph Kabila.",
+    "L’article consulté ne rapporte pas la version des organisateurs de la marche contestée et ne donne pas le nombre de manifestants."
+   ],
+   "lieu": "Bruxelles",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/19/bruxelles-la-diaspora-congolaise-fait-barrage-une-marche-organisee-par-des"
+    }
+   ]
+  },
+  {
+   "id": "soudan-nyala-drone-13-civils",
+   "rub": "inter",
+   "kicker": "Soudan · Guerre",
+   "titre": "Soudan : 13 civils, dont quatre enfants, tués par un drone à Nyala",
+   "chapo": "Un terrain de football a été touché samedi dans un camp de déplacés du Darfour du Sud. Une ONG soudanaise accuse l’armée, qui n’a pas réagi.",
+   "texte": [
+    "Le bilan est donné par Emergency Lawyers, une organisation de défense des droits. L’OCHA évoque de son côté des dizaines de civils tués et des centaines de blessés dans l’ensemble des frappes de la journée, dont l’une sur un marché.",
+    "Nyala est tenue par les Forces de soutien rapide, en guerre contre l’armée depuis avril 2023. Dimanche, des combattants alliés à l’armée ont été envoyés en renfort à Gedaref, dans l’est du pays."
+   ],
+   "lieu": "Nyala (Soudan)",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+    }
+   ]
+  },
+  {
+   "id": "etats-unis-refugies-somaliens-expulsion",
+   "rub": "inter",
+   "kicker": "États-Unis · Somalie",
+   "titre": "États-Unis : environ 4 400 réfugiés somaliens menacés d’expulsion",
+   "chapo": "Washington ouvre la voie à l’expulsion des réfugiés somaliens qui n’ont pas de carte de résident permanent. Le secrétaire d’État Marco Rubio invoque la sécurité nationale.",
+   "texte": [
+    "La décision, annoncée vendredi, permet au ministère de la Sécurité intérieure d’engager des procédures d’expulsion. Le département d’État évoque une menace terroriste venant de Somalie, sans donner de détails. La Maison Blanche parle de plus de 4 400 personnes.",
+    "Plus de 150 000 Somaliens ont été admis comme réfugiés aux États-Unis depuis 1991. Un réfugié peut demander la carte de résident après un an de présence dans le pays."
+   ],
+   "lieu": "Washington",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence"
+    }
+   ]
+  },
+  {
+   "id": "gabon-bilie-by-nze-seconde-procedure",
+   "rub": "inter",
+   "kicker": "Gabon · Justice",
+   "titre": "Gabon : l’opposant Bilie-By-Nze visé par une seconde procédure en prison",
+   "chapo": "Détenu depuis avril, l’ancien Premier ministre est aussi inculpé d’incitation à la violence, selon son avocat. Celui-ci dénonce une persécution politique, ce que la présidence rejette.",
+   "texte": [
+    "Alain-Claude Bilie-By-Nze, battu par Brice Oligui Nguema à la présidentielle de 2025, est en prison pour des accusations d’abus de confiance et d’escroquerie portant sur des faits de 2008.",
+    "Son avocat, Thierry Nguia, a révélé vendredi à l’AFP que la nouvelle inculpation remonte à juin. Il affirme que son client est à l’isolement à Libreville depuis près de neuf mois et n’a vu un juge d’instruction pour la première fois que le 5 novembre. La justice a rejeté sa dernière demande de liberté provisoire."
+   ],
+   "lieu": "Libreville",
+   "photo": {
+    "src": "photos/wm-gabon-bilie-by-nze-seconde-procedure.jpg",
+    "legende": "Vue aérienne du bord de mer de Libreville, en 2025 (image d’illustration)",
+    "credit": "Image : Shirmy25 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Libreville_bord_de_mer.jpg",
+    "lieu": "Libreville"
+   },
+   "sources": [
+    {
+     "nom": "Africanews",
+     "url": "https://www.africanews.com/2026/12/19/gabon-opposition-leader-faces-second-lawsuit-while-in-jail/"
+    }
+   ]
+  }
+ ]
+}
