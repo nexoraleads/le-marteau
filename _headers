@@ -8,3 +8,16 @@
   Cache-Control: no-cache
 /manifest.webmanifest
   Content-Type: application/manifest+json
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: no-cache
+/news-sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: no-store
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: no-cache
+/site-assets/*
+  Cache-Control: no-cache
+/site-assets/images/*
+  Cache-Control: public, max-age=31536000, immutable
