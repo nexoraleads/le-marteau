@@ -35,6 +35,8 @@
  "articles": [
   {
    "id": "kanda-diamala-sando-trois-livres",
+   "lang": "fr",
+   "type": "promotion",
    "rub": "culture",
    "kicker": "Littérature",
    "titre": "Kanda Diamala Sando entre sur la scène éditoriale internationale",
@@ -349,6 +351,9 @@
   },
   {
    "id": "kanda-diamala-sando-trois-livres-de",
+   "lang": "de",
+   "type": "promotion",
+   "translationOf": "kanda-diamala-sando-trois-livres",
    "rub": "culture",
    "kicker": "Literatur · Deutsch",
    "titre": "Kanda Diamala Sando betritt die internationale Literaturbühne",
