@@ -1,17 +1,17 @@
 {
  "date": "2026-12-21",
- "maj": "2026-12-21T06:14:30+01:00",
- "une": "sange-frn-fardc-versions-contraires",
+ "maj": "2026-12-21T18:30:18+01:00",
+ "une": "kanda-diamala-sando-trois-livres",
  "chiffre": {
   "valeur": "156 000",
   "texte": "C’est le nombre de déplacés, au moins, dans le territoire d’Uvira depuis le 20 novembre, selon l’OCHA.",
   "article": "sange-frn-fardc-versions-contraires"
  },
  "langues": {
-  "ln": "Bato mingi ya esika balobi ete batomboki ya FRN bazwaki na mokolo ya lomingo mboka Sange, na nord ya Uvira. Limpinga ya mboka mpe guvernema ya etuka ya Sud-Kivu baboyi makambo yango.",
-  "sw": "Vyanzo kadhaa vya eneo hilo vinasema waasi wa FRN waliteka Jumapili mji mdogo wa Sange, kaskazini mwa Uvira. Jeshi na serikali ya jimbo la Kivu Kusini wanakanusha habari hizo."
+  "ln": "Mokomi Kanda Diamala Sando abimisi babuku misato oyo ezali koteka na Amazon. Babuku yango elobeli kelasi, boyangeli, mayele ya masini (IA) mpe lobi ya République démocratique du Congo.",
+  "sw": "Mwandishi Kanda Diamala Sando ametoa vitabu vitatu vinavyopatikana kwenye Amazon. Vinazungumzia elimu, utawala, akili bandia na mustakabali wa Jamhuri ya Kidemokrasia ya Kongo."
  },
- "whatsapp": "*LE MARTEAU* – Édition du lundi 21 décembre 2026\n\n🔨 À la une : Sange, verrou d’Uvira : des sources locales annoncent sa chute, l’armée dément\n• Ebola : le chef de l’OMS réclame une trêve et se rend à Mabalako\n• Électricité : 60 jours pour un plan destiné à attirer les investisseurs\n• Basket féminin : le BC CNSS termine 5e d’Afrique en battant 1° de Agosto\n• Vrai ou faux : la vidéo de Fally Ipupa et Léa Salamé dans un bureau est truquée par IA\n\nLire le journal : https://lemarteaurdc.com",
+ "whatsapp": "*LE MARTEAU* – Édition du lundi 21 décembre 2026\n\n🔨 À la une : Kanda Diamala Sando entre sur la scène éditoriale internationale\n• Sange, verrou d’Uvira : des sources locales annoncent sa chute, l’armée dément\n• Ebola : le chef de l’OMS réclame une trêve et se rend à Mabalako\n• Basket féminin : le BC CNSS termine 5e d’Afrique en battant 1° de Agosto\n• Vrai ou faux : la vidéo de Fally Ipupa et Léa Salamé dans un bureau est truquée par IA\n\nLire le journal : https://lemarteaurdc.com",
  "verif": [
   {
    "id": "fally-ipupa-lea-salame-video-bureau-ia",
@@ -33,6 +33,133 @@
  ],
  "photos": [],
  "articles": [
+  {
+   "id": "kanda-diamala-sando-trois-livres",
+   "rub": "culture",
+   "kicker": "Littérature",
+   "titre": "Kanda Diamala Sando entre sur la scène éditoriale internationale",
+   "chapo": "Du Congo au monde : une plume qui interroge le passé, questionne le présent et invite à repenser l'avenir. L'éducation, la gouvernance, l'intelligence artificielle et le devenir de la République démocratique du Congo au cœur d'une nouvelle aventure littéraire.",
+   "corps": [
+    [
+     "p",
+     "Duisburg, Allemagne – 21 décembre 2026."
+    ],
+    [
+     "p",
+     "Il est des livres qui divertissent, d'autres qui instruisent, et d'autres encore qui dérangent les certitudes et invitent à réfléchir autrement."
+    ],
+    [
+     "p",
+     "Avec la disponibilité de ses premiers ouvrages sur Amazon, l'auteur et entrepreneur KANDA DIAMALA SANDO franchit une nouvelle étape de son parcours intellectuel et éditorial."
+    ],
+    [
+     "p",
+     "À travers son initiative KDS ÉDITIONS, il entend contribuer à la circulation internationale des idées, à la valorisation de la mémoire historique africaine et à la réflexion sur les grandes transformations de notre époque."
+    ],
+    [
+     "h2",
+     "Le diplôme est-il encore un passeport pour la vie ?"
+    ],
+    [
+     "p",
+     "Dans son ouvrage « Le diplôme face à l'obsolescence accélérée en République démocratique du Congo : la fin du passeport à vie », l'auteur soulève une interrogation fondamentale : à quoi sert un diplôme lorsque les connaissances et les compétences évoluent plus rapidement que les systèmes éducatifs ?"
+    ],
+    [
+     "p",
+     "À l'heure de l'intelligence artificielle, de la révolution numérique et des mutations du marché du travail, ce livre invite les étudiants, les enseignants, les parents, les entrepreneurs et les décideurs à repenser la formation, le mérite et l'apprentissage tout au long de la vie."
+    ],
+    [
+     "p",
+     "Également disponible en anglais sous le titre « Degrees in the Age of Accelerated Obsolescence in the Democratic Republic of the Congo: The End of the Lifetime Passport », cet essai ouvre le débat à un lectorat international."
+    ],
+    [
+     "h2",
+     "De Kasa-Vubu à Tshisekedi : le paradoxe d'une nation riche"
+    ],
+    [
+     "p",
+     "Avec « De Kasa-Vubu à Tshisekedi : La République des ventres affamés », Kanda Diamala Sando aborde une autre question majeure : comment expliquer la persistance de la pauvreté dans un pays doté d'immenses ressources naturelles et humaines ?"
+    ],
+    [
+     "p",
+     "Sur 175 pages, l'auteur propose une lecture critique de l'histoire politique, sociale et économique du Congo, de son indépendance à nos jours."
+    ],
+    [
+     "p",
+     "Au-delà des présidents et des régimes successifs, l'ouvrage interroge les mécanismes de gouvernance, les responsabilités institutionnelles et les perspectives de transformation nationale."
+    ],
+    [
+     "p",
+     "Il constitue une invitation au débat, à la mémoire et à la responsabilité collective."
+    ],
+    [
+     "h2",
+     "KDS ÉDITIONS : une ambition intellectuelle sans frontières"
+    ],
+    [
+     "p",
+     "Cette aventure éditoriale traduit une volonté de rapprocher les lecteurs africains, européens et internationaux autour de sujets qui dépassent les frontières géographiques."
+    ],
+    [
+     "p",
+     "KDS ÉDITIONS entend promouvoir une littérature accessible, engagée dans la réflexion et ouverte aux innovations de notre siècle."
+    ],
+    [
+     "p",
+     "Son ambition : faire du livre un instrument de connaissance, de dialogue et de développement."
+    ],
+    [
+     "h2",
+     "Trois publications désormais accessibles sur Amazon"
+    ],
+    [
+     "p",
+     "• Le diplôme face à l'obsolescence accélérée — Version française, Kindle : 6,99 €."
+    ],
+    [
+     "p",
+     "• Degrees in the Age of Accelerated Obsolescence — Version anglaise, Kindle : 7,45 €."
+    ],
+    [
+     "p",
+     "• De Kasa-Vubu à Tshisekedi : La République des ventres affamés — Version brochée, 175 pages : 18,08 €."
+    ],
+    [
+     "note",
+     "Prix affichés sur Amazon Allemagne au moment de l'annonce, susceptibles d'évoluer."
+    ],
+    [
+     "p",
+     "Découvrez l'ensemble des publications sur la page officielle de l'auteur : https://www.amazon.de/stores/author/B0HX4X8NFK/allbooks"
+    ],
+    [
+     "p",
+     "Le lancement de ces ouvrages marque le début d'une aventure littéraire tournée vers l'avenir."
+    ],
+    [
+     "pull",
+     "Car écrire, c'est aussi transmettre. Lire, c'est questionner. Et comprendre, c'est déjà commencer à transformer."
+    ],
+    [
+     "end",
+     "KDS ÉDITIONS – Le livre au service de la mémoire, de la réflexion et du développement."
+    ]
+   ],
+   "auteur": "KDS Éditions / LE MARTEAU",
+   "lieu": "Duisburg, Allemagne",
+   "photo": {
+    "src": "photos/kanda-diamala-sando-trois-livres.jpg",
+    "legende": "L’auteur Kanda Diamala Sando et l’affiche de ses trois ouvrages.",
+    "credit": "Photo : KDS Éditions",
+    "lieu": "Duisburg"
+   },
+   "sources": [
+    {
+     "nom": "Page de l’auteur sur Amazon",
+     "url": "https://www.amazon.de/stores/author/B0HX4X8NFK/allbooks"
+    }
+   ]
+  },
   {
    "id": "sange-frn-fardc-versions-contraires",
    "rub": "rdc",
@@ -217,6 +344,125 @@
     {
      "nom": "7sur7.cd",
      "url": "https://7sur7.cd/2026/12/20/tennis-moise-essiso-sacre-champion-de-la-11-edition-de-la-coupe-du-congo"
+    }
+   ]
+  },
+  {
+   "id": "kanda-diamala-sando-trois-livres-de",
+   "rub": "culture",
+   "kicker": "Literatur · Deutsch",
+   "titre": "Kanda Diamala Sando betritt die internationale Literaturbühne",
+   "chapo": "Vom Kongo in die Welt: Ein Autor hinterfragt die Vergangenheit, analysiert die Gegenwart und eröffnet neue Zukunftsperspektiven. Bildung, künstliche Intelligenz, Regierungsführung und gesellschaftliche Entwicklung stehen im Mittelpunkt eines neuen literarischen Projekts.",
+   "corps": [
+    [
+     "p",
+     "Duisburg, Deutschland – 21. Dezember 2026."
+    ],
+    [
+     "p",
+     "Manche Bücher unterhalten. Andere vermitteln Wissen. Und wieder andere stellen grundlegende Überzeugungen infrage und regen zum Umdenken an."
+    ],
+    [
+     "p",
+     "Mit der Veröffentlichung seiner ersten auf Amazon verfügbaren Werke beginnt für den Autor und Unternehmer KANDA DIAMALA SANDO ein neues Kapitel seines literarischen Schaffens."
+    ],
+    [
+     "p",
+     "Mit seiner Verlagsinitiative KDS ÉDITIONS möchte er den internationalen Austausch von Ideen fördern, das historische Gedächtnis Afrikas stärken und zur Diskussion über die großen Herausforderungen unserer Zeit beitragen."
+    ],
+    [
+     "h2",
+     "Ist ein Hochschulabschluss noch ein Reisepass fürs Leben?"
+    ],
+    [
+     "p",
+     "In seinem Buch „Le diplôme face à l'obsolescence accélérée en République démocratique du Congo : la fin du passeport à vie“ beschäftigt sich der Autor mit einer grundlegenden Frage:"
+    ],
+    [
+     "p",
+     "Welchen Wert hat ein Bildungsabschluss in einer Welt, in der Wissen und berufliche Kompetenzen immer schneller veralten?"
+    ],
+    [
+     "p",
+     "Angesichts künstlicher Intelligenz, digitaler Transformation und eines sich wandelnden Arbeitsmarktes lädt das Werk Studierende, Lehrkräfte, Eltern, Unternehmer und politische Entscheidungsträger dazu ein, Bildung und lebenslanges Lernen neu zu denken."
+    ],
+    [
+     "p",
+     "Die englischsprachige Ausgabe „Degrees in the Age of Accelerated Obsolescence in the Democratic Republic of the Congo: The End of the Lifetime Passport“ macht diese Diskussion auch einem internationalen Publikum zugänglich."
+    ],
+    [
+     "h2",
+     "Ein reiches Land und eine arme Bevölkerung – wie lässt sich dieser Widerspruch erklären?"
+    ],
+    [
+     "p",
+     "In seinem zweiten Werk „De Kasa-Vubu à Tshisekedi : La République des ventres affamés“ setzt sich Kanda Diamala Sando kritisch mit der politischen, sozialen und wirtschaftlichen Geschichte des Kongo auseinander."
+    ],
+    [
+     "p",
+     "Auf 175 Seiten untersucht der Autor historische Entwicklungen, institutionelle Verantwortung und die Herausforderungen nationaler Entwicklung seit der Unabhängigkeit."
+    ],
+    [
+     "p",
+     "Das Buch lädt zur kritischen Auseinandersetzung mit Geschichte, Regierungsführung und gesellschaftlicher Verantwortung ein."
+    ],
+    [
+     "h2",
+     "KDS ÉDITIONS – Literatur ohne Grenzen"
+    ],
+    [
+     "p",
+     "Die Verlagsinitiative verfolgt das Ziel, afrikanische, europäische und internationale Leser durch Wissen, Geschichte und gesellschaftliche Reflexion miteinander zu verbinden."
+    ],
+    [
+     "p",
+     "Bücher sollen nicht nur informieren, sondern auch neue Denkweisen ermöglichen und den internationalen Dialog fördern."
+    ],
+    [
+     "h2",
+     "Jetzt auf Amazon erhältlich"
+    ],
+    [
+     "p",
+     "• Le diplôme face à l'obsolescence accélérée – Französisch, Kindle: 6,99 €."
+    ],
+    [
+     "p",
+     "• Degrees in the Age of Accelerated Obsolescence – Englisch, Kindle: 7,45 €."
+    ],
+    [
+     "p",
+     "• De Kasa-Vubu à Tshisekedi – Französisch, Taschenbuch, 175 Seiten: 18,08 €."
+    ],
+    [
+     "note",
+     "Preise zum Zeitpunkt der Ankündigung auf Amazon Deutschland. Änderungen vorbehalten."
+    ],
+    [
+     "p",
+     "Entdecken Sie die Bücher auf der offiziellen Amazon-Autorenseite: https://www.amazon.de/stores/author/B0HX4X8NFK/allbooks"
+    ],
+    [
+     "pull",
+     "Schreiben bedeutet, Wissen weiterzugeben. Lesen bedeutet, Fragen zu stellen. Verstehen bedeutet, Veränderung möglich zu machen."
+    ],
+    [
+     "end",
+     "KDS ÉDITIONS – Bücher im Dienst der Erinnerung, des Denkens und der Entwicklung."
+    ]
+   ],
+   "auteur": "KDS Éditions / LE MARTEAU",
+   "lieu": "Duisburg, Deutschland",
+   "photo": {
+    "src": "photos/kanda-diamala-sando-trois-livres.jpg",
+    "legende": "Der Autor Kanda Diamala Sando und das Plakat zu seinen drei Büchern.",
+    "credit": "Photo : KDS Éditions",
+    "lieu": "Duisburg"
+   },
+   "sources": [
+    {
+     "nom": "Amazon-Autorenseite",
+     "url": "https://www.amazon.de/stores/author/B0HX4X8NFK/allbooks"
     }
    ]
   },
