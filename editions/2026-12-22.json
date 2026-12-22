@@ -1,0 +1,396 @@
+{
+ "date": "2026-12-22",
+ "maj": "2026-12-22T06:30:00+01:00",
+ "une": "kinshasa-mont-ngafula-glissements-20-morts",
+ "chiffre": {
+  "valeur": "13 566",
+  "texte": "C’est le nombre de cas confirmés d’Ebola en RDC au 18 décembre, pour 6 800 décès, selon l’OMS.",
+  "article": "ebola-tedros-fin-mission-securite-riposte"
+ },
+ "langues": {
+  "ln": "Mabele ekweyaki na bandako na komini ya Mont-Ngafula, na Kinshasa, nsima ya mbula makasi ya butu ya lomingo kino mokolo ya liboso. Bakonzi ya komini balobi ete bato 20 to koleka bakufi, mpe bazali kaka koluka bato mosusu na Matadi-Kibala.",
+  "sw": "Maporomoko ya ardhi yaliyosababishwa na mvua kubwa usiku wa Jumapili kuamkia Jumatatu yameua watu wasiopungua 20 katika wilaya ya Mont-Ngafula, mjini Kinshasa, kwa mujibu wa mamlaka za wilaya. Shughuli za kuwatafuta waathiriwa wengine zilikuwa zikiendelea huko Matadi-Kibala."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du mardi 22 décembre 2026\n\n🔨 À la une : Kinshasa : au moins 20 morts dans des glissements de terrain à Mont-Ngafula\n• Uvira : le FRN poursuit son offensive, l’ONU rouvre la porte du Sud-Kivu à la MONUSCO\n• Ebola : Tshisekedi demande à l’armée de protéger les équipes de la riposte\n• Or monétaire : le FMI demande d’évaluer le programme d’achat de la BCC\n• UNIFFAC U15 : les Léopardeaux battent le Congo et filent en demi-finales\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "kinshasa-mont-ngafula-glissements-20-morts",
+   "rub": "rdc",
+   "kicker": "Intempéries · Kinshasa",
+   "titre": "Kinshasa : au moins 20 morts dans des glissements de terrain à Mont-Ngafula",
+   "chapo": "Des pluies torrentielles tombées dans la nuit de dimanche à lundi ont provoqué des éboulements dans plusieurs quartiers de Mont-Ngafula. Les autorités municipales font état d’au moins 20 morts.",
+   "texte": [
+    "Il a plu sans interruption de dimanche soir, vers 20 heures, jusqu’au petit matin de lundi. Des pans de colline se sont effondrés sur des habitations à Matadi-Kibala, Bianda, Kimbondo, Musangu, Matadi-Mayo, Tshibanda et sur le Plateau 2, selon Reporter.cd.",
+    "Les bilans ont évolué tout au long de la journée. Un représentant des sinistrés a d’abord dit avoir compté neuf corps. La municipalité a ensuite annoncé 18 morts et 15 maisons emportées pour le seul quartier de Matadi-Kibala, où un mur de soutènement aurait cédé. Le bourgmestre adjoint, Zeze Selemani, a parlé d’au moins 20 morts dans l’ensemble de la commune, dont huit enfants, cinq femmes et sept hommes, selon l’ACP. Les recherches se poursuivaient lundi soir.",
+    "L’agence météorologique Mettelsat avait annoncé le 9 décembre des pluies supérieures à la normale jusqu’en février 2027. Matadi-Kibala avait déjà été frappé en décembre 2022. Le programme de relogement des sinistrés lancé en 2024 reste inachevé, selon plusieurs médias."
+   ],
+   "lieu": "Mont-Ngafula (Kinshasa)",
+   "sources": [
+    {
+     "nom": "Reporter.cd",
+     "url": "https://www.reporter.cd/kinshasa-le-bilan-des-eboulements-a-mont-ngafula-revu-a-la-hausse-avec-au-moins-20-morts/"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/kinshasa-des-glissements-de-terrain-meurtriers-et-des-degats-materiels-signales-matadi"
+    },
+    {
+     "nom": "Afrik.com",
+     "url": "https://www.afrik.com/kinshasa-matadi-kibala-de-nouveau-endeuille-quatre-ans-apres-les-pluies-meurtrieres"
+    }
+   ]
+  },
+  {
+   "id": "uvira-frn-offensive-monusco-sud-kivu",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Uvira : le FRN poursuit son offensive, l’ONU rouvre la porte du Sud-Kivu à la MONUSCO",
+   "chapo": "Les combats se poursuivent dans la plaine de la Ruzizi, au nord d’Uvira. Le Conseil de sécurité autorise la mission de l’ONU à rouvrir une base au Sud-Kivu.",
+   "texte": [
+    "Selon Actualite.cd, des affrontements sont signalés à Kyanyunda, Nyakabere et Kabunambo. Le sort de Sange reste disputé : des sources locales affirment que la rébellion du FRN, dirigée par Joseph Kabila et issue de l’AFC/M23, s’en est emparée le 20 décembre, ce que l’armée et le gouvernement provincial démentent.",
+    "À New York, le Conseil de sécurité a adopté à l’unanimité, vendredi, la résolution 2845. Elle prolonge le mandat de la MONUSCO jusqu’au 20 décembre 2027 et lui permet d’installer une base de taille limitée au Sud-Kivu, province qu’elle avait quittée en juin 2024.",
+    "Le soutien du Rwanda au FRN est documenté par des rapports de l’ONU ; Kigali le conteste. Pendant ce temps, Félix Tshisekedi multiplie les déplacements : N’Djaména samedi, puis Lomé dimanche."
+   ],
+   "lieu": "Uvira (Sud-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/rdc-alors-que-le-frn-poursuit-ses-offensives-vers-uvira-lonu-ouvre-la-voie-une-presence"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/21/actualite/revue-de-presse/congo-nouveau-ces-cadres-qui-rendent-la-tache-difficile"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-uvira-frn-offensive-monusco-sud-kivu.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "ebola-tedros-fin-mission-securite-riposte",
+   "rub": "rdc",
+   "kicker": "Santé · Ebola",
+   "titre": "Ebola : Tshisekedi demande à l’armée de protéger les équipes de la riposte",
+   "chapo": "Le chef de l’État a donné des instructions au ministre de la Défense après la multiplication des attaques contre les structures de santé. Le directeur de l’OMS a terminé dimanche sa mission en RDC.",
+   "texte": [
+    "Les consignes ont été données lors du Conseil des ministres du vendredi 18 décembre. Selon l’OMS, 138 attaques contre des établissements de santé ont été recensées depuis la déclaration de l’épidémie, le 15 mai, faisant sept morts et 42 blessés.",
+    "Au 18 décembre, l’organisation comptait 13 566 cas confirmés et 6 800 décès. Le Dr Tedros Adhanom Ghebreyesus a achevé dimanche sa troisième visite dans le pays depuis mai, passant par Kinshasa, l’Ituri et le Nord-Kivu. À Rwampara, il a ouvert un cinquième site d’essai du vaccin Tumaini.",
+    "Il renouvelle son appel au Conseil de sécurité pour des trêves humanitaires d’au moins six mois au Nord-Kivu, en Ituri et dans le Haut-Uele. « Nous avons besoin de paix pour enrayer Ebola », a-t-il résumé."
+   ],
+   "lieu": "Kinshasa / Ituri",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/ebola-en-rdc-felix-tshisekedi-donne-des-instructions-fermes-au-ministre-de-la-defense"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/ebola-en-rdc-au-terme-de-sa-mission-tedros-ghebreyesus-reitere-son-appel-lonu-pour-des"
+    }
+   ]
+  },
+  {
+   "id": "kabuya-temps-additionnel-mandat-2028",
+   "rub": "rdc",
+   "kicker": "Politique · Mandat présidentiel",
+   "titre": "Mandat de Tshisekedi : Augustin Kabuya réclame un « temps additionnel »",
+   "chapo": "Le secrétaire général de l’UDPS estime que la guerre a fait perdre du temps au chef de l’État, dont le dernier mandat constitutionnel s’achève en 2028.",
+   "texte": [
+    "Dans une interview en lingala, Augustin Kabuya compare sa demande aux minutes ajoutées par l’arbitre à la fin d’un match de football. « Nous allons récupérer le temps perdu », a-t-il lancé, jugant un départ de Félix Tshisekedi inenvisageable dans le contexte sécuritaire actuel.",
+    "Ces propos s’ajoutent à la campagne lancée par l’Union sacrée pour réunir 250 000 signatures en faveur d’un référendum constitutionnel avant le 31 décembre. En mai, le chef de l’État avait jugé hypothétique la tenue des élections de 2028 tant que durerait la guerre.",
+    "L’opposition accuse le pouvoir d’instrumentaliser la situation sécuritaire pour se maintenir au-delà de 2028."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/fin-du-dernier-mandat-de-tshisekedi-en-2028-augustin-kabuya-reclame-un-temps-additionnel"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/21/actualite/revue-de-presse/congo-nouveau-ces-cadres-qui-rendent-la-tache-difficile"
+    }
+   ]
+  },
+  {
+   "id": "washington-fdlr-calendrier-desarmement",
+   "rub": "rdc",
+   "kicker": "Sécurité · FDLR",
+   "titre": "FDLR : Washington presse Kinshasa de publier son calendrier de désarmement",
+   "chapo": "Devant le Conseil de sécurité, les États-Unis ont demandé à la RDC de présenter rapidement son plan contre les FDLR, et d’accepter sans condition une trêve humanitaire d’un mois.",
+   "texte": [
+    "L’ambassadeur américain Jeff Bartos s’est exprimé vendredi, lors du renouvellement du mandat de la MONUSCO. La nouvelle résolution autorise la mission à appuyer le plan congolais de désarmement et de cantonnement. Washington demande aussi au Rwanda de souscrire à une pause humanitaire renouvelable, dans le cadre du processus de Doha.",
+    "Selon Félix Tshisekedi, le plan opérationnel a été validé le 10 novembre. Il affirme qu’au moins 806 personnes, dont 218 combattants FDLR, ont été rapatriées au Rwanda depuis décembre 2025. Une source citée par Actualite.cd espère une première vague d’opérations d’ici fin janvier 2027.",
+    "Kigali conteste ce bilan : le ministre Olivier Nduhungirehe estime que les FDLR ne sont pas neutralisées et accuse Kinshasa de les soutenir. La RDC, elle, exige le retrait immédiat des troupes rwandaises, comme le prévoit la résolution 2773."
+   ],
+   "lieu": "New York / Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/rdc-washington-demande-kinshasa-de-preciser-son-calendrier-de-desarmement-des-fdlr"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/rdc-washington-appelle-kinshasa-accepter-sans-condition-une-treve-humanitaire-dun-mois"
+    }
+   ]
+  },
+  {
+   "id": "ituri-codeco-largu-attaque",
+   "rub": "rdc",
+   "kicker": "Sécurité · Ituri",
+   "titre": "Ituri : nouvelle attaque attribuée à la CODECO près de Largu, un mort",
+   "chapo": "Trois jours après l’attaque de Boki, un village du groupement Buku, en territoire de Djugu, a été visé lundi à l’aube. Plus de 300 chèvres ont été pillées, selon la société civile.",
+   "texte": [
+    "L’attaque a eu lieu vers 4 heures du matin à Dhesa, près du centre commercial de Largu. Selon le coordonnateur de la société civile, Charité Banza Bavi, un homme d’une quarantaine d’années a été tué. Les FARDC et des Casques bleus de la MONUSCO sont intervenus.",
+    "Vendredi, une attaque attribuée à la même milice à Boki avait fait onze morts parmi les civils, selon la société civile. Des familles ont fui ; certaines passent la nuit à l’hôpital général de Drodro. La société civile demande l’intervention du gouverneur militaire de l’Ituri."
+   ],
+   "lieu": "Djugu (Ituri)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/ituri-une-nouvelle-attaque-attribuee-la-codeco-fait-un-mort-et-provoque-des-pillages"
+    }
+   ]
+  },
+  {
+   "id": "fmi-bcc-programme-achat-or",
+   "rub": "economie",
+   "kicker": "Finances · Banque centrale",
+   "titre": "Or monétaire : le FMI demande d’évaluer le programme d’achat de la BCC",
+   "chapo": "Le Fonds monétaire international recommande à la Banque centrale du Congo d’évaluer la première phase de ses achats d’or artisanal avant d’aller plus loin.",
+   "texte": [
+    "La BCC a récemment reçu ses premiers lingots d’or monétaire certifiés aux normes de la LBMA, issus d’or artisanal congolais. Il s’agit d’une première livraison sur une commande totale de cinq tonnes.",
+    "Pour le FMI, il faut d’abord examiner en profondeur la mise en œuvre initiale du programme. Son directeur général adjoint, M. Okamura, invite aussi la BCC à rester prudente, prête à resserrer sa politique si l’inflation repart, et à limiter ses interventions sur le marché des changes aux cas de forte volatilité.",
+    "Ces recommandations accompagnent les revues des deux programmes du FMI avec la RDC, conclues le 18 décembre."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/bcc-le-fmi-recommande-une-evaluation-du-programme-dachat-dor"
+    }
+   ]
+  },
+  {
+   "id": "fmi-croissance-dette-ebola",
+   "rub": "economie",
+   "kicker": "Conjoncture · FMI",
+   "titre": "Croissance : Ebola freine l’économie, mais la dette reste contenue selon le FMI",
+   "chapo": "Le FMI note un léger ralentissement de l’activité en 2026, sous l’effet d’Ebola et d’autres chocs. La croissance resterait au-dessus de 5 % et l’inflation un peu au-dessus de 9 %.",
+   "texte": [
+    "Le conseil d’administration du Fonds a conclu le 18 décembre la quatrième revue de la Facilité élargie de crédit et la troisième de la Facilité pour la résilience et la durabilité. Elles débloquent environ 489,3 et 265,7 millions de dollars.",
+    "Selon le FMI, le risque de surendettement reste modéré. Le ministère des Finances annonce un déficit limité à 0,7 % du PIB et une croissance de 5,6 % attendue en 2027.",
+    "Les montants rapportés par la presse diffèrent : 755 millions de dollars au total selon certains journaux, 771 millions selon d’autres, qui incluent une enveloppe pour la riposte contre Ebola."
+   ],
+   "lieu": "Kinshasa / Washington",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/rdc-ebola-et-dautres-chocs-pesent-sur-lactivite-economique-tandis-que-la-dette-publique"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/21/actualite/revue-de-presse/congo-nouveau-ces-cadres-qui-rendent-la-tache-difficile"
+    }
+   ]
+  },
+  {
+   "id": "infantino-kinshasa-visite-fecofa",
+   "rub": "sports",
+   "kicker": "Football · FIFA",
+   "titre": "Gianni Infantino à Kinshasa : le président de la FIFA salue l’élan des Léopards",
+   "chapo": "Arrivé dimanche pour une visite de travail, le patron du football mondial doit rencontrer plusieurs présidents de fédérations de la sous-région.",
+   "texte": [
+    "Gianni Infantino a salué le parcours récent des Léopards et la nouvelle gouvernance de la FECOFA, présidée par Véron Mosengo-Omba. Il a décrit Félix Tshisekedi comme un passionné de football.",
+    "Selon plusieurs médias, la visite s’inscrit dans les consultations sur la succession de Patrice Motsepe à la tête de la CAF. L’article d’Actualite.cd ne donne pas de détails sur ce point. La veille, le président de la FIFA était à Brazzaville."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/fifacaf-gianni-infantino-en-consultation-kinshasa-pour-trouver-le-successeur-de-patrice"
+    },
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-21-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "leopardeaux-u15-demi-finales-uniffac",
+   "rub": "sports",
+   "kicker": "Football · Jeunes",
+   "titre": "UNIFFAC U15 : les Léopardeaux battent le Congo et filent en demi-finales",
+   "chapo": "Les jeunes Congolais se sont imposés 1-0 face aux Diables rouges U15, dimanche à Libreville. Ils défendront leur titre dans le dernier carré.",
+   "texte": [
+    "Le but de la victoire a été inscrit par Elie Lobwa, au stade de l’INJS de Libreville.",
+    "Chez les seniors, le Congo-Brazzaville a nommé dimanche le Sénégalais Omar Daf à la tête des Diables rouges, en remplacement de Claude Le Roy."
+   ],
+   "lieu": "Libreville (Gabon)",
+   "sources": [
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-21-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-sanga-balende-simba-nul",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Sanga Balende arrache le nul face à Simba de Kolwezi (1-1)",
+   "chapo": "À Mbuji-Mayi, les locaux ont égalisé sur penalty après l’ouverture du score des visiteurs. Lupopo, leader, se déplace ce mardi chez Malole.",
+   "texte": [
+    "Les deux équipes étaient à égalité sans but à la pause, au stade Tshikisha. Simba de Kolwezi a ouvert le score au retour des vestiaires, avant que Sanga Balende n’égalise sur penalty.",
+    "La 13e journée se poursuit cette semaine : Malole reçoit Saint-Éloi Lupopo ce mardi à 13 h GMT, New Soger accueille le TP Mazembe mercredi, et le FC Renaissance affronte JSK jeudi."
+   ],
+   "lieu": "Mbuji-Mayi",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/index.php/2026/12/21/ligue-1-sanga-balende-ceinture-par-simba-de-kolwezi"
+    },
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-de-la-semaine-22-24-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "gaz-mawete-aura-fest-kinshasa",
+   "rub": "culture",
+   "kicker": "Musique · Concerts",
+   "titre": "Gaz Mawete attendu en concert à Kinshasa les 26 et 27 décembre",
+   "chapo": "Le chanteur se produira deux soirs au Grand Tambour du Centre culturel et artistique des pays d’Afrique centrale, dans le cadre de l’Aura Fest.",
+   "texte": [
+    "Les deux concerts, organisés par AuraCongo Events, sont présentés comme un prélude à un futur concert de l’artiste au Stade des Martyrs, dont la date n’a pas été précisée. Les portes ouvriront à 16 h 30.",
+    "Les billets standard, VIP et VVIP coûtent 40, 70 et 150 dollars ; ils étaient proposés à 30, 50 et 100 dollars en prévente, selon l’annonce."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Strong2kin Moov",
+     "url": "https://www.strong2kinmoov.com/2026/10/06/gaz-mawete-en-concert-a-kinshasa-les-26-et-27-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "kayikwamba-diplomatie-priorites-2027",
+   "rub": "inter",
+   "kicker": "Diplomatie · Diaspora",
+   "titre": "Diplomatie : Thérèse Kayikwamba fixe quatre priorités pour 2027",
+   "chapo": "La ministre des Affaires étrangères, chargée aussi de la Diaspora, a présenté lundi sa feuille de route lors des vœux au personnel du ministère.",
+   "texte": [
+    "Thérèse Kayikwamba Wagner a rappelé les étapes de 2026 : la XIIIe Conférence diplomatique, l’adoption d’une première doctrine nationale de politique étrangère et un projet de statut du corps des diplomates.",
+    "Pour 2027, elle annonce quatre axes : appliquer cette doctrine, moderniser et numériser le ministère, améliorer les conditions de travail des agents et réformer l’Académie diplomatique. Elle a redit que la paix dans l’Est reste la priorité absolue."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Netic-news",
+     "url": "https://netic-news.net/diplomatie-congolaise-apres-les-avancees-de-2026-therese-kayikwamba-devoile-ses-priorites-pour-2027"
+    }
+   ]
+  },
+  {
+   "id": "soudan-du-sud-87-millions-faim",
+   "rub": "inter",
+   "kicker": "Soudan du Sud · Humanitaire",
+   "titre": "Soudan du Sud : un record de 8,7 millions de personnes menacées par la faim",
+   "chapo": "Selon la FAO, l’UNICEF et le PAM, 58 % de la population analysée sera en insécurité alimentaire grave entre avril et juillet 2027. Cinq comtés risquent la famine.",
+   "texte": [
+    "C’est environ 900 000 personnes de plus qu’en 2026. Quelque 111 000 seraient en situation de catastrophe, contre 73 000 cette année. Akobo, Uror, Nyirol, Nasir et Ulang, dans l’est du pays, sont les plus exposés.",
+    "Environ 2,2 millions d’enfants de moins de cinq ans souffrent ou souffriront de malnutrition aiguë. Les agences citent le conflit, les sécheresses liées à El Niño, l’inflation et les effets de la guerre au Soudan voisin. Le comité d’examen de la famine devait rendre ses conclusions sur Nyirol d’ici le 22 décembre."
+   ],
+   "lieu": "Juba",
+   "sources": [
+    {
+     "nom": "UNICEF",
+     "url": "https://www.unicef.org/southsudan/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child"
+    },
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612110254.html"
+    }
+   ]
+  },
+  {
+   "id": "aes-sommet-ouagadougou-23-decembre",
+   "rub": "inter",
+   "kicker": "Sahel · AES",
+   "titre": "Sahel : les chefs d’État de l’AES attendus mercredi à Ouagadougou",
+   "chapo": "Le troisième sommet de la Confédération des États du Sahel (Burkina Faso, Mali, Niger) se tient le 23 décembre. Les ministres préparent la rencontre depuis dimanche.",
+   "texte": [
+    "Les ministres des trois pays sont réunis dans la capitale burkinabè depuis le 20 décembre. Le Premier ministre burkinabè a évoqué une banque confédérale et la libre circulation parmi les dossiers.",
+    "Le sommet doit faire le bilan de la deuxième année de la Confédération. Le précédent s’était tenu à Bamako le 23 décembre 2025 : le capitaine Ibrahim Traoré avait alors succédé au général Assimi Goïta à la présidence pour un an."
+   ],
+   "lieu": "Ouagadougou",
+   "sources": [
+    {
+     "nom": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/aes-troisieme-sommet-chefs-etat-23-decembre-2026-ouagadougou/"
+    },
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612210270.html"
+    }
+   ]
+  },
+  {
+   "id": "guinee-premieres-senatoriales",
+   "rub": "inter",
+   "kicker": "Guinée · Élections",
+   "titre": "Guinée : premières sénatoriales, résultats attendus sous 48 heures",
+   "chapo": "Plus de 8 700 grands électeurs ont voté dimanche pour pourvoir 54 des 81 sièges du nouveau Sénat. Le dernier tiers sera nommé par le président.",
+   "texte": [
+    "Le Sénat est créé par la Constitution adoptée par référendum en septembre 2025. Les sénateurs sont élus par les conseillers régionaux et communaux, et non au suffrage direct.",
+    "Selon la direction générale des élections, les résultats étaient attendus dans les 24 à 48 heures. Aux législatives de mai, la mouvance du président Mamadi Doumbouya avait obtenu plus de 80 % des sièges ; une partie de l’opposition avait appelé au boycott."
+   ],
+   "lieu": "Conakry",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612210270.html"
+    },
+    {
+     "nom": "Afrique sur 7",
+     "url": "https://www.afrique-sur7.fr/elections-senatoriales-guinee-20-decembre"
+    }
+   ]
+  },
+  {
+   "id": "gabon-600-interpellations-immigration",
+   "rub": "inter",
+   "kicker": "Gabon · Immigration",
+   "titre": "Gabon : plus de 600 interpellations lors d’une opération contre l’immigration irrégulière",
+   "chapo": "Une opération des forces de sécurité a visé le Grand Libreville. Des expulsions ont été décidées, sans que les nationalités ni le calendrier soient rendus publics.",
+   "texte": [
+    "Selon le bilan des responsables, rapporté au conditionnel par Gabonreview, plus de 600 personnes auraient été interpellées à Libreville, Owendo et Akanda, dont des étrangers en situation irrégulière et des hébergeurs présumés. Mangroves, débarcadères et fumoirs à poisson ont été visés.",
+    "Une réunion avec les chancelleries s’est tenue samedi. Le ministère de l’Intérieur affirme que les opérations respectent les procédures légales et les droits fondamentaux."
+   ],
+   "lieu": "Libreville",
+   "sources": [
+    {
+     "nom": "Gabonreview",
+     "url": "https://www.gabonreview.com/immigration-clandestine-plus-de-600-personnes-interpellees-lors-dune-vaste-operation-a-libreville/"
+    },
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612210270.html"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-gabon-600-interpellations-immigration.jpg",
+    "legende": "Vue aérienne du bord de mer de Libreville, en 2025 (image d’illustration)",
+    "credit": "Image : Shirmy25 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Libreville_bord_de_mer.jpg",
+    "lieu": "Libreville"
+   }
+  }
+ ]
+}
