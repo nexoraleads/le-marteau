@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "maj": "2026-12-22T06:30:00+01:00",
+ "maj": "2026-12-22T15:25:00+01:00",
  "une": "kinshasa-mont-ngafula-glissements-20-morts",
  "chiffre": {
   "valeur": "13 566",
@@ -11,7 +11,7 @@
   "ln": "Mabele ekweyaki na bandako na komini ya Mont-Ngafula, na Kinshasa, nsima ya mbula makasi ya butu ya lomingo kino mokolo ya liboso. Bakonzi ya komini balobi ete bato 20 to koleka bakufi, mpe bazali kaka koluka bato mosusu na Matadi-Kibala.",
   "sw": "Maporomoko ya ardhi yaliyosababishwa na mvua kubwa usiku wa Jumapili kuamkia Jumatatu yameua watu wasiopungua 20 katika wilaya ya Mont-Ngafula, mjini Kinshasa, kwa mujibu wa mamlaka za wilaya. Shughuli za kuwatafuta waathiriwa wengine zilikuwa zikiendelea huko Matadi-Kibala."
  },
- "whatsapp": "*LE MARTEAU* – Édition du mardi 22 décembre 2026\n\n🔨 À la une : Kinshasa : au moins 20 morts dans des glissements de terrain à Mont-Ngafula\n• Uvira : le FRN poursuit son offensive, l’ONU rouvre la porte du Sud-Kivu à la MONUSCO\n• Ebola : Tshisekedi demande à l’armée de protéger les équipes de la riposte\n• Or monétaire : le FMI demande d’évaluer le programme d’achat de la BCC\n• UNIFFAC U15 : les Léopardeaux battent le Congo et filent en demi-finales\n\nLire le journal : https://lemarteaurdc.com",
+ "whatsapp": "*LE MARTEAU* – Édition du mardi 22 décembre 2026\n\n🔨 À la une : Kinshasa : au moins 20 morts dans des glissements de terrain à Mont-Ngafula\n• Uvira : le FRN poursuit son offensive, l’ONU rouvre la porte du Sud-Kivu à la MONUSCO\n• Ebola : Tshisekedi demande à l’armée de protéger les équipes de la riposte\n• Or monétaire : le FMI demande d’évaluer le programme d’achat de la BCC\n• Littérature : Kanda Diamala Sando publie le roman « Ce que vendent les vivants »\n\nLire le journal : https://lemarteaurdc.com",
  "verif": [],
  "photos": [],
  "articles": [
@@ -259,6 +259,81 @@
     {
      "nom": "Sport News Africa",
      "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-de-la-semaine-22-24-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "kanda-diamala-sando-ce-que-vendent-les-vivants",
+   "rub": "culture",
+   "kicker": "Littérature",
+   "titre": "Littérature : de Duisburg au Congo, Kanda Diamala Sando publie un roman qui interroge le prix de l'héritage ancestral",
+   "chapo": "MASONGA ÉDITIONS franchit une nouvelle étape de son développement international avec la publication, ce 22 décembre 2026, du roman « Ce que vendent les vivants ».",
+   "corps": [
+    [
+     "p",
+     "Auteur et entrepreneur congolais résidant en Allemagne, Kanda Diamala Sando propose une œuvre romanesque au croisement du suspense, de la mémoire collective et des grands enjeux de notre époque."
+    ],
+    [
+     "p",
+     "L'intrigue, qui relie Duisburg, Kinshasa, Kikwit et Kaelo, entraîne le lecteur dans une enquête où le trafic de pangolins révèle des conflits autrement plus profonds : la marchandisation des traditions, la corruption et les responsabilités individuelles face à l'héritage des générations précédentes."
+    ],
+    [
+     "p",
+     "Deuxième tome de « Ce que mangent les ancêtres », ce nouveau roman peut également se lire indépendamment."
+    ],
+    [
+     "p",
+     "Cette publication s'inscrit dans l'ambition internationale de MASONGA ÉDITIONS : favoriser la circulation des œuvres littéraires entre les espaces francophone, germanophone et anglophone."
+    ],
+    [
+     "h2",
+     "Informations pratiques"
+    ],
+    [
+     "p",
+     "• Auteur : Kanda Diamala Sando"
+    ],
+    [
+     "p",
+     "• Titre : Ce que vendent les vivants"
+    ],
+    [
+     "p",
+     "• Format : livre broché, 256 pages"
+    ],
+    [
+     "p",
+     "• ISBN : 978-1-291-35109-5"
+    ],
+    [
+     "p",
+     "• Prix : 19,90 €"
+    ],
+    [
+     "p",
+     "• Disponibilité : librairie Lulu"
+    ],
+    [
+     "p",
+     "Commander le livre : https://www.lulu.com/fr/shop/kanda-diamala-sando/ce-que-vendent-les-vivants/paperback/product-je4m259.html?page=1&pageSize=4"
+    ],
+    [
+     "end",
+     "LE MARTEAU — Frapper juste. Informer vrai."
+    ]
+   ],
+   "auteur": "MASONGA Éditions / LE MARTEAU",
+   "lieu": "Duisburg, Allemagne",
+   "photo": {
+    "src": "photos/kanda-diamala-sando-ce-que-vendent-les-vivants.jpg",
+    "legende": "Couverture du roman « Ce que vendent les vivants », de Kanda Diamala Sando (Masonga Éditions).",
+    "credit": "Photo : Masonga Éditions",
+    "lieu": "Duisburg"
+   },
+   "sources": [
+    {
+     "nom": "Page du livre sur Lulu",
+     "url": "https://www.lulu.com/fr/shop/kanda-diamala-sando/ce-que-vendent-les-vivants/paperback/product-je4m259.html?page=1&pageSize=4"
     }
    ]
   },
