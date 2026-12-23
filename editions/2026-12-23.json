@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-23",
+ "maj": "2026-12-23T07:30:00+01:00",
+ "une": "treve-humanitaire-kinshasa-condition-rwanda",
+ "chiffre": {
+  "valeur": "22",
+  "texte": "C’est le nombre de sociétés non éligibles relevées par l’ARSP dans la liste des fournisseurs de MMG Kinsevere.",
+  "article": "arsp-mmg-kinsevere-sous-traitance"
+ },
+ "langues": {
+  "ln": "Amerika esengi ete bitumba etelema sanza moko na Est ya RDC, mpe ekoki kozongisama lisusu. Guvernema ya Kinshasa elobi ete ekoki te koboya likanisi yango, kasi esengi ete Rwanda endima mpenza kotosa yango.",
+  "sw": "Marekani inaomba mapigano yasitishwe kwa mwezi mmoja, unaoweza kurefushwa, mashariki mwa DRC. Serikali ya Kinshasa inasema haiwezi kupinga wazo hilo, lakini inataka Rwanda ijitolee kweli kuliheshimu."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du mercredi 23 décembre 2026\n\n🔨 À la une : Trêve d’un mois dans l’Est : Kinshasa ne dit pas non, mais pose une condition au Rwanda\n• Djugu : nouvelles attaques contre des sites de déplacés, tirs autour de l’hôpital de Drodro\n• Sous-traitance : l’ARSP ordonne à MMG Kinsevere de rompre avec 22 sociétés non éligibles\n• Linafoot : Mazembe défie New Soger sans Molindo ni Mwamba\n• Burundi : des experts de l’ONU dénoncent la détention de réfugiés banyamulenge\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "treve-humanitaire-kinshasa-condition-rwanda",
+   "rub": "rdc",
+   "kicker": "Sécurité · Est de la RDC",
+   "titre": "Trêve d’un mois dans l’Est : Kinshasa ne dit pas non, mais pose une condition au Rwanda",
+   "chapo": "Washington demande un arrêt des hostilités d’un mois, renouvelable, dans l’Est de la RDC. Kinshasa dit ne pas pouvoir s’opposer à l’idée, mais exige un engagement effectif du Rwanda.",
+   "texte": [
+    "Les États-Unis, médiateurs entre la RDC et le Rwanda, réclament un arrêt immédiat des hostilités dans l’Est du pays pour une durée d’un mois, renouvelable. La demande a été formulée par Jeff Bartos, représentant permanent adjoint des États-Unis à l’ONU, après le vote de la résolution qui prolonge le mandat de la MONUSCO. Washington appelle Kinshasa à l’accepter sans condition et Kigali à la soutenir.",
+    "Lors d’un briefing lundi 21 décembre, le porte-parole du gouvernement, Patrick Muyaya, a déclaré : « Nous ne pouvons pas nous opposer à une telle idée ». Il a toutefois lié l’accord de Kinshasa à un engagement réel du Rwanda, qu’il accuse de bombarder de manière continue le territoire congolais.",
+    "Sur le terrain, les accusations se croisent. Le FRN (ex-AFC/M23) accuse les FARDC et leurs alliés d’avoir bombardé Minembwe et Rugezi le samedi 19 décembre, faisant selon lui 12 morts et 35 blessés, et met aussi en cause un drone parti de Bujumbura. Ces chiffres n’ont pas été vérifiés de manière indépendante."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/22/treve-humanitaire-nous-ne-pouvons-pas-nous-opposer-une-telle-idee-repete-kinshasa-mais"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/22/actualite/securite/guerre-dans-lest-de-la-rdc-une-treve-humanitaire-dun-mois-envisagee-1"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-treve-humanitaire-kinshasa-condition-rwanda.jpg",
+    "legende": "Vue de Bukavu et d’une baie du lac Kivu depuis les hauteurs de la ville, en 2020 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Bukavu,_DR_congo,_2020.jpg",
+    "lieu": "Bukavu (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "fardc-ekenge-offensive-rwandaise-sange",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Sud-Kivu : l’armée accuse le Rwanda d’une offensive sur plusieurs axes, Sange disputée",
+   "chapo": "Le porte-parole des FARDC, le général Sylvain Ekenge, affirme que l’armée rwandaise mène une « guerre aéroterrestre » dans les deux Kivu. Selon lui, personne ne contrôle Sange, où les combats se poursuivent.",
+   "texte": [
+    "Lors d’un briefing de presse lundi 21 décembre, le général Sylvain Ekenge a cité plusieurs fronts : Lubero, Masisi-Walikale, Kalehe, Walungu, Minembwe et l’axe Kamanyola-Uvira. Il affirme que l’armée rwandaise est appuyée par des forces spéciales, des « mercenaires », des drones et des chars.",
+    "Selon le porte-parole, les troupes rwandaises sont entrées en RDC par Bugarama, ville rwandaise située face à Kamanyola, la semaine dernière. Après des pertes à Luvungi, plus de 3 000 hommes auraient été déployés avec de l’artillerie. Il accuse aussi Kigali de bombarder des localités habitées.",
+    "L’armée dément par ailleurs que le FRN contrôle Sange, dans le nord du territoire d’Uvira : selon le général Ekenge, aucun camp ne tient la localité et les combats sont durs. Ces affirmations sont celles des FARDC ; les articles consultés ne rapportent pas de réaction du Rwanda."
+   ],
+   "lieu": "Kinshasa / Sud-Kivu",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/22/guerre-dans-lest-les-fardc-accusent-le-rwanda-de-recourir-des-mercenaires"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/22/actualite/securite/sylvain-ekenge-personne-ne-controle-sange-les-combats-sont-durs"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-armee-congolaise-dement-que-le-frn-de-kabila-controle-sange"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-fardc-ekenge-offensive-rwandaise-sange.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "djugu-codeco-sites-deplaces-drodro",
+   "rub": "rdc",
+   "kicker": "Sécurité · Ituri",
+   "titre": "Djugu : nouvelles attaques contre des sites de déplacés, tirs autour de l’hôpital de Drodro",
+   "chapo": "Des attaques attribuées à la CODECO ont visé mardi les sites de déplacés de Rhôe et Djangi, en Ituri. Des tirs ont été entendus près de l’hôpital général de Drodro.",
+   "texte": [
+    "Les attaques ont été signalées le 22 décembre dans le territoire de Djugu. Elles concernent les sites de déplacés de Rhôe et Djangi ainsi que le centre commercial de Largu. Dès 5 heures du matin, des coups de feu ont retenti près de l’hôpital général de référence de Drodro.",
+    "Selon Charité Bavi, coordonnateur de la société civile de la chefferie des Bahema Nord, l’hôpital était encerclé. Ces violences suivent des attaques survenues les 18 et 21 décembre dans la même chefferie, qui ont fait des morts, entraîné des vols de bétail et poussé des habitants à fuir.",
+    "Aucun bilan officiel consolidé n’était disponible au moment de la publication. L’armée s’est dite prête à en finir avec les miliciens de la CRP et de la CODECO, selon 7sur7.cd."
+   ],
+   "lieu": "Djugu (Ituri)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/22/rdc-nouvelles-attaques-armees-contre-des-sites-de-deplaces-rhoe-et-djangi-djugu-tirs"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/22/ituri-larmee-se-dit-prete-en-finir-avec-les-miliciens-de-la-crp-et-de-la-codeco"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-djugu-codeco-sites-deplaces-drodro.jpg",
+    "legende": "Vue aérienne de la forêt de l’Ituri, en 2015 (image d’illustration)",
+    "credit": "Image : MONUSCO Photos (Abel Kavanagh) / Wikimedia Commons, CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_(20874628148).jpg",
+    "lieu": "Ituri"
+   }
+  },
+  {
+   "id": "ebola-sakombi-treve-de-noel",
+   "rub": "rdc",
+   "kicker": "Santé · Ebola",
+   "titre": "Ebola : la députée Cathy Sakombi Moleka plaide pour une « trêve de Noël »",
+   "chapo": "De retour d’une mission dans l’Est avec le directeur général de l’OMS, la députée de Budjala demande l’arrêt des combats dans les zones touchées par Ebola. Elle soutient l’idée de trêves humanitaires d’au moins six mois.",
+   "texte": [
+    "Cathy Sakombi Moleka, élue de Budjala (Sud-Ubangi), a accompagné Tedros Adhanom Ghebreyesus et d’autres parlementaires de Bunia à Beni. Elle réclame aussi des corridors sécurisés et la protection du personnel médical. « Osons une trêve de Noël », a-t-elle lancé.",
+    "Selon les chiffres de l’OMS cités par Actualite.cd, la RDC comptait au 18 décembre 13 566 cas confirmés et 6 800 décès, et 138 attaques contre les services de santé ont été recensées depuis mai. À Mabalako, plus de 128 000 personnes sont déplacées et environ un millier de contacts restent introuvables.",
+    "L’OMS rappelle qu’une prise en charge rapide donne 80 % de chances de survie, alors que six décès sur dix surviennent hors des centres de traitement."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/22/rdc-la-deputee-cathy-sakombi-moleka-plaide-pour-une-treve-de-noel-face-ebola"
+    }
+   ]
+  },
+  {
+   "id": "ensemble-mukebayi-porte-parole",
+   "rub": "rdc",
+   "kicker": "Politique · Opposition",
+   "titre": "Ensemble pour la République : Mike Mukebayi nommé porte-parole du parti de Katumbi",
+   "chapo": "Le parti de Moïse Katumbi a désigné Hugues-Michel Mike Mukebayi Nkoso comme porte-parole, avec Lokondo Wina pour adjoint. La décision a été signée lundi à Bruxelles.",
+   "texte": [
+    "La décision n°027 d’Ensemble pour la République a été signée à Bruxelles le lundi 21 décembre 2026, sur proposition du secrétaire général du parti. Elle invoque « la nécessité et l’urgence », sans préciser d’autre motif.",
+    "Le texte entre en vigueur dès sa signature et abroge les dispositions contraires, dont une décision du 9 mars 2023."
+   ],
+   "lieu": "Bruxelles / Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/22/rdc-ensemble-pour-la-republique-change-de-voix-mike-mukebayi-nomme-porte-parole"
+    }
+   ]
+  },
+  {
+   "id": "kamul-inter-convoque-parquet-matete",
+   "rub": "rdc",
+   "kicker": "Société · Kinshasa",
+   "titre": "Kinshasa : Kamul Inter convoqué au parquet après une altercation avec un commandant de police",
+   "chapo": "Kabamba Mulumba Étienne, dit Kamul Inter, est convoqué le 28 décembre au parquet près le tribunal de grande instance de Kinshasa/Matete. Il s’est disputé avec le commandant de police Israël Kantu lors d’un contrôle routier.",
+   "texte": [
+    "La convocation, fondée sur un mandat daté du 21 décembre, fixe sa comparution au lundi 28 décembre 2026 à 9 heures. Elle fait suite à une altercation survenue lors d’un contrôle routier avec Israël Kantu, commandant de la Police nationale.",
+    "Le vice-Premier ministre chargé de l’Intérieur, Jacquemain Shabani, avait condamné les violences contre les policiers. La version de Kamul Inter n’est pas rapportée dans les sources consultées."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Le Potentiel",
+     "url": "https://lepotentiel.cd/2026/12/22/kinshasa-apres-son-altercation-avec-israel-kantu-kamul-inter-attendu-devant-la-justice/"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/jour/2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "arsp-mmg-kinsevere-sous-traitance",
+   "rub": "economie",
+   "kicker": "Mines · Haut-Katanga",
+   "titre": "Sous-traitance : l’ARSP ordonne à MMG Kinsevere de rompre avec 22 sociétés non éligibles",
+   "chapo": "L’Autorité de régulation de la sous-traitance dans le secteur privé exige que la société minière mette fin à ses contrats avec des entreprises qui ne remplissent pas les conditions légales. Elle lui donne 30 jours pour présenter un plan correctif.",
+   "texte": [
+    "La décision a été signée à Kinshasa le 21 décembre 2026 par le directeur général de l’ARSP, Juan T. Beleshayi Kasanda. Elle fait suite à un contrôle : pour l’exercice 2025, MMG Kinsevere aurait attribué des marchés à des entreprises non éligibles, et sa liste de fournisseurs comptait 22 sociétés ne justifiant pas des conditions requises.",
+    "L’entreprise doit retirer ces sous-traitants de ses fichiers jusqu’à leur régularisation et présenter, dans les 30 jours suivant la notification, un calendrier de fin des contrats et des mesures d’ouverture aux sous-traitants éligibles. L’ARSP annonce un nouveau contrôle et rappelle les sanctions prévues par la loi de 2017 sur la sous-traitance, modifiée en juin 2026.",
+    "La réaction de MMG Kinsevere n’est pas rapportée dans l’article consulté."
+   ],
+   "lieu": "Kinshasa / Haut-Katanga",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/22/sous-traitance-en-rdc-larsp-ordonne-mmg-kinsevere-de-mettre-fin-aux-contrats-conclus"
+    }
+   ]
+  },
+  {
+   "id": "drc-gold-trading-50-tonnes-2030",
+   "rub": "economie",
+   "kicker": "Or · Finances publiques",
+   "titre": "Or artisanal : DRC Gold Trading vise 50 tonnes d’ici 2030",
+   "chapo": "La société d’État chargée de commercialiser l’or artisanal affiche l’objectif de capter 50 tonnes d’or à l’horizon 2030, selon Radio Okapi. Elle vise déjà plus de 10 tonnes en 2027.",
+   "texte": [
+    "Créée en 2023, DRC Gold Trading affirme avoir fait entrer dans le circuit formel plus de 15 tonnes d’or, pour plus de 1,5 milliard de dollars. Son directeur général, Joseph Kazibaziba, cité par Bloomberg début décembre, prévoyait plus de 10 tonnes achetées en 2027, contre environ 5 tonnes cette année.",
+    "La société opère dans dix provinces, mais s’est retirée du Kivu après la prise de ses bureaux de Bukavu par le M23 en février 2025. Son seul client est la Banque centrale du Congo, qui paie en francs congolais.",
+    "Deux raffineries sont prévues à Kinshasa et Kisangani, pour une capacité annuelle combinée de 68 tonnes, selon Miningmx."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/21/actualite/economie/drc-gold-trading-sa-ambitionne-de-capter-50-tonnes-dor-lhorizon-2030"
+    },
+    {
+     "nom": "Miningmx",
+     "url": "https://miningmx.com/2026-12-01-congo-s-state-gold-trader-targets-expansion-to-curb-smuggling/"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-mazembe-new-soger-sans-molindo-mwamba",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Mazembe défie New Soger sans Molindo ni Mwamba",
+   "chapo": "Vainqueur de l’AS Butras (1-0) dimanche, le TP Mazembe se déplace ce mercredi chez l’AS New Soger pour la 13e journée. Joël Molindo, blessé, et Patient Mwamba, expulsé, manqueront le match.",
+   "texte": [
+    "Joël Molindo est sorti sur blessure face à Butras et Patient Mwamba a reçu un carton rouge. Le duo avait marqué quatre buts lors des matchs contre Saint-Luc et Malole, selon Sport News Africa.",
+    "La rencontre New Soger – Mazembe est prévue mercredi 23 décembre à 14 heures (heure de Kinshasa). Avant cette journée, Mazembe comptait 15 points en sept matchs, et restait sur trois victoires d’affilée ; New Soger, 13e avec 6 points, est en zone de relégation. Saint Eloi Lupopo menait le classement avec 21 points.",
+    "La 13e journée se termine jeudi 24 décembre avec FC Renaissance – JSK."
+   ],
+   "lieu": "Lubumbashi",
+   "sources": [
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/tp-mazembe-molindo-mwamba-absents-new-soger/"
+    },
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-de-la-semaine-22-24-decembre-2026/"
+    },
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/sports/linafoot-mazembe-domine-butras-1-0-en-groupe-a/"
+    }
+   ]
+  },
+  {
+   "id": "rumba-europe-2026-ferre-gola-plenitude",
+   "rub": "culture",
+   "kicker": "Musique · Diaspora",
+   "titre": "Rumba : après une année 2026 dans les grandes salles d’Europe, Ferré Gola vise Nanterre",
+   "chapo": "L’ACP dresse le bilan d’une année où les stars congolaises ont rempli les grandes salles de Paris et Bruxelles. Ferré Gola annonce déjà un concert le 27 mars 2027 à la Plenitude Arena.",
+   "texte": [
+    "Selon le bilan publié par l’ACP, d’après une analyse de l’écrivain Alain Mabanckou, Ferré Gola a joué à l’Accor Arena de Paris le 4 avril, Zaïko Langa Langa au Zénith de Paris le 24 avril et Fally Ipupa au Stade de France les 2 et 3 mai. Werrason s’est produit à Forest National, Koffi Olomidé au stade Roi Baudouin de Bruxelles et JB Mpiana à l’Accor Arena le 14 novembre. Les chiffres de fréquentation varient selon les médias.",
+    "L’ACP cite aussi Héritier Watanabe au Zénith de Paris et le chantre gospel Moïse Mbiye à l’Accor Arena, le 21 novembre.",
+    "Ferré Gola promet une « communion musicale » à la Plenitude Arena de Nanterre, ex-Paris La Défense Arena, le 27 mars 2027. Il dédie ce concert à sa mère et aux femmes qui l’inspirent, et mettra en avant son projet « Code 16 »."
+   ],
+   "lieu": "Paris / Bruxelles",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/culture/bilan-2026-la-rumba-congolaise-au-controle-des-salles-mythiques-deurope/"
+    },
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/culture/rdc-ferre-gola-promet-une-communion-musicale-a-la-plenitude-arena/"
+    }
+   ]
+  },
+  {
+   "id": "burundi-refugies-banyamulenge-experts-onu",
+   "rub": "inter",
+   "kicker": "Droits humains · Burundi",
+   "titre": "Burundi : des experts de l’ONU dénoncent la détention d’une quarantaine de réfugiés banyamulenge",
+   "chapo": "Des experts des Nations unies s’inquiètent de l’arrestation, depuis septembre, d’une quarantaine de réfugiés congolais banyamulenge au Burundi, dont dix responsables religieux. Ils demandent leur libération s’ils sont détenus arbitrairement.",
+   "texte": [
+    "Dans une déclaration publiée le 22 décembre par le Haut-Commissariat aux droits de l’homme, les experts affirment que les arrestations ont été menées par les services de renseignement et la police. Certains détenus auraient subi des mauvais traitements, et au moins un réfugié reste introuvable. « Les réfugiés arrêtés n’ont pas été présentés devant un juge », relèvent-ils.",
+    "Le 9 octobre, les autorités burundaises avaient présenté 13 détenus menottés, accusés d’espionnage au profit du Rwanda et de liens avec des groupes armés. Les experts signalent aussi la fermeture d’au moins trois lieux de culte et demandent une enquête indépendante sur la mort suspecte d’un réfugié près du camp de Kavumu en novembre.",
+    "Ils réclament l’accès des détenus à un juge, à un avocat, à leur famille et au HCR, ainsi que le respect du principe de non-refoulement. La réponse des autorités burundaises n’est pas rapportée."
+   ],
+   "lieu": "Bujumbura",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/22/est-de-la-rdc-lonu-denonce-larrestation-et-la-detention-dune-quarantaine-de-refugies"
+    }
+   ]
+  },
+  {
+   "id": "libye-saddam-haftar-commandant-armee-est",
+   "rub": "inter",
+   "kicker": "Afrique du Nord · Libye",
+   "titre": "Libye : Saddam Haftar succède à son père à la tête de l’armée de l’Est",
+   "chapo": "Le Parlement de l’Est libyen a nommé à l’unanimité Saddam Haftar commandant en chef, à la place du maréchal Khalifa Haftar, 83 ans. Il doit prêter serment le 28 décembre.",
+   "texte": [
+    "Le président du Parlement de l’Est, Aguila Saleh, a officialisé ce choix sur proposition de Khalifa Haftar. Le poste de commandant adjoint, que Saddam Haftar occupait, est supprimé.",
+    "La succession du maréchal faisait l’objet de spéculations depuis des mois. La Libye reste divisée entre le gouvernement reconnu par l’ONU à Tripoli, dirigé par Abdelhamid Dbeibah, et l’administration de l’Est."
+   ],
+   "lieu": "Benghazi",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/saddam-haftar-pretera-serment-le-28-decembre-a-la-tete-de-l-armee-libyenne"
+    },
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612220164.html"
+    }
+   ]
+  },
+  {
+   "id": "senegal-fmi-2-milliards-dollars",
+   "rub": "inter",
+   "kicker": "Économie · Sénégal",
+   "titre": "Sénégal : le FMI valide un programme d’aide de 2 milliards de dollars",
+   "chapo": "Le conseil d’administration du FMI a approuvé un appui de 2 milliards de dollars au Sénégal, une semaine après la promulgation du budget 2027. Un premier décaissement de 365,6 millions de dollars est annoncé.",
+   "texte": [
+    "Le feu vert du FMI intervient une semaine après que le président Bassirou Diomaye Faye a promulgué le budget 2027, selon la revue de presse d’allAfrica citant RFI.",
+    "Selon Afreeque, Dakar prévoit d’investir le premier versement dans les services publics et devra négocier un allègement de dette de 6,55 milliards de dollars. Le pays sort d’une crise de confiance liée à la découverte d’une dette cachée."
+   ],
+   "lieu": "Dakar",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612220164.html"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/jour/2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "cameroun-mrc-liste-mfoundi-rejetee",
+   "rub": "inter",
+   "kicker": "Politique · Cameroun",
+   "titre": "Cameroun : la liste du MRC de Maurice Kamto rejetée dans le Mfoundi",
+   "chapo": "Le Conseil constitutionnel a rejeté la liste du MRC dans le département du Mfoundi, qui couvre Yaoundé, pour les législatives du 7 février 2027. La décision fait suite à un recours de Paul Atanga Nji.",
+   "texte": [
+    "Selon APA News, cité par la revue de presse d’allAfrica, la juridiction a donné suite au recours introduit par Paul Atanga Nji contre la liste du Mouvement pour la renaissance du Cameroun.",
+    "Les motifs détaillés de la décision et la réaction du MRC ne sont pas précisés dans la source consultée."
+   ],
+   "lieu": "Yaoundé",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612220164.html"
+    }
+   ]
+  },
+  {
+   "id": "algerie-six-otages-chinois-sahel",
+   "rub": "inter",
+   "kicker": "Sécurité · Sahel",
+   "titre": "Sahel : six otages chinois remis aux autorités algériennes",
+   "chapo": "Six ressortissants chinois détenus au Sahel par un groupe lié à l’État islamique ont été remis dimanche aux autorités algériennes. L’annonce a été faite lundi par le ministère algérien de la Défense.",
+   "texte": [
+    "Selon Africanews, cité par allAfrica et The Rio Times, les ex-otages ont été transférés de Bordj Badji Mokhtar, près de la frontière malienne, vers Boufarik.",
+    "Les conditions de leur libération n’ont pas été détaillées dans les sources consultées."
+   ],
+   "lieu": "Alger",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612220164.html"
+    },
+    {
+     "nom": "The Rio Times",
+     "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-22-2026/"
+    }
+   ]
+  }
+ ]
+}
