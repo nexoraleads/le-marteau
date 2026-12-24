@@ -1,20 +1,52 @@
 {
  "date": "2026-12-24",
- "maj": "2026-12-24T07:30:00+01:00",
- "une": "tshisekedi-cndh-enquete-palais-de-marbre",
+ "maj": "2026-12-24T06:32:00+01:00",
+ "une": "joyeux-noel-message-redaction",
  "chiffre": {
   "valeur": "125",
   "texte": "C’est le nombre minimum d’élèves et d’enseignants morts d’Ebola dans la ville de Beni depuis le début de l’épidémie.",
   "article": "beni-ebola-125-eleves-enseignants"
  },
  "langues": {
-  "ln": "Président Félix Tshisekedi asengi na CNDH esala ankete ya sembo na makambo ya kokanga bato, kobomba bango na boloko ya nkuku mpe konyokola bango. Guvernema elobi ete bato ya dosie Dusauchoy bazali na maboko ya parquet, kasi na esika ya nkuku te.",
-  "sw": "Rais Félix Tshisekedi ameiomba Tume ya Kitaifa ya Haki za Binadamu (CNDH) kufanya uchunguzi huru kuhusu madai ya utekaji nyara, kuzuiliwa kwa siri na mateso. Serikali inasema watu wanaohusika na kesi ya Dusauchoy wako mikononi mwa mwendesha mashtaka, na si katika sehemu ya siri."
+  "ln": "Bandeko batángi, LE MARTEAU elingeli bino Noele ya esengo mpe ya kimia, na RDC, na Afrika mpe na mokili mobimba. Tokanisi mingi bandeko oyo bazali na mpasi, bato oyo bakimaki bitumba mpe mabota oyo ebungisi bato na bango.",
+  "sw": "Wasomaji wapendwa, LE MARTEAU inawatakia Krismasi njema yenye furaha na amani, nchini DRC, barani Afrika na duniani kote. Tunawakumbuka hasa wale walio katika mateso, waliokimbia vita na familia zilizowapoteza wapendwa wao."
  },
- "whatsapp": "*LE MARTEAU* – Édition du jeudi 24 décembre 2026\n\n🔨 À la une : Cachots présumés du Palais de Marbre : Tshisekedi demande une enquête indépendante\n• Ebola à Beni : au moins 125 élèves et enseignants emportés par l’épidémie\n• Rocades de Kinshasa : Tshisekedi inspecte un chantier critiqué pour sa qualité\n• Linafoot : doublé de Kazema, Mazembe bat New Soger 3-1 et reste deuxième\n• Expulsions de Mahamid par le Niger : le Nigeria ferme plusieurs postes-frontières\n\nLire le journal : https://lemarteaurdc.com",
+ "whatsapp": "*LE MARTEAU* – Édition du jeudi 24 décembre 2026\n\n🔨 À la une : Joyeux Noël à tous nos lecteurs, au Congo, en Afrique et dans la diaspora\n• Cachots présumés du Palais de Marbre : Tshisekedi demande une enquête indépendante\n• Ebola à Beni : au moins 125 élèves et enseignants emportés par l’épidémie\n• Rocades de Kinshasa : Tshisekedi inspecte un chantier critiqué pour sa qualité\n• Linafoot : doublé de Kazema, Mazembe bat New Soger 3-1 et reste deuxième\n\nLire le journal : https://lemarteaurdc.com",
  "verif": [],
  "photos": [],
  "articles": [
+  {
+   "id": "joyeux-noel-message-redaction",
+   "rub": "culture",
+   "kicker": "Joyeux Noël · Message de la rédaction",
+   "titre": "Joyeux Noël à tous nos lecteurs, au Congo, en Afrique et dans la diaspora",
+   "chapo": "En cette veille de Noël, toute l’équipe du Marteau vous souhaite de joyeuses fêtes, dans la paix, la santé et la chaleur de vos proches.",
+   "texte": [
+    "Merci de nous lire chaque matin, à Kinshasa, dans les vingt-six provinces, sur le continent comme dans la diaspora.",
+    "Nos pensées vont à celles et ceux qui fêtent Noël loin de chez eux, dans la peine ou dans l’attente de la paix."
+   ],
+   "corps": [
+    [
+     "p",
+     "Chères lectrices, chers lecteurs, à Kinshasa, dans les vingt-six provinces, sur le continent comme dans la diaspora, merci de nous lire chaque matin. Votre fidélité donne son sens à notre travail."
+    ],
+    [
+     "p",
+     "Ce Noël a une saveur particulière pour beaucoup de familles. Nos pensées vont à celles et ceux qui fêtent loin de chez eux, aux déplacés de l’Est, aux malades et aux soignants qui luttent contre Ebola, et aux familles qui ont perdu un proche ces derniers jours."
+    ],
+    [
+     "p",
+     "Que ces fêtes vous apportent un moment de repos, de partage et d’espérance. Que la paix gagne du terrain, dans les cœurs comme sur nos collines."
+    ],
+    [
+     "end",
+     "Joyeux Noël ! Noele malamu ! Krismasi njema ! — La rédaction du Marteau"
+    ]
+   ],
+   "auteur": "La rédaction du Marteau",
+   "lieu": "Kinshasa",
+   "sources": []
+  },
   {
    "id": "tshisekedi-cndh-enquete-palais-de-marbre",
    "rub": "rdc",
