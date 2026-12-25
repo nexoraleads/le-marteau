@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-25",
+ "maj": "2026-12-25T06:40:00+01:00",
+ "une": "kinshasa-pluies-115-morts-12-disparus",
+ "chiffre": {
+  "valeur": "115",
+  "texte": "C’est le nombre minimum de morts causés par les pluies diluviennes du 21 au 24 décembre à Kinshasa, selon la DPS.",
+  "article": "kinshasa-pluies-115-morts-12-disparus"
+ },
+ "langues": {
+  "ln": "Mbula makasi oyo ebetaki na Kinshasa kobanda 21 kino 24 sanza ya zomi na mibale ebomi bato 115 to koleka, mpe bato 12 babungi, engebene lapolo ya DPS. Butu ya 23 kino 24 nde ebomaki bato mingi koleka.",
+  "sw": "Mvua kubwa iliyonyesha Kinshasa kuanzia tarehe 21 hadi 24 Desemba imeua angalau watu 115 na watu 12 hawajulikani walipo, kwa mujibu wa ripoti ya Idara ya afya ya mkoa. Usiku wa tarehe 23 kuamkia 24 ndio uliokuwa na vifo vingi zaidi."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du vendredi 25 décembre 2026\n\n🔨 À la une : Pluies diluviennes à Kinshasa : au moins 115 morts et 12 disparus en quatre jours\n• Plaine de la Ruzizi : l’armée accuse le FRN d’avoir tué douze civils à Sange\n• Choléra : plus de 72 000 cas suspects et 1 779 décès en RDC depuis janvier, selon l’OMS\n• Kinshasa : l’édit budgétaire 2027 de 1,3 milliard de dollars jugé recevable\n• AES : le Nigérien Abdourahamane Tiani prend la présidence de la Confédération\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "kinshasa-pluies-115-morts-12-disparus",
+   "rub": "rdc",
+   "kicker": "Intempéries · Kinshasa",
+   "titre": "Pluies diluviennes à Kinshasa : au moins 115 morts et 12 disparus en quatre jours",
+   "chapo": "Les pluies tombées du 21 au 24 décembre ont fait au moins 115 morts, selon un rapport de la Division provinciale de la santé. La nuit du 23 au 24 décembre a été la plus meurtrière.",
+   "texte": [
+    "Selon le bilan de la Division provinciale de la santé (DPS) relayé par actualite.cd et par le gouverneur Daniel Bumba, les intempéries ont causé au moins 115 décès et 12 disparitions, et touché plus de 5 600 ménages. La nuit du 23 au 24 décembre aurait fait à elle seule 81 morts, après 34 décès lors des pluies des 21 et 22 décembre. Radio Okapi a de son côté fait état d’un bilan provisoire de 81 morts et 15 disparus : les chiffres varient donc selon les sources et le moment du décompte.",
+    "Les rivières N’djili, Funa et Lukunga sont sorties de leur lit. Binza Météo compterait 28 morts, Mont-Ngafula 2 en compterait 21, Binza Ozone 17 et Selembao 13 ; les disparus sont signalés à Binza Ozone. À Matete, 1 843 ménages, soit 7 132 personnes, sont touchés et huit structures sanitaires ont été inondées.",
+    "La DPS signale 33 cas de diarrhée à Matete et recommande de traiter les puits et de désinfecter les latrines, dont plus de 2 800 ont été atteintes. La Première ministre Judith Suminwa a réuni des ministres en urgence le 24 décembre.",
+    "Après les pluies des 20 et 21 décembre, le gouvernement central avait déjà annoncé la délocalisation des ménages vivant dans un rayon de 150 mètres autour du site sinistré de Matadi-Kibala, à Mont-Ngafula. Le gouverneur Bumba a parlé de « catastrophe » et dit miser sur des solutions à long terme."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/24/kinshasa-115-morts-et-12-disparus-apres-quatre-jours-de-pluies-diluviennes"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/kinshasa-au-moins-115-morts-et-12-disparus-apres-les-pluies-diluviennes-du-21-au-24"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/24/actualite/societe/kinshasa-81-morts-et-15-disparus-apres-de-fortes-pluies-selon-un-bilan"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/degats-apres-pluies-diluviennes-matadi-kibala-lexecutif-central-entend-delocaliser-des"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/kinshasa-judith-suminwa-reunit-des-ministres-en-urgence-apres-les-pluies-meurtrieres"
+    }
+   ]
+  },
+  {
+   "id": "sange-ruzizi-fardc-accusent-frn-12-civils",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Plaine de la Ruzizi : l’armée accuse le FRN d’avoir tué douze civils à Sange",
+   "chapo": "Les FARDC attribuent la mort de douze civils, dans la nuit du 22 au 23 décembre, à l’armée rwandaise et à ses supplétifs. Non loin de là, des frappes de drone ont fait quatre morts à Runingu.",
+   "texte": [
+    "Selon le porte-parole des FARDC, le général Sylvain Ekenge, quatre hommes, trois femmes et cinq enfants ont été tués sur l’avenue Majengo, à Sange, dans le territoire d’Uvira. L’armée accuse l’armée rwandaise et des supplétifs qu’elle dit dirigés par l’ancien président Joseph Kabila, et parle de crime de guerre. L’article de 7sur7 ne rapporte pas la réponse de la partie accusée.",
+    "À Runingu, à 12 km au sud de Sange, quatre personnes ont été tuées et six blessées mardi par des frappes de drone attribuées aux combattants du FRN, rapporte actualite.cd. Selon différentes sources citées par le média, les engins seraient partis de Sange, que le FRN contrôlerait depuis le dimanche précédent. Les victimes ont été enterrées le 23 décembre.",
+    "Le contrôle de Sange reste disputé : dans une revue de presse de Radio Okapi, le général Ekenge affirme que personne ne contrôle la localité. MSF alerte par ailleurs sur des attaques contre des structures sanitaires au Sud-Kivu."
+   ],
+   "lieu": "Sange et Runingu, Sud-Kivu",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/sud-kivu-12-civils-tues-par-le-frn-sange-armee"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/24/plaine-de-la-ruzizi-des-bombardements-de-drone-font-4-morts-et-des-blesses-runingu"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/23/actualite/revue-de-presse/ouragan-ekenge-personne-ne-controle-sange"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/24/est-de-la-rdc-msf-alerte-sur-les-attaques-contre-les-structures-sanitaires-et-la"
+    }
+   ]
+  },
+  {
+   "id": "palais-de-marbre-gouvernement-parquet-cndh",
+   "rub": "rdc",
+   "kicker": "Droits humains · Kinshasa",
+   "titre": "Palais de Marbre : le gouvernement nie toute détention clandestine, la CNDH prête à enquêter",
+   "chapo": "Le gouvernement affirme que les personnes liées au dossier « Dusauchoy » sont à la disposition du parquet. Saisie par le chef de l’État, la Commission nationale des droits de l’homme dit être prête à enquêter.",
+   "texte": [
+    "Dans un communiqué du ministère de la Communication, le gouvernement dit prendre au sérieux les allégations de détentions arbitraires et de torture au Palais de Marbre, et réclame des vérifications rigoureuses. Il assure que les personnes concernées ne sont détenues dans aucun lieu clandestin et évoque des investigations pour atteinte à la sûreté de l’État et espionnage.",
+    "Ces allégations font l’objet d’une plainte déposée le 15 décembre auprès du procureur fédéral belge par les avocats Hervé Diakiese et Bernard Maingain, pour torture, détention arbitraire et séquestration. Selon eux, plus de trente personnes sont concernées ; douze vidéos de détenus ont été remises au parquet belge.",
+    "La CNDH, présidée par Paul Nsapu Mukulu, indique avoir été saisie par le président Félix Tshisekedi et avoir renforcé son équipe après une enquête préliminaire. Selon le porte-parole du gouvernement Patrick Muyaya, le chef de l’État veut des investigations menées « en toute indépendance et impartialité ». Des ONG, dont l’ASADHO, réclament une enquête indépendante et des poursuites."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/23/detentions-secretes-presumees-au-palais-de-marbre-le-gouvernement-sexplique-et-affirme"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/allegations-de-detention-secretes-au-palais-de-marbre-saisie-par-felix-tshisekedi-la"
+    },
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/rdc-pretendus-cachots-clandestins-lasadho-et-la-fbcp-exigent-une-enquete-independante-et"
+    }
+   ]
+  },
+  {
+   "id": "cholera-rdc-72000-cas-suspects-2026",
+   "rub": "rdc",
+   "kicker": "Santé · RDC",
+   "titre": "Choléra : plus de 72 000 cas suspects et 1 779 décès en RDC depuis janvier, selon l’OMS",
+   "chapo": "L’Organisation mondiale de la santé recense 72 093 cas suspects de choléra en RDC entre le 1er janvier et le 13 décembre 2026. Elle appelle à une réponse urgente.",
+   "texte": [
+    "Selon un communiqué de l’OMS repris par 7sur7, 7 408 de ces cas ont été confirmés en laboratoire et 1 779 décès ont été notifiés, dans 225 zones de santé réparties dans 20 des 26 provinces.",
+    "Entre le 23 et le 29 novembre, 1 380 nouveaux cas suspects ont été signalés, près de 58 % d’entre eux dans cinq provinces. Chez les enfants de moins de cinq ans, l’OMS fait état de 3 987 cas suspects et de 176 décès, sur une période différente.",
+    "La représentante de l’OMS, la Dre Anne Ancia, insiste sur l’urgence d’un accès rapide aux soins. L’alerte intervient alors que les inondations de Kinshasa font craindre des maladies hydriques."
+   ],
+   "lieu": "RDC",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/cholera-en-rdc-plus-de-72-000-cas-suspects-enregistres-en-2026-loms-appelle-une-reponse"
+    }
+   ]
+  },
+  {
+   "id": "lubero-43-militaires-un-policier-condamnes",
+   "rub": "rdc",
+   "kicker": "Justice · Nord-Kivu",
+   "titre": "Lubero : 43 militaires et un policier condamnés, notamment pour viols sur mineurs",
+   "chapo": "Le tribunal militaire de garnison de Butembo-Lubero a rendu son verdict le 23 décembre. Les 44 prévenus ont été reconnus coupables de plusieurs infractions.",
+   "texte": [
+    "Selon actualite.cd, les 43 militaires des FARDC et le policier ont été jugés pour vol, viol sur mineurs, tentative de viol, abandon de poste, violation de consignes et tentative de meurtre. Les militaires ont écopé de 18 mois à 14 ans de prison ; le policier a été condamné à la peine de mort pour tentative de meurtre.",
+    "Les audiences foraines avaient commencé le 30 novembre dans la commune rurale de Lubero. Le vice-président de la société civile locale, Joseph Mahamba, demande aux partenaires d’aider à la réparation des victimes, en particulier des survivantes de violences sexuelles."
+   ],
+   "lieu": "Lubero, Nord-Kivu",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/24/lubero-43-militaires-et-un-policier-condamnes-des-differentes-peines-pour-plusieurs"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/24/actualite/justice/lubero-43-militaires-des-fardc-condamnes-pour-viol-et-autres"
+    }
+   ]
+  },
+  {
+   "id": "funa-evasion-71-detenus-officiers-cour-militaire",
+   "rub": "rdc",
+   "kicker": "Justice · Kinshasa",
+   "titre": "Évasion à la Funa : cinq officiers de police, dont le commandant, devant la Cour militaire",
+   "chapo": "Après l’évasion de 71 détenus du cachot du district de la Funa, cinq officiers de la police sont jugés à Kinshasa. L’audience a été renvoyée au 29 décembre.",
+   "texte": [
+    "Selon 7sur7, les détenus se sont échappés dans la nuit du 16 au 17 décembre du cachot situé près de la maison communale de Kalamu. Certains étaient poursuivis pour vol et d’autres faits criminels.",
+    "Le commandant du district, le commissaire supérieur Segbadono Lolida Kabo Pascal, et quatre autres officiers sont poursuivis pour évasion de détenus, violation de consignes, refus d’ordre et abandon de poste. À la demande des avocats, l’audience foraine a été renvoyée au mardi 29 décembre, à la prison militaire de Ndolo."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/evasion-de-plus-de-70-detenus-la-funa-le-commandant-du-district-et-quatre-autres"
+    }
+   ]
+  },
+  {
+   "id": "kinshasa-edit-budgetaire-2027-recevable",
+   "rub": "economie",
+   "kicker": "Budget · Kinshasa",
+   "titre": "Kinshasa : l’édit budgétaire 2027 de 1,3 milliard de dollars jugé recevable",
+   "chapo": "L’Assemblée provinciale de Kinshasa a déclaré recevable, à l’unanimité, le projet de budget 2027 présenté par le gouverneur Daniel Bumba. Il s’élève à 3 140,16 milliards de francs congolais.",
+   "texte": [
+    "Selon 7sur7, ce montant équivaut à environ 1,3 milliard de dollars. Les recettes propres de la ville sont évaluées à 1 305,12 milliards de CDF et les dépenses en capital à 1 211,87 milliards de CDF.",
+    "Pour défendre son projet, le gouverneur a mis en avant plus de 200 km de routes modernisées sur 302 axes ciblés, l’achat de 100 camions-bennes et de 50 camions anti-incendie, ainsi qu’un chantier du marché Zando réalisé à plus de 95 %.",
+    "Ce vote intervient au moment où les inondations meurtrières relancent le débat sur l’assainissement et la gestion de la capitale, critiquée par plusieurs élus."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/24/kinshasa-lassemblee-provinciale-declare-recevable-le-projet-dedit-budgetaire-2027-de-13"
+    }
+   ]
+  },
+  {
+   "id": "occ-controle-avant-embarquement-fin-bivac",
+   "rub": "economie",
+   "kicker": "Commerce · Importations",
+   "titre": "Fin du contrat BIVAC : l’OCC prend en main le contrôle avant embarquement",
+   "chapo": "L’Office congolais de contrôle assurera lui-même le contrôle des marchandises destinées à la RDC, après la fin des prestations de BIVAC le 31 décembre. SGS doit prendre le relais le 3 mars 2027.",
+   "texte": [
+    "Selon une note circulaire de l’OCC publiée le 24 décembre et rapportée par actualite.cd, l’office est autorisé à assurer directement les opérations de contrôle avant embarquement pendant la période de transition.",
+    "Ce contrôle, effectué dans les pays d’origine, concerne les marchandises importées en RDC. Le démarrage de la société SGS SA, qui doit succéder à BIVAC, est prévu le 3 mars 2027. Le média relève une différence de numérotation de la note entre son titre et son texte."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/24/rdc-note-circulaire-ndeg099-de-locc"
+    }
+   ]
+  },
+  {
+   "id": "ligue1-aigles-du-congo-battent-renaissance",
+   "rub": "sports",
+   "kicker": "Football · Ligue 1",
+   "titre": "Ligue 1 : les Aigles du Congo battent Renaissance 1-0 et enchaînent",
+   "chapo": "Le FC Les Aigles du Congo s’est imposé 1-0 face au FC Renaissance du Congo le 24 décembre. C’est sa deuxième victoire en quelques jours.",
+   "texte": [
+    "L’unique but de la rencontre a été inscrit par Jérémie Mbuyi dans le temps additionnel de la première période (45e+2), rapporte actualite.cd.",
+    "Les Aigles du Congo avaient déjà battu l’AC Rangers sur le même score le dimanche 20 décembre. Ailleurs dans le championnat, Lupopo a bouclé la phase aller par une victoire 1-0 contre Malole, selon Radio Okapi."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/24/ligue-1-le-fc-les-aigles-du-congo-enchaine-face-au-fc-renaissance-du-congo"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/23/actualite/sport/illico-cash-ligue-1-lupopo-termine-la-manche-aller-par-une-victoire-face"
+    }
+   ]
+  },
+  {
+   "id": "futurark-decouvrelles-candidatures-2027",
+   "rub": "culture",
+   "kicker": "Arts · Talents féminins",
+   "titre": "Découvr’Elles : Futur’Ark ouvre les candidatures pour les jeunes artistes congolaises",
+   "chapo": "La deuxième édition du concours Découvr’Elles, qui valorise les talents artistiques féminins en RDC, est ouverte aux jeunes femmes de 16 à 30 ans. Les inscriptions sont gratuites jusqu’au 15 janvier 2027.",
+   "texte": [
+    "Organisé par Futur’Ark sous le thème « Femme, sème l’espoir par ton art », le concours couvre des disciplines allant de la musique au design et aux arts numériques, selon 7sur7.",
+    "Trois prix sont prévus : 2 500 dollars pour la lauréate, 1 250 et 750 dollars pour les deuxième et troisième places. Les candidatures sont ouvertes depuis le 20 décembre ; la finale est annoncée pour le samedi 13 mars 2027 à Kinshasa."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/index.php/2026/12/23/culture-futurark-ouvre-les-candidatures-pour-la-deuxieme-edition-de-decouvrelles"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/23/femme-seme-lespoir-par-ton-art-futurark-ouvre-les-candidatures-de-la-deuxieme-edition-de"
+    }
+   ]
+  },
+  {
+   "id": "aes-tiani-prend-presidence-confederation",
+   "rub": "inter",
+   "kicker": "Sahel · AES",
+   "titre": "AES : le Nigérien Abdourahamane Tiani prend la présidence de la Confédération",
+   "chapo": "Réunis à Ouagadougou le 23 décembre, les chefs d’État de l’Alliance des États du Sahel ont confié pour un an la présidence de la Confédération au général Tiani. Ibrahim Traoré a mis en garde sur l’exportation des minerais.",
+   "texte": [
+    "La troisième session ordinaire du Collège des chefs d’État, présidée par le Burkinabè Ibrahim Traoré en présence du Malien Assimi Goïta, a adopté trois protocoles additionnels, trois décisions et la feuille de route de l’An III, selon le compte rendu publié sur allAfrica.",
+    "D’après Afreeque, Ibrahim Traoré a averti que des pressions excessives pourraient conduire à l’arrêt des exportations de minerais africains. Les priorités annoncées portent sur l’intégration économique, la libre circulation et la sécurité ; un cadre de concertation avec la CEDEAO est prévu."
+   ],
+   "lieu": "Ouagadougou, Burkina Faso",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612240157.html"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/sommet-de-l-aes-traore-avertit-sur-l-exportation-des-minerais-africains"
+    }
+   ]
+  },
+  {
+   "id": "burkina-madeni-au-moins-30-civils-tues",
+   "rub": "inter",
+   "kicker": "Sécurité · Burkina Faso",
+   "titre": "Burkina Faso : au moins 30 civils tués à Madéni, l’identité des assaillants disputée",
+   "chapo": "Des hommes armés ont tué au moins 30 civils, dont des femmes et des enfants, dans le village de Madéni, dans l’est du pays. Les témoignages divergent sur les auteurs.",
+   "texte": [
+    "Le village se trouve à 23 km au sud-est de Fada N’Gourma. Un habitant cité par l’AFP parle d’au moins 30 morts ; certains rescapés évoquent plus de 50 victimes, selon Afreeque, qui reprend Dakaractu.",
+    "Selon des témoignages, une partie des survivants met en cause l’armée et les Volontaires pour la défense de la patrie (VDP), d’autres des groupes armés qualifiés de terroristes. Aucun bilan officiel n’était cité."
+   ],
+   "lieu": "Madéni, Burkina Faso",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/au-moins-30-civils-tues-par-des-hommes-armes-a-madeni-dans-l-est-du-burkina"
+    }
+   ]
+  },
+  {
+   "id": "libye-reouverture-aeroport-tripoli",
+   "rub": "inter",
+   "kicker": "Transport · Libye",
+   "titre": "Libye : l’aéroport international de Tripoli rouvre après plus de douze ans de fermeture",
+   "chapo": "Fermé depuis juillet 2014, l’aéroport international de Tripoli a rouvert le 24 décembre. Les premiers vols vers Benghazi sont annoncés pour ce vendredi.",
+   "texte": [
+    "Le Premier ministre Abdulhamid Dbeibah a inauguré un premier terminal d’une capacité de six millions de voyageurs par an et lancé la construction d’un second, pour atteindre 20 millions de passagers, selon Afreeque, qui cite plusieurs médias libyens et internationaux.",
+    "La compagnie Libyan Airlines doit reprendre ses liaisons le 25 décembre avec deux vols entre Tripoli et Benghazi."
+   ],
+   "lieu": "Tripoli, Libye",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/la-libye-rouvre-l-aeroport-de-tripoli-ferme-depuis-2014"
+    }
+   ]
+  },
+  {
+   "id": "somalie-onu-prolonge-aussom-2027",
+   "rub": "inter",
+   "kicker": "Diplomatie · Somalie",
+   "titre": "Somalie : l’ONU prolonge d’un an la mission de l’Union africaine",
+   "chapo": "Le Conseil de sécurité a prolongé à l’unanimité le mandat de la mission de l’UA en Somalie (AUSSOM) jusqu’au 31 décembre 2027. Un retrait progressif est prévu d’ici 2029.",
+   "texte": [
+    "La résolution, adoptée le 23 décembre, fixe un plafond de 11 826 personnels pour la force, selon la revue de presse d’allAfrica, qui cite Ahram Info.",
+    "La mission doit préparer un désengagement graduel au profit des forces somaliennes, avec un départ complet envisagé d’ici 2029."
+   ],
+   "lieu": "Somalie",
+   "sources": [
+    {
+     "nom": "allAfrica (revue de presse)",
+     "url": "https://fr.allafrica.com/view/group/main/main/id/00099286.html"
+    }
+   ]
+  },
+  {
+   "id": "ouganda-muhoozi-investi-nrm-2031",
+   "rub": "inter",
+   "kicker": "Politique · Ouganda",
+   "titre": "Ouganda : le parti au pouvoir ouvre la voie à Muhoozi Kainerugaba pour 2031",
+   "chapo": "Le comité exécutif central du NRM aurait donné son feu vert à la candidature du général Muhoozi Kainerugaba, 52 ans, à la présidentielle de 2031. La décision doit encore franchir d’autres étapes internes.",
+   "texte": [
+    "Selon Africanews, cité par la revue de presse d’allAfrica, la décision a été prise mardi 22 décembre, à huis clos, lors d’une réunion à Entebbe.",
+    "L’investiture n’est pas encore définitive : d’autres instances du Mouvement de résistance nationale (NRM) doivent encore se prononcer avant toute désignation officielle."
+   ],
+   "lieu": "Entebbe, Ouganda",
+   "sources": [
+    {
+     "nom": "allAfrica (revue de presse)",
+     "url": "https://fr.allafrica.com/view/group/main/main/id/00099286.html"
+    }
+   ]
+  }
+ ]
+}
