@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-26",
+ "maj": "2026-12-26T06:17:00+01:00",
+ "une": "kinshasa-pluies-gouvernement-relogement-sinistres",
+ "chiffre": {
+  "valeur": "20 000",
+  "texte": "francs congolais : le prix du sac de 25 kg de farine de maïs subventionnée vendu à Tshikapa",
+  "article": "tshikapa-farine-subventionnee-prix-mais"
+ },
+ "langues": {
+  "ln": "Sima ya mbula makasi oyo ebomaki bato 115 to koleka, engebene guverneur, guvernema elobi ekopesa bisika ya kofanda na bato oyo babungisaki bandako, ekobongisa matanga ya bakufi mpe ekosala misala ya lombangu. Kampanye ya koyebisa bato ekobanda mokolo ya liboso (lundi).",
+  "sw": "Baada ya mvua zilizoua watu wasiopungua 115 kwa mujibu wa gavana, serikali imetangaza kuwapa makazi waathiriwa, kuandaa mazishi ya waliofariki na kufanya kazi za dharura. Kampeni ya uhamasishaji itaanza Jumatatu."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du samedi 26 décembre 2026\n\n🔨 À la une : Pluies à Kinshasa : le gouvernement promet relogement, funérailles et travaux d’urgence\n• Ituri : plus de dix corps toujours sans sépulture à Bakaeku après une incursion des ADF\n• Tshikapa : de la farine de maïs subventionnée face à la flambée des prix\n• Tchad : au moins 24 soldats tués dans une attaque de Boko Haram dans la province du Lac\n• Linafoot : Vita Club–Rangers et Blessing–Mazembe au menu du week-end\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "kinshasa-pluies-gouvernement-relogement-sinistres",
+   "rub": "rdc",
+   "kicker": "Intempéries · Kinshasa",
+   "titre": "Pluies à Kinshasa : le gouvernement promet relogement, funérailles et travaux d’urgence",
+   "chapo": "Après des pluies qui ont fait au moins 115 morts selon le gouverneur, le gouvernement annonce le relogement des sinistrés, l’organisation des funérailles et des travaux d’urgence. Une campagne de sensibilisation doit débuter lundi.",
+   "texte": [
+    "Le porte-parole du gouvernement, Patrick Muyaya, a présenté les mesures retenues jeudi 24 décembre lors d’une réunion du Conseil exécutif de gestion des risques de catastrophes, présidée par la Première ministre Judith Suminwa sur instruction du président Félix Tshisekedi, rapporte 7sur7.cd. Le gouverneur de Kinshasa et plusieurs services y ont pris part.",
+    "Quatre axes ont été annoncés : reloger les familles qui ont perdu leur maison, organiser les funérailles des victimes, réparer les infrastructures abîmées et prévenir de nouvelles catastrophes. Plusieurs sites de relogement ont été identifiés, dont un dans la commune de Mont-Ngafula, et le ministère des Infrastructures doit intervenir en urgence sur des têtes d’érosion et des routes.",
+    "Selon Patrick Muyaya, le chef de l’État a donné des instructions, y compris financières, pour que l’aide commence sans tarder. Une campagne de sensibilisation menée avec des spécialistes doit démarrer lundi, et les zones à risque d’autres provinces, notamment celles menacées par les érosions, seront surveillées. Les habitants des zones exposées sont invités à agir avant de nouvelles pluies annoncées.",
+    "Le gouverneur Daniel Bumba a fait état jeudi d’un bilan cumulé de 115 morts et 12 disparus : 34 décès lors du premier épisode pluvieux, dans la nuit du 20 au 21 décembre, et 81 lors des pluies suivantes. Radio Okapi a également relayé ce bilan de 115 morts."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/25/pluies-diluviennes-kinshasa-le-gouvernement-annonce-des-mesures-urgentes-de-prise-en"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/25/actualite/politique/le-gouvernement-mobilise-des-moyens-pour-faire-face-aux-consequences"
+    }
+   ]
+  },
+  {
+   "id": "ituri-bakaeku-corps-non-evacues-adf",
+   "rub": "rdc",
+   "kicker": "Sécurité · Ituri",
+   "titre": "Ituri : plus de dix corps toujours sans sépulture à Bakaeku après une incursion des ADF",
+   "chapo": "Dans le groupement de Bakaeku, en territoire de Mambasa, plus de dix corps n’avaient toujours pas été évacués plus de trois jours après une attaque attribuée aux ADF, selon une autorité locale.",
+   "texte": [
+    "D’après le secrétaire administratif du groupement, Muhindo Syaghuswa, joint par téléphone par 7sur7.cd jeudi, les dépouilles se trouvent dans plusieurs villages proches de Bukoka : Bandimuhoko, Nyanza, Makusi et Makumo. Certaines seraient en état de décomposition.",
+    "La source n’a pas précisé les conditions dans lesquelles les corps pourraient être évacués. Selon des sources concordantes citées par le média, les activités sont à l’arrêt depuis plus d’un mois dans plusieurs secteurs de la zone en raison d’attaques répétées des ADF.",
+    "Le territoire de Mambasa, dans le sud de l’Ituri, est régulièrement visé par ce groupe armé d’origine ougandaise."
+   ],
+   "lieu": "Mambasa (Ituri)",
+   "photo": {
+    "legende": "Vue aérienne de la forêt de l’Ituri, en 2015 (image d’illustration)",
+    "credit": "Image : MONUSCO Photos (Abel Kavanagh) / Wikimedia Commons, CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_(20874628148).jpg",
+    "lieu": "Ituri",
+    "src": "photos/wm-ituri-bakaeku-corps-non-evacues-adf.jpg"
+   },
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/25/ituri-plus-de-10-corps-en-decomposition-decouverts-bakaeku"
+    }
+   ]
+  },
+  {
+   "id": "lomami-union-sacree-signatures-constitution",
+   "rub": "rdc",
+   "kicker": "Politique · Lomami",
+   "titre": "Lomami : l’Union sacrée lance la collecte de signatures pour changer la Constitution",
+   "chapo": "Le gouverneur de la Lomami, coordonnateur provincial de l’Union sacrée, a lancé une pétition en faveur d’un changement de Constitution, avec un premier objectif de plus de 100 000 signatures. Le projet reste contesté par une partie de la classe politique.",
+   "texte": [
+    "La cérémonie s’est tenue mercredi 23 décembre, selon mediacongo.net. Le gouverneur Iron-Van Kalombo Musoko a agi en tant que coordonnateur provincial de la plateforme au pouvoir, après le feu vert donné à Kinshasa par son secrétaire permanent, le professeur André Mbata. Les signatures recueillies doivent ensuite être envoyées à Kinshasa.",
+    "Le gouverneur a mis en avant les préoccupations de l’Union sacrée sur les dispositions constitutionnelles liées à l’intégrité du territoire et à la souveraineté nationale. Il a appelé les responsables de partis à mobiliser leurs bases et invité les habitants de toutes tendances à participer librement. La collecte doit se poursuivre dans les villes, territoires, communes et secteurs de la province.",
+    "À l’échelle nationale, André Mbata a demandé aux membres de l’Union sacrée de réunir 250 000 signatures avant le 31 décembre, selon une.cd. L’initiative ne fait pas l’unanimité : mediacongo.net rapporte ainsi que Katende a qualifié de « tricherie » le temps additionnel réclamé par l’UDPS pour le président Tshisekedi."
+   ],
+   "lieu": "Lomami",
+   "sources": [
+    {
+     "nom": "mediacongo.net",
+     "url": "https://www.mediacongo.net/article-actualite-171023_lomami_l_union_sacree_lance_la_collecte_des_signatures_pour_changer_la_constitution.html"
+    },
+    {
+     "nom": "une.cd",
+     "url": "https://www.une.cd/referendum-en-rdc-andre-mbata-appelle-les-membres-de-lunion-sacree-a-collecter-250-000-signatures-avant-le-31-decembre"
+    },
+    {
+     "nom": "mediacongo.net",
+     "url": "https://www.mediacongo.net/article-actualite-170992_katende_qualifie_de_tricherie_le_temps_additionnel_reclame_pour_tshisekedi_par_l_udps.html"
+    }
+   ]
+  },
+  {
+   "id": "israel-nsanga-acquitte-cour-militaire",
+   "rub": "rdc",
+   "kicker": "Justice · Kinshasa",
+   "titre": "Après près d’un an de détention, l’ex-commandant Israël Nsanga acquitté",
+   "chapo": "La Cour militaire de Kinshasa/Gombe a acquitté jeudi le commissaire supérieur Israël Nsanga Wa Nsanga, ancien commandant de l’unité de police Morale et Honneur, et ordonné sa libération.",
+   "texte": [
+    "Selon 7sur7.cd, l’audience s’est tenue le 24 décembre au commissariat urbain de la police à La Funa. L’officier, présenté comme colonel, était détenu depuis près d’un an.",
+    "La cour n’a retenu aucune infraction pour le déploiement de policiers sur une parcelle privée, estimant qu’il s’agissait au plus d’une faute professionnelle hors de sa compétence. Elle s’est déclarée non saisie pour l’accusation de concussion portant sur 150 000 dollars, a retenu l’état de nécessité pour les tirs lors de son arrestation, et a jugé non établies la dissipation de munitions et l’incitation de militaires.",
+    "Deux coprévenus, les commissaires principaux Freddy Kabeya Kibimbi et Ekutshu Bokoranya Boer, ont été condamnés à 24 mois de servitude pénale principale. Fazila Muhindo Georges, présentée comme propriétaire de la parcelle, a écopé de 15 mois, la cour ayant requalifié l’accusation d’apologie du terrorisme en offense au chef de l’État."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/25/rdc-apres-pres-dun-de-detention-le-colonel-israel-nsanga-acquitte-par-la-cour-militaire"
+    }
+   ]
+  },
+  {
+   "id": "maniema-kasongo-ville-morte-chef-pnc",
+   "rub": "rdc",
+   "kicker": "Société · Maniema",
+   "titre": "Maniema : trois jours de ville morte annoncés à Kasongo contre l’insécurité",
+   "chapo": "La société civile de Kasongo appelle à des journées ville morte du 28 au 30 décembre pour dénoncer la hausse des meurtres et des vols à main armée, et demande le remplacement du chef local de la police.",
+   "texte": [
+    "L’appel émane de la branche de Kasongo de la Société civile Forces vives du Maniema (SOCIMA), dans une lettre datée du 24 décembre adressée à l’administrateur du territoire, rapporte 7sur7.cd.",
+    "Le mouvement estime que le bilan du colonel Saïdi Madjaliwa Benoît, commandant de la police à Kasongo, ne répond pas aux attentes en matière de protection des personnes et des biens. Il demande aux autorités des mesures urgentes, dont l’examen de son remplacement.",
+    "Sans réponse, la SOCIMA menace de prolonger le mouvement de six jours, du 31 décembre au 5 janvier, puis d’organiser une marche pacifique. Elle appelle la population au calme. La position de la police n’était pas rapportée dans l’article."
+   ],
+   "lieu": "Kasongo (Maniema)",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/25/maniema-3-jours-de-ville-morte-annonces-pour-exiger-le-remplacement-du-chef-de-la-pnc"
+    }
+   ]
+  },
+  {
+   "id": "kabanda-kurhenga-conseiller-militaire-president",
+   "rub": "rdc",
+   "kicker": "Défense · Présidence",
+   "titre": "Le général Gilbert Kabanda Kurhenga nommé conseiller militaire du chef de l’État",
+   "chapo": "Par une ordonnance du 19 décembre lue jeudi à la RTNC, Félix Tshisekedi a nommé l’ancien ministre de la Défense Gilbert Kabanda Kurhenga, général-major à la retraite, conseiller militaire.",
+   "texte": [
+    "Selon une.cd, le nouveau conseiller doit assister le chef de l’État dans l’analyse des questions de défense et formuler des avis sur la réforme, la modernisation et la professionnalisation des FARDC, sans empiéter sur les attributions de la Maison militaire.",
+    "Il succède au général d’armée Christian Tshiwewe Songesha, ancien chef d’état-major général des FARDC, aujourd’hui détenu à la prison militaire de Ndolo et poursuivi devant la Haute Cour militaire."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "une.cd",
+     "url": "https://www.une.cd/rdc-felix-tshisekedi-nomme-gilbert-kabanda-kurhenga-conseiller-militaire-du-chef-de-letat"
+    }
+   ]
+  },
+  {
+   "id": "tshikapa-farine-subventionnee-prix-mais",
+   "rub": "economie",
+   "kicker": "Consommation · Kasaï",
+   "titre": "Tshikapa : de la farine de maïs subventionnée face à la flambée des prix",
+   "chapo": "Le gouvernement du Kasaï a lancé à Tshikapa la vente de farine de maïs subventionnée à 20 000 francs congolais le sac de 25 kg, pour soulager les ménages pendant les fêtes.",
+   "texte": [
+    "L’opération a été lancée au marché moderne de la colline Dibumba par le ministre provincial de l’Agriculture, Jacob Pembelongo, avec l’implication du gouverneur Crispin Mukendi Bukasa, selon 7sur7.cd. La farine provient du Fonds de régulation économique (FOREC).",
+    "Le média indique que le prix habituel sur le marché atteint 40 000 francs congolais. Les habitants ont salué la mesure et demandé qu’elle soit prolongée et étendue aux autres territoires de la province."
+   ],
+   "lieu": "Tshikapa (Kasaï)",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/25/kasai-face-la-hausse-du-prix-du-mais-le-gouvernement-provincial-lance-la-vente-de-la"
+    }
+   ]
+  },
+  {
+   "id": "lubumbashi-snel-transformateurs-remplaces",
+   "rub": "economie",
+   "kicker": "Énergie · Haut-Katanga",
+   "titre": "Lubumbashi : la SNEL remplace dix transformateurs pour réduire les coupures",
+   "chapo": "La Société nationale d’électricité a remplacé dix des treize transformateurs défectueux identifiés comme cause des coupures à Lubumbashi ; les trois derniers doivent l’être avant la fin de l’année.",
+   "texte": [
+    "Les travaux ont notamment concerné les quartiers Kigoma (sous-station de Bope), Kamisepe et Golf Lido, où certains appareils ont été remplacés par des transformateurs de plus grande capacité, selon 7sur7.cd. La direction régionale Sud de la SNEL est dirigée par Ralph Mbayo.",
+    "L’entreprise dit aussi vouloir remettre en service toutes ses sous-stations à l’arrêt avant la fin de l’année. Les habitants des quartiers concernés ont accueilli favorablement ces travaux."
+   ],
+   "lieu": "Lubumbashi",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/25/lubumbashi-la-snel-remplace-10-transformateurs-defectueux-pour-ameliorer-la-desserte"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-week-end-vita-club-rangers-blessing-mazembe",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Vita Club–Rangers et Blessing–Mazembe au menu du week-end",
+   "chapo": "Cinq rencontres du championnat national sont programmées samedi 26 et dimanche 27 décembre, dont Vita Club–Rangers au stade des Martyrs, selon le calendrier publié par Sport News Africa.",
+   "texte": [
+    "Samedi, FC MK de Kinshasa reçoit Maniema Union à 13 h (heure de Kinshasa), avant Étoile de Kivu–Anges Verts à 14 h et Vita Club–Rangers à 15 h au stade des Martyrs.",
+    "Dimanche, Blessing affronte le TP Mazembe à 14 h, puis New Jack se mesure aux Dauphins Noirs à 15 h. Les lieux des autres rencontres n’étaient pas précisés."
+   ],
+   "lieu": "RDC",
+   "sources": [
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-du-week-end-26-27-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "fally-ipupa-abidjan-concerts-noel",
+   "rub": "culture",
+   "kicker": "Musique · Côte d’Ivoire",
+   "titre": "Fally Ipupa invite Didi B et Magic System pour ses concerts de Noël à Abidjan",
+   "chapo": "La star congolaise a donné le 24 décembre au stade Félix-Houphouët-Boigny le premier de deux concerts à Abidjan, entouré d’artistes ivoiriens. Un second était prévu le 25 décembre.",
+   "texte": [
+    "Selon une synthèse publiée par Afreeque d’après Bénin Web TV, Fally Ipupa a partagé la scène avec le rappeur Didi B et le groupe Magic System lors de ce premier rendez-vous.",
+    "Aucun chiffre de fréquentation n’a été communiqué dans ces sources."
+   ],
+   "lieu": "Abidjan (Côte d’Ivoire)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/jour/2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "tchad-boko-haram-24-soldats-tues-lac",
+   "rub": "inter",
+   "kicker": "Sécurité · Tchad",
+   "titre": "Tchad : au moins 24 soldats tués dans une attaque de Boko Haram dans la province du Lac",
+   "chapo": "Une patrouille de l’armée tchadienne a été attaquée le 24 décembre à Ligui 3, près de la frontière nigérienne. Un responsable militaire cité par l’AFP fait état de 24 morts et 114 blessés ; d’autres sources parlent de plusieurs dizaines de morts.",
+   "texte": [
+    "Les combats ont duré environ cinq heures, selon les médias cités par Afreeque, dont Le Monde et Tchadinfos. L’armée a reconnu des pertes sans donner de chiffre officiel.",
+    "Le porte-parole de l’armée, le général Chanane Issakha Acheikh, a confirmé l’affrontement à la télévision nationale, évoquant une patrouille de routine et la perte de nombreuses armes, tout en affirmant que Boko Haram avait lui aussi subi de lourdes pertes. Le commandant du secteur 2 de la Force multinationale mixte figure parmi les blessés.",
+    "Le président français Emmanuel Macron a condamné l’attaque et exprimé la solidarité de la France avec le peuple tchadien. Le bassin du lac Tchad abrite Boko Haram et la branche ouest-africaine de l’État islamique."
+   ],
+   "lieu": "Lac (Tchad)",
+   "photo": {
+    "legende": "Vue de N’Djamena sous un ciel d’orage, en 2014 (image d’illustration)",
+    "credit": "Image : Ken Doerr / Wikimedia Commons, CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg",
+    "lieu": "Tchad",
+    "src": "photos/wm-tchad-boko-haram-24-soldats-tues-lac.jpg"
+   },
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/boko-haram-tue-au-moins-24-soldats-tchadiens-dans-le-lac-tchad"
+    },
+    {
+     "nom": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-calabar-bousculade-riz-19-morts",
+   "rub": "inter",
+   "kicker": "Drame · Nigeria",
+   "titre": "Nigeria : une bousculade lors d’une distribution de riz fait 19 morts à Calabar",
+   "chapo": "Le jour de Noël, une distribution de vivres organisée par un sénateur à Calabar, dans l’État de Cross River, a tourné au drame : 19 morts et 12 blessés, selon la police.",
+   "texte": [
+    "Le porte-parole de la police, Sunday Eitokpah, a confirmé le bilan, rapportent Vanguard et Punch cités par Afreeque. Parmi les victimes figurent quinze femmes, trois hommes et un mineur. Les blessés ont été pris en charge à l’hôpital universitaire de Calabar.",
+    "La distribution, organisée par le sénateur Asuquo Ekpenyong, se tenait au siège d’un mouvement local, où des centaines de personnes s’étaient rassemblées depuis plusieurs jours. La police a appelé la population à éviter le secteur et à ne pas relayer d’informations non vérifiées."
+   ],
+   "lieu": "Calabar (Nigeria)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/une-bousculade-lors-d-une-distribution-de-riz-fait-19-morts-au-nigeria"
+    },
+    {
+     "nom": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/christmas-day-tragedy-19-dead-12-injured-during-scramble-for-rice-in-calabar/"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-inec-presidentielle-16-janvier-2027",
+   "rub": "inter",
+   "kicker": "Élections · Nigeria",
+   "titre": "Nigeria : la commission électorale promet un scrutin crédible le 16 janvier 2027",
+   "chapo": "À trois semaines de la présidentielle et des législatives nigérianes, le président de l’INEC, Joash Amupitan, a demandé à son personnel de garantir des élections libres et transparentes.",
+   "texte": [
+    "Dans un message de Noël, le président de la Commission électorale nationale indépendante a invité les agents à se reposer pendant les fêtes sans relâcher les préparatifs, selon ThisDay et Punch cités par Afreeque. Les élections des gouverneurs et des assemblées d’État suivront le 6 février 2027.",
+    "L’INEC indique avoir publié le registre électoral définitif et mené une simulation nationale dans 17 676 bureaux de vote."
+   ],
+   "lieu": "Abuja (Nigeria)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-inec-nigeriane-promet-une-presidentielle-credible-le-16-janvier-2027"
+    },
+    {
+     "nom": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/26/amupitan-charges-inec-staff-to-deliver-credible-2027-elections-as-polls-near/"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-kiev-frappes-fin-treve-noel",
+   "rub": "inter",
+   "kicker": "Guerre · Ukraine",
+   "titre": "Ukraine : Kiev frappée par des missiles russes juste après la fin de la trêve de Noël",
+   "chapo": "Peu après minuit le 26 décembre, une heure environ après la fin d’une pause de 48 heures, des missiles balistiques russes ont visé des infrastructures de Kiev, selon le maire Vitali Klitschko.",
+   "texte": [
+    "Des journalistes de l’AFP ont entendu au moins deux explosions, et l’électricité et l’eau ont été perturbées, selon Le Monde et d’autres médias cités par Afreeque. Le maire a appelé les habitants à se mettre à l’abri.",
+    "La pause, négociée sous pression américaine, a donné lieu à des accusations croisées : Moscou affirme avoir relevé 3 556 violations ukrainiennes, tandis que l’état-major ukrainien a recensé 101 attaques russes le jour de Noël. Volodymyr Zelensky a demandé une prolongation jusqu’au Noël orthodoxe ; le Kremlin l’a rejetée.",
+    "Deux autres pauses sont prévues : du 30 décembre au 1er janvier, puis à partir du 5 janvier, avant le Noël orthodoxe du 7 janvier."
+   ],
+   "lieu": "Kiev (Ukraine)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/la-russie-frappe-kiev-une-heure-apres-la-treve-de-noel"
+    },
+    {
+     "nom": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    }
+   ]
+  }
+ ]
+}
