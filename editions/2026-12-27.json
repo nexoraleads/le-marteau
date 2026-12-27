@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-27",
+ "maj": "2026-12-27T06:40:00+01:00",
+ "une": "ebola-kisangani-ile-kisanga-cas-confirmes",
+ "chiffre": {
+  "valeur": "7 021",
+  "texte": "décès dus à Ebola en RDC au 26 décembre, selon des données gouvernementales citées par RT en français",
+  "article": "ebola-kisangani-ile-kisanga-cas-confirmes"
+ },
+ "langues": {
+  "ln": "Bakonzi ya bokolongono ya Tshopo bandimisi mokolo ya mposo ete bokono ya Ebola ezali na esanga ya Kisanga, pene na Kisangani, esika bato koleka 30 bakufaki banda nsuka ya sanza ya zomi na moko. Kampanye ya mangwele ebandi.",
+  "sw": "Mamlaka za afya za Tshopo zimethibitisha Jumamosi kuwepo kwa Ebola katika kisiwa cha Kisanga, karibu na Kisangani, ambako vifo zaidi ya 30 vimerekodiwa tangu mwishoni mwa Novemba. Kampeni ya chanjo imeanza."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du dimanche 27 décembre 2026\n\n🔨 À la une : Ebola : des cas confirmés sur l’île Kisanga, près de Kisangani, après plus de 30 décès\n• Sud-Kivu : MSF décrit des équipes médicales débordées par les blessés et le choléra\n• Riz de Bumba : une première cargaison de 150 tonnes arrive à Kinshasa pour les fêtes\n• Tchad : l’armée annonce 56 soldats tués dans l’attaque de Boko Haram dans le Lac\n• Linafoot : Vita Club bat Rangers 1-0 et s’installe sur le podium du groupe B\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "ebola-kisangani-ile-kisanga-cas-confirmes",
+   "rub": "rdc",
+   "kicker": "Santé · Tshopo",
+   "titre": "Ebola : des cas confirmés sur l’île Kisanga, près de Kisangani, après plus de 30 décès",
+   "chapo": "Les autorités sanitaires de la Tshopo ont confirmé samedi la présence d’Ebola sur l’île Kisanga, où plus de 30 décès communautaires ont été enregistrés depuis fin novembre. Une campagne de vaccination a commencé.",
+   "texte": [
+    "Le ministre provincial de la Santé de la Tshopo, Simon Bokongo, a annoncé samedi 26 décembre que des échantillons prélevés sur des malades et sur des corps à l’île Kisanga, située en aval sur le fleuve Congo dans la commune de Kisangani, se sont révélés positifs à Ebola, rapporte actualite.cd. Plus de 30 décès communautaires y ont été comptés depuis la fin novembre, et certaines familles ont perdu jusqu’à quatre de leurs membres.",
+    "Jeudi encore, lors d’une conférence de presse, le ministre parlait de 30 à 35 décès en un mois liés à une maladie non identifiée. Selon afreeque, l’alerte avait été donnée par des représentants de l’île après quatre décès en 48 heures, dont trois dans une même famille, et les enquêteurs se sont heurtés au refus de certains habitants de laisser faire des prélèvements.",
+    "Après une rencontre avec les chefs coutumiers, une campagne de vaccination a démarré : plus de 500 personnes l’ont acceptée. Le ministre qualifie le suivi des contacts de « grand problème ». La Banque mondiale a remis 115 motos à la division provinciale de la santé le 24 décembre. La Tshopo compte plus de 120 cas confirmés depuis fin juin, selon actualite.cd.",
+    "À l’échelle nationale, l’épidémie déclarée le 15 mai, due à la souche Bundibugyo, a dépassé les 7 000 morts : 7 021 décès et près de 14 000 cas confirmés au 26 décembre, selon des données gouvernementales citées par RT en français. Le rapport du ministère de la Santé au 21 décembre faisait état de 13 759 cas confirmés et 6 917 décès, d’après afreeque."
+   ],
+   "lieu": "Kisangani (Tshopo)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/26/kisangani-les-autorites-confirment-des-cas-debola-sur-lile-kisanga-apres-plus-de-30"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/ebola-des-cas-confirmes-a-kisangani-apres-plus-de-30-deces"
+    },
+    {
+     "nom": "RT en français",
+     "url": "https://rtenfrancais.tv/news/141450-rdc-epidemie-debola-depasse-morts"
+    }
+   ]
+  },
+  {
+   "id": "sud-kivu-msf-uvira-blesses-cholera",
+   "rub": "rdc",
+   "kicker": "Humanitaire · Sud-Kivu",
+   "titre": "Sud-Kivu : MSF décrit des équipes médicales débordées par les blessés et le choléra",
+   "chapo": "Médecins sans frontières alerte sur l’afflux de blessés à Uvira et la propagation du choléra à Luvungi, alors que les combats entre l’armée et le FRN se poursuivent autour de Sange.",
+   "texte": [
+    "Dans un communiqué publié jeudi 24 décembre à Genève, MSF indique que l’hôpital d’Uvira qu’elle appuie a reçu plus de 25 blessés en 48 heures, contre deux ou trois par jour habituellement. Les combats ont opposé le 19 décembre les FARDC, appuyées par des Wazalendo, au FRN (ex-AFC/M23) autour de Sange, dans le territoire d’Uvira.",
+    "Le contrôle de Sange reste disputé : MSF affirme que la localité est désormais aux mains du FRN, tandis que le porte-parole de l’armée, le général Sylvain Ekenge, assurait en début de semaine, selon l’AFP, que « personne ne contrôle Sange » et que les combats se déroulaient autour de la ville.",
+    "À Luvungi, MSF a recensé 105 cas de choléra depuis le 12 décembre, surtout parmi des déplacés, et l’unique structure de santé est saturée. Selon l’OCHA cité par l’ONG, environ 200 000 personnes ont fui vers Lemera et la plaine de la Ruzizi, et quelque 2 500 ont trouvé refuge au Burundi.",
+    "MSF signale aussi des centres de santé pillés ou utilisés à des fins militaires, dont celui de Bitale, touché le 3 décembre par des engins explosifs et des tirs. L’organisation appelle les FARDC, les Wazalendo, le FRN, les Twirwaneho et toutes les parties à protéger les civils et le personnel soignant."
+   ],
+   "lieu": "Uvira (Sud-Kivu)",
+   "sources": [
+    {
+     "nom": "MSF via Africa Newsroom (APO)",
+     "url": "https://africa-newsroom.com/press/republique-democratique-du-congo-rdc--au-sudkivu-les-equipes-medicales-debordees-face-a-lafflux-de-blesses-et-a-la-propagation-du-cholera?lang=fr"
+    },
+    {
+     "nom": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/republique-democratique-du-congo/en-rdc-des-patients-et-des-soignants-fuient-les-combats-dans-le-sud-kivu-selon-medecin-sans-frontieres-1b4403ee-ffe3-11f1-941a-fad2d65d6924"
+    },
+    {
+     "nom": "Le360 Afrique (AFP)",
+     "url": "https://afrique.le360.ma/politique/rdc-combats-intenses-entre-larmee-congolaise-et-le-frn-en-direction-duvira_5VN2GZKL7JBMPFYANRJ3C6Y4FA/"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-sud-kivu-msf-uvira-blesses-cholera.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "kinshasa-alerte-meteo-onze-jours-avant",
+   "rub": "rdc",
+   "kicker": "Intempéries · Kinshasa",
+   "titre": "Inondations à Kinshasa : l’alerte météo avait été lancée onze jours avant le drame",
+   "chapo": "L’agence Mettelsat avait annoncé dès le 9 décembre des pluies supérieures à la normale et des risques d’inondation. L’opposition dénonce l’imprévoyance des pouvoirs publics, le gouvernement prépare un plan de contingence.",
+   "texte": [
+    "Selon actualite.cd, l’agence nationale de météorologie Mettelsat a publié le 9 décembre une prévision saisonnière annonçant, jusqu’en février 2027, des pluies au-dessus de la normale sur une grande partie du pays, avec des risques d’inondations et de glissements de terrain dans 18 villes, dont Kinshasa. Le 11 décembre, le député Eric Tshikuma Mwimbayi avait demandé à l’Assemblée nationale un plan de contingence chiffré.",
+    "Le bilan officiel provisoire est d’au moins 115 morts. Le nombre de disparus diffère selon les sources : 12 selon la Primature, 15 selon le gouverneur Daniel Bumba. Plus de 5 600 ménages sont touchés. Le porte-parole du gouvernement, Patrick Muyaya, a indiqué sur Radio Okapi qu’au moins 4 000 ménages, soit environ 20 000 personnes, doivent être relogés, rappelant que Kinshasa avait été conçue pour 400 000 habitants.",
+    "L’opposant Moïse Katumbi a jugé « inacceptable » que la population paie le prix de la négligence et réclamé le curage régulier des rivières et caniveaux, des ouvrages de drainage et la lutte contre la corruption. Martin Fayulu a critiqué l’urbanisation anarchique, tandis que Vital Kamerhe, président de l’UNC, a appelé à la solidarité.",
+    "Un plan national de contingence climat et santé doit être présenté au Conseil des ministres la semaine du 28 décembre, selon actualite.cd. Le responsable du centre météorologique national, Augustin Tagisabo, prévient que des pluies exceptionnelles pourraient se poursuivre à Kinshasa et dans le sud du pays jusqu’en mars 2027."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/26/kinshasa-lalerte-meteo-avait-precede-le-drame-de-11-jours"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/26/actualite/societe/pluies-diluviennes-kinshasa-le-gouvernement-organise-une-reponse"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/26/pluies-mortelles-kinshasa-katumbi-denonce-lincapacite-des-pouvoirs-publics-prevenir-les"
+    }
+   ]
+  },
+  {
+   "id": "walikale-frn-attaque-repoussee-kabirangiriro",
+   "rub": "rdc",
+   "kicker": "Sécurité · Nord-Kivu",
+   "titre": "Walikale : l’armée et les Wazalendo repoussent une attaque du FRN à Kabirangiriro",
+   "chapo": "Des combattants du FRN ont attaqué jeudi des positions des FARDC et des Wazalendo dans le groupement Kisimba avant d’être repoussés vers Ihula. Le calme restait précaire samedi.",
+   "texte": [
+    "Le jeudi 24 décembre, des rebelles du Front pour la refondation de la Nation (FRN) ont attaqué des positions des FARDC et des Wazalendo à Kabirangiriro, dans le groupement Kisimba (territoire de Walikale), puis à Banamulindwa, rapporte afreeque en s’appuyant sur actualite.cd. Ils ont été repoussés vers Ihula, dans le groupement Balindu.",
+    "Le bilan humain n’est pas connu. Le jour de Noël, de nombreux habitants sont restés chez eux par crainte d’une reprise des combats.",
+    "Selon des sources locales, le FRN renforcerait ses positions à Ihula et Malemo, et des camions transportant des combattants et du matériel seraient arrivés depuis Kalembe, dans le territoire de Masisi. Des analystes locaux y voient la préparation d’offensives vers Pinga, une information qui n’a pas été confirmée de manière indépendante."
+   ],
+   "lieu": "Walikale (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-armee-congolaise-repousse-une-attaque-des-rebelles-du-frn-au-nord-kivu"
+    }
+   ]
+  },
+  {
+   "id": "doha-mission-anzuluni-qatar-paix",
+   "rub": "rdc",
+   "kicker": "Diplomatie · Processus de paix",
+   "titre": "Est de la RDC : Kinshasa envoie une mission à Doha pour parler du processus de paix",
+   "chapo": "Le ministre de l’Intégration régionale, Floribert Anzuluni, a rencontré le ministre qatari Mohammed Al-Khulaifi. Le processus de Doha est à l’arrêt depuis août, selon actualite.cd.",
+   "texte": [
+    "Envoyée par le président Félix Tshisekedi, une délégation conduite par le ministre de l’Intégration régionale Floribert Anzuluni Isiloketshi, avec le haut représentant du chef de l’État Sumbu Sita Mambu, a été reçue à Doha par le ministre qatari Mohammed bin Abdulaziz bin Saleh Al-Khulaifi. Selon le ministère, les échanges ont porté sur la sécurité dans l’Est et les initiatives de paix ; aucun communiqué officiel n’a été publié.",
+    "Le processus de Doha, facilité par le Qatar entre Kinshasa et la rébellion, avance en parallèle de celui de Washington entre la RDC et le Rwanda. Selon actualite.cd, il est au point mort depuis une session tenue en Suisse du 17 au 21 août 2026, où une feuille de route avait été adoptée.",
+    "Depuis l’accord-cadre de Doha du 15 novembre 2025, un échange de prisonniers et deux missions de vérification du cessez-le-feu ont eu lieu, mais les hostilités ont repris. Kinshasa accuse le Rwanda de soutenir le FRN (ex-AFC/M23), qui progresse vers Uvira, au Sud-Kivu."
+   ],
+   "lieu": "Doha (Qatar)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/25/est-de-la-rdc-felix-tshisekedi-depeche-une-mission-doha-pour-echanger-notamment-sur-le"
+    }
+   ]
+  },
+  {
+   "id": "ecc-bokundoa-message-noel-reconciliation",
+   "rub": "rdc",
+   "kicker": "Religion · Société",
+   "titre": "Noël : le président de l’ECC appelle à la réconciliation et au rejet de la corruption",
+   "chapo": "Dans sa lettre pastorale de Noël, le révérend André-Gédéon Bokundoa invite les chrétiens à défendre la justice et le bien commun, et les autorités à mieux prévenir les inondations.",
+   "texte": [
+    "Le président national de l’Église du Christ au Congo (ECC), le révérend André-Gédéon Bokundoa-Bo-Likabe, a publié une lettre pastorale intitulée « Le chrétien dans le monde », rapporte actualite.cd. Il y exhorte les fidèles à promouvoir l’honnêteté, la justice et le bien commun et à rejeter la corruption, soulignant le contraste entre les richesses du pays et la pauvreté persistante.",
+    "Préoccupé par les violences armées et les déplacements dans l’Est, il plaide pour le dialogue, une réconciliation inclusive et la fin des discours de haine. Il a eu une pensée pour les victimes des conflits et de l’épidémie d’Ebola.",
+    "Évoquant les inondations de Kinshasa, il demande aux autorités des mesures de prévention plus efficaces et invite les Congolais à ne pas abandonner les familles sinistrées."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/26/rdc-dans-son-message-de-noel-andre-gedeon-bokundoa-appelle-la-reconciliation-et-la"
+    }
+   ]
+  },
+  {
+   "id": "riz-bumba-150-tonnes-kinshasa-fetes",
+   "rub": "economie",
+   "kicker": "Agriculture · Production locale",
+   "titre": "Riz de Bumba : une première cargaison de 150 tonnes arrive à Kinshasa pour les fêtes",
+   "chapo": "La Société rizicole de Bumba a livré 150 tonnes de riz produit dans la Mongala, première étape d’un programme de 500 tonnes. Le sac de 25 kg se vend entre 21 et 22 dollars.",
+   "texte": [
+    "Le ministère de l’Économie a confirmé samedi 26 décembre l’arrivée à Kinshasa de 150 tonnes de riz « Loso na biso » de la Société rizicole de Bumba (SRB), selon afreeque, qui cite Beto et Desk Eco. Il s’agit de la première étape d’un programme de 500 tonnes prévu pour les fêtes de fin d’année.",
+    "Le stock est entreposé à Limete-Kingabwa, dans un entrepôt des Plantations et Huileries du Congo (PHC), visité jeudi par le secrétaire exécutif du Fonds de régulation économique (FOREC), Jean-Paul Nemoyato, qui a relié l’initiative à la politique de promotion de la production nationale.",
+    "Le riz est vendu en sacs de 5, 10 et 25 kg, ce dernier à 21 ou 22 dollars. Le directeur général de la SRB, Papin Mutwaya, a sollicité l’appui du FOREC pour construire une rizerie industrielle."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/150-tonnes-de-riz-bumba-livrees-a-kinshasa-pour-les-fetes"
+    }
+   ]
+  },
+  {
+   "id": "cuivre-baisse-cours-recettes-minieres-2027",
+   "rub": "economie",
+   "kicker": "Mines · Budget 2027",
+   "titre": "Cuivre : la baisse des cours met sous pression les recettes minières attendues en 2027",
+   "chapo": "Fin novembre, la tonne de cuivre s’échangeait 5,1 % sous le prix retenu dans le projet de budget 2027, qui compte sur les mines pour environ 40 % des recettes courantes, selon Bankable.",
+   "texte": [
+    "D’après une analyse publiée début décembre par Bankable, le cuivre a perdu environ 16 % en novembre. Le 30 novembre, il cotait 12 251 dollars la tonne, contre 12 907,78 dollars retenus dans l’annexe du projet de loi de finances 2027.",
+    "Le gouvernement attend 16 240,2 milliards de francs congolais (environ 7,06 milliards de dollars) de recettes minières en 2027, soit environ 40,4 % des recettes courantes prévues. La production de cuivre devrait passer de 3,62 à 3,91 millions de tonnes.",
+    "Côté cobalt, l’hypothèse de prix a presque doublé entre 2026 et 2027, alors que l’autorité de régulation Arecoms a imposé une nouvelle suspension des exportations à partir du 30 novembre, avec une révision des quotas pour 2027."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Bankable",
+     "url": "https://bankable.africa/fr/mines/0112-4128-cuivre-la-baisse-des-cours-met-a-lepreuve-les-ambitions-de-recettes-minieres-de-la-rdc"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-vita-club-bat-rangers-1-0",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Vita Club bat Rangers 1-0 et s’installe sur le podium du groupe B",
+   "chapo": "Un but de Kaumba dès la 9e minute a suffi à l’AS Vita Club, qui enchaîne une troisième victoire de suite en championnat.",
+   "texte": [
+    "Samedi 26 décembre, l’AS Vita Club a battu l’AC Rangers 1-0 en Ligue 1, groupe B, grâce à un but de Kaumba à la 9e minute, sur une passe de Lolendo, rapporte Foot RDC. Rangers a poussé en fin de match, mais le gardien Abraham Mognita a sauvé les siens à environ cinq minutes du terme.",
+    "Après ses succès contre l’Étoile du Kivu et New Jak FC, Vita Club est deuxième du groupe B avec 17 points selon le décompte de Foot RDC. Rangers, 12e avec 8 points, reste en zone de relégation.",
+    "Dimanche, le programme prévoit notamment Blessing–TP Mazembe et New Jak–Dauphins Noirs, selon Sport News Africa."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Foot RDC",
+     "url": "https://footrdc.com/a-la-une/linafoot-ligue-1-vita-club-domine-rangers-et-renforce-sa-place-sur-le-podium/"
+    },
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-du-week-end-26-27-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-maniema-union-renverse-mk-2-1",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Maniema Union renverse FC MK (2-1) et sort de la zone rouge",
+   "chapo": "Menés à la pause, les Unionistes ont retourné la situation en quatre minutes grâce à Israël Ekofo et Benny Namboka.",
+   "texte": [
+    "FC MK a ouvert le score par Aloïs Sikatenda à la 27e minute, samedi 26 décembre. Entré en jeu, Israël Ekofo a égalisé à la 48e en reprenant une frappe de Baclet Bakadi, avant que Benny Namboka ne donne l’avantage à Maniema Union à la 52e, rapporte Foot RDC.",
+    "C’est la troisième victoire de la saison pour Maniema Union, qui mettait fin à une série de cinq matchs sans succès. Avec 13 points, le club remonte à la 7e place du groupe B et quitte la zone de relégation ; FC MK, également à 13 points, recule à la 9e place."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Foot RDC",
+     "url": "https://footrdc.com/rd-congo/llinafoot-ligue-1-ekofo-et-namboka-renversent-mk-et-relancent-maniema-union/"
+    }
+   ]
+  },
+  {
+   "id": "lor-mbongo-25-ans-carriere-gospel",
+   "rub": "culture",
+   "kicker": "Musique · Gospel",
+   "titre": "Gospel : L’Or Mbongo fête 25 ans de carrière lors d’un concert de gala à Kinshasa",
+   "chapo": "La chantre a célébré le jour de Noël, à la Gombe, un quart de siècle de musique et de ministère avec son groupe « La Mano di Dio ».",
+   "texte": [
+    "La chantre gospel L’Or Mbongo a donné un concert de gala le vendredi 25 décembre dans la commune de la Gombe pour marquer ses 25 ans de carrière, rapporte la RTNC, qui reprend l’ACP.",
+    "Elle fait remonter le début de son ministère au 28 février 2001, dans la maison familiale de Papa Christian Lemba à Matete. Accompagnée de son groupe « La Mano di Dio », elle a notamment interprété « Tala Tina ». Deux groupes invités, Loyembo po na Nkolo et une formation dirigée par sa fille, ont participé à la soirée."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "RTNC (ACP)",
+     "url": "https://rtnc.cd/kinshasa-la-chantre-gospel-lor-mbongo-celebre-ses-25-ans-de-carriere-musicale/"
+    }
+   ]
+  },
+  {
+   "id": "tchad-boko-haram-bilan-56-soldats",
+   "rub": "inter",
+   "kicker": "Sécurité · Tchad",
+   "titre": "Tchad : l’armée annonce 56 soldats tués dans l’attaque de Boko Haram dans le Lac",
+   "chapo": "Le bilan de l’attaque du 24 décembre à Ligui 3, près de la frontière nigérienne, a été revu à la hausse : 56 morts et 145 blessés selon l’armée, contre au moins 24 morts annoncés auparavant.",
+   "texte": [
+    "Selon le bilan de l’armée tchadienne rapporté par France 24 et repris par afreeque, l’attaque de Boko Haram contre une patrouille à Ligui 3, dans la province du Lac, a coûté la vie à 56 militaires et fait 145 blessés. Les affrontements ont duré cinq heures. Le commandant du secteur n° 2 de la Force multinationale mixte figure parmi les morts.",
+    "Un premier bilan, relayé par Le Monde et l’AFP, faisait état d’au moins 24 soldats tués. L’état-major affirme avoir tué plus de 200 combattants de Boko Haram, un chiffre qui n’a pas été vérifié de manière indépendante.",
+    "Le porte-parole de l’armée, le général Chanan Issakha Acheich, assure que les assaillants ont été repoussés hors du territoire tchadien. Des opérations de ratissage se poursuivent et un bilan définitif est attendu."
+   ],
+   "lieu": "Province du Lac (Tchad)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/boko-haram-tue-56-soldats-tchadiens-dans-la-province-du-lac"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-tchad-boko-haram-bilan-56-soldats.jpg",
+    "legende": "Vue de N’Djamena sous un ciel d’orage, en 2014 (image d’illustration)",
+    "credit": "Image : Ken Doerr / Wikimedia Commons, CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg",
+    "lieu": "Tchad"
+   }
+  },
+  {
+   "id": "soudan-ethiopie-fsr-gallabat-gedaref",
+   "rub": "inter",
+   "kicker": "Conflit · Soudan",
+   "titre": "Soudan : l’armée accuse les FSR d’avoir attaqué depuis l’Éthiopie, Addis se dit neutre",
+   "chapo": "L’armée soudanaise dit avoir repoussé vendredi une attaque des Forces de soutien rapide venues d’Éthiopie près de Gallabat. Des frappes de drones ont fait trois morts dans l’État de Gedaref, selon l’AFP.",
+   "texte": [
+    "Selon l’armée soudanaise, des combattants des Forces de soutien rapide (FSR) ont franchi la frontière éthiopienne à l’aube du vendredi 25 décembre pour attaquer ses positions dans l’État de Gedaref, près de la ville frontalière de Gallabat. L’armée affirme les avoir repoussés vers l’Éthiopie ; le principal poste-frontière a été fermé, d’après une source gouvernementale citée par Al Jazeera.",
+    "Une frappe de drone sur une maison a fait trois morts à Gedaref, selon une source médicale citée par l’AFP. Un conseiller du chef de l’armée, Abdel Fattah al-Burhan, affirme que 107 drones lancés depuis le territoire éthiopien ont visé cinq villes soudanaises, une affirmation non vérifiée de manière indépendante.",
+    "Khartoum accuse Addis-Abeba de soutenir militairement les FSR et réclame des réunions d’urgence de l’Union africaine et de la Ligue arabe. Le Premier ministre éthiopien Abiy Ahmed avait demandé la veille aux FSR de rester à l’écart de la frontière ; il se dit neutre et propose d’accueillir des pourparlers de paix."
+   ],
+   "lieu": "Gedaref (Soudan)",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+     "nom": "Africanews (AFP)",
+     "url": "https://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/"
+    }
+   ]
+  },
+  {
+   "id": "diaspora-bruxelles-rassemblement-est-rdc",
+   "rub": "inter",
+   "kicker": "Diaspora · Belgique",
+   "titre": "Bruxelles : la diaspora congolaise appelle à un rassemblement pour les victimes de l’Est",
+   "chapo": "Des membres de la diaspora avaient annoncé un rassemblement samedi place Lumumba pour dénoncer les violences armées dans l’est de la RDC et rendre hommage aux victimes.",
+   "texte": [
+    "Selon afreeque, qui s’appuie sur Le Potentiel, des Congolais de Belgique ont appelé à se réunir le samedi 26 décembre, de 14 heures à 17 heures, place Lumumba, près de la Porte de Namur à Bruxelles. Le programme annoncé prévoyait des bougies allumées, une minute de silence et la lecture d’un mémorandum.",
+    "Les organisateurs veulent dénoncer les violences et l’occupation de territoires dans l’Est. Selon les données rapportées par le même média, l’ONG ACLED a recensé 391 morts lors de 282 événements violents dans l’est du pays en novembre, et l’OIM compte 5,3 millions de déplacés internes.",
+    "Le déroulement effectif du rassemblement n’avait pas encore été rapporté au moment de la publication."
+   ],
+   "lieu": "Bruxelles (Belgique)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/la-diaspora-congolaise-annonce-une-mobilisation-a-bruxelles-pour-l-est-de-la-rdc"
+    }
+   ]
+  },
+  {
+   "id": "inondations-kinshasa-solidarite-ramaphosa-belgique",
+   "rub": "inter",
+   "kicker": "Diplomatie · Solidarité",
+   "titre": "Inondations à Kinshasa : l’Afrique du Sud et la Belgique adressent leurs condoléances",
+   "chapo": "Le président sud-africain Cyril Ramaphosa et le chef de la diplomatie belge Maxime Prévot ont exprimé leur solidarité avec la RDC après les pluies meurtrières.",
+   "texte": [
+    "Dans un communiqué de la présidence publié samedi 26 décembre, Cyril Ramaphosa a présenté ses condoléances au peuple congolais, évoqué d’importants dégâts sur des infrastructures de santé et lié la catastrophe au changement climatique, rapporte Radio Okapi.",
+    "Le ministre belge des Affaires étrangères, Maxime Prévot, avait adressé ses condoléances sur X le jour de Noël. Selon le bilan officiel provisoire, les pluies ont fait au moins 115 morts à Kinshasa."
+   ],
+   "lieu": "Pretoria et Bruxelles",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/26/actualite/societe/inondations-meurtrieres-kinshasa-ramaphosa-la-belgique-et-des-acteurs-0"
+    }
+   ]
+  }
+ ]
+}
