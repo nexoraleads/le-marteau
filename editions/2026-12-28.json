@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-28",
+ "maj": "2026-12-28T06:45:00+01:00",
+ "une": "sange-nyakabere-bombardements-huit-morts-noel",
+ "chiffre": {
+  "valeur": "138",
+  "texte": "attaques violentes contre la riposte à Ebola signalées au 18 décembre, selon actualite.cd",
+  "article": "ebola-oms-treve-attaques-riposte-7000-deces"
+ },
+ "langues": {
+  "ln": "Bato mwambe, na kati na bango bana misato, bakufaki na mokolo ya Noele na babombi oyo ebetaki bisika bato bafandaka na Nyakabere mpe na Sange, na lobwaku ya Ruzizi, na Sud-Kivu, engebene na lisanga moko ya bana mboka. Bandako mpe ebebaki.",
+  "sw": "Watu wanane, wakiwemo watoto watatu, waliuawa siku ya Krismasi katika mashambulizi ya mabomu kwenye maeneo ya makazi huko Nyakabere na Sange, katika uwanda wa Ruzizi, Kivu Kusini, kwa mujibu wa vuguvugu moja la kiraia. Nyumba pia ziliharibiwa."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du lundi 28 décembre 2026\n\n🔨 À la une : Plaine de la Ruzizi : huit morts, dont trois enfants, dans des bombardements à Noël\n• Ebola : plus de 7 000 morts, l’OMS réclame une trêve pour protéger la riposte\n• Cameroun : 21 morts dans une bousculade avant un concert à Yaoundé, les organisateurs arrêtés\n• Vrai ou faux : non, le général Dunia n’est pas mort à Bujumbura\n• Linafoot : Lise Nyembo offre la victoire à Mazembe à Kolwezi, en tête du groupe A\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "rubaya-marche-or-kinshasa-video-ia",
+   "verdict": "faux",
+   "affirmation": "Une vidéo montrerait un marché de Rubaya, « à Kinshasa », où seraient exposés d’importants stocks de lingots et de pièces d’or.",
+   "explication": [
+    "Selon l’ACP, Rubaya ne se trouve pas à Kinshasa mais dans le territoire de Masisi, au Nord-Kivu, et la localité est connue pour le coltan.",
+    "L’examen des images indique, selon l’ACP, des séquences générées par intelligence artificielle et non des prises de vue réelles.",
+    "La légende et le drapeau congolais ajoutés à la vidéo donnent une fausse localisation."
+   ],
+   "ou": "TikTok",
+   "sources": [
+    {
+     "nom": "ACP – Débunkage",
+     "url": "https://acp.cd/debunkage/faux-cette-video-ne-montre-pas-un-marche-dor-a-rubaya-kinshasa-en-rdc/"
+    }
+   ]
+  },
+  {
+   "id": "general-dunia-pas-mort-bujumbura",
+   "verdict": "faux",
+   "affirmation": "Le général de brigade Fabien Dunia serait mort à l’hôpital de Bujumbura après avoir été blessé par un drone à Kahungwe.",
+   "explication": [
+    "Le porte-parole des opérations Sukola 2 Sud-Kivu à Uvira a formellement démenti, affirmant que le général est vivant, selon l’ACP.",
+    "La photo accompagnée de la mention « R.I.P. » ne prouve ni le décès ni les circonstances annoncées.",
+    "Le message circulait avec la mention « transféré de nombreuses fois », signe d’une diffusion en chaîne sans source."
+   ],
+   "ou": "WhatsApp",
+   "sources": [
+    {
+     "nom": "ACP – Débunkage",
+     "url": "https://acp.cd/debunkage/faux-le-general-de-brigade-fabien-dunia-nest-pas-mort-a-bujumbura-dement-une-source-militaire/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "sange-nyakabere-bombardements-huit-morts-noel",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Plaine de la Ruzizi : huit morts, dont trois enfants, dans des bombardements à Noël",
+   "chapo": "Huit personnes, dont trois enfants, ont été tuées le jour de Noël par des bombardements de zones habitées à Nyakabere et à Sange, dans la plaine de la Ruzizi, selon un mouvement citoyen. Des maisons ont aussi été endommagées.",
+   "texte": [
+    "Les tirs ont frappé le 25 décembre deux localités du groupement de Runingu, dans la plaine de la Ruzizi (Sud-Kivu), rapporte Radio Okapi en citant un communiqué du mouvement citoyen MCMR-RDC publié le 26 décembre. À Nyakabere, cinq personnes sont mortes, dont trois enfants ; à Sange, trois personnes ont été tuées, un adolescent, un homme et une femme. Plusieurs blessés sont signalés et des habitations civiles ont été touchées.",
+    "Selon le MCMR, ces bombardements s’inscrivent dans les affrontements qui opposent les FARDC, appuyées par les Wazalendo, à des forces que le mouvement présente comme rwandaises et alliées au FRN. L’article ne rapporte pas de réaction de l’armée ni de l’autre camp sur ces frappes précises.",
+    "Le mouvement condamne les attaques contre les civils, réclame une aide médicale d’urgence pour les blessés et demande que les responsabilités soient établies. Dans un communiqué daté du 24 décembre, les FARDC avaient déjà accusé leurs adversaires d’avoir tué douze civils, dont cinq enfants, à Sange dans la nuit du 22 au 23 décembre.",
+    "La crise pousse aussi les habitants à fuir : selon MSF, près de 2 500 personnes ont franchi la frontière vers le Burundi, et l’ONG a renoncé à une mission exploratoire à Sange en raison de l’insécurité, rapporte actualite.cd."
+   ],
+   "lieu": "Sange et Nyakabere (Sud-Kivu)",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/27/actualite/societe/huit-morts-dans-des-bombardements-de-zones-habitees-nyakabere-et-sange"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/27/guerre-dans-lest-pres-de-2-500-personnes-ont-traverse-la-frontiere-pour-se-refugier-au"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-sange-nyakabere-bombardements-huit-morts-noel.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "ebola-oms-treve-attaques-riposte-7000-deces",
+   "rub": "rdc",
+   "kicker": "Santé · Ebola",
+   "titre": "Ebola : plus de 7 000 morts, l’OMS réclame une trêve pour protéger la riposte",
+   "chapo": "L’épidémie d’Ebola a dépassé les 7 000 décès en RDC, avec une létalité d’environ 50 %. L’OMS dénonce les violences contre les équipes de santé et a demandé au Conseil de sécurité de l’ONU d’obtenir une trêve.",
+   "texte": [
+    "Selon les données du ministère de la Santé publiées samedi 26 décembre et reprises par Radio Okapi, l’épidémie due au virus Bundibugyo, déclarée le 15 mai, a causé 7 021 décès pour 13 946 cas confirmés. La mise à jour du CDC Afrique, fondée sur les chiffres congolais au 24 décembre, donne un bilan légèrement différent : 7 025 décès, 13 977 cas confirmés et 3 964 guérisons, soit une létalité de 50,3 %, rapporte actualite.cd.",
+    "La riposte reste gênée par l’insécurité. Au 18 décembre, 138 attaques violentes avaient été signalées, selon actualite.cd, et le directeur général de l’OMS a demandé au Conseil de sécurité d’intervenir pour obtenir une trêve. L’agence onusienne réclame un accès humanitaire sans entrave et la protection des soignants et des structures de santé.",
+    "L’OMS note toutefois des progrès dans quatre provinces, sans nouveau cas depuis au moins 42 jours au 23 décembre : le Nord-Ubangi (42 jours), le Bas-Uélé (75 jours), le Sud-Ubangi (92 jours) et le Sud-Kivu (20 semaines). Elle appelle à garder la vigilance et estime que l’insécurité au Nord-Kivu et en Ituri entrave la lutte contre la maladie.",
+    "Selon le CDC Afrique, l’Ouganda, le Kenya, la France et le Nigeria ont maîtrisé les cas qu’ils avaient déclarés, et la RDC reste de loin le pays le plus touché."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/27/actualite/sante/ebola-en-rdc-la-barre-de-7-000-deces-franchie"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/27/ebola-la-rdc-reste-le-principal-pays-touche-lepidemie-franchit-le-cap-des-7-000-deces"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/26/actualite/sante/ebola-en-rdc-4-provinces-sans-nouveau-cas-du-virus-bundibugyo-depuis-au"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-ebola-oms-treve-attaques-riposte-7000-deces.jpg",
+    "legende": "Vue aérienne de la forêt de l’Ituri, en 2015 (image d’illustration)",
+    "credit": "Image : MONUSCO Photos (Abel Kavanagh) / Wikimedia Commons, CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Rainforest_-_Ituri_(20874628148).jpg",
+    "lieu": "Ituri"
+   }
+  },
+  {
+   "id": "equateur-13-deputes-decheance-gouverneur-boloko",
+   "rub": "rdc",
+   "kicker": "Politique · Équateur",
+   "titre": "Équateur : 13 députés votent la déchéance du gouverneur et élisent un nouveau bureau",
+   "chapo": "Treize des 21 députés provinciaux de l’Équateur ont voté samedi la déchéance du gouverneur Bobo Boloko Bolumbu, lors d’une séance tenue au domicile d’un élu à Mbandaka. D’autres députés soutiennent le maintien du gouverneur.",
+   "texte": [
+    "La séance s’est tenue le 26 décembre à Mbandaka, au domicile privé d’un député, sous la conduite du bureau d’âge, en l’absence du bureau sortant et du gouverneur, qui se trouvait à Kinshasa, rapporte Radio Okapi. Les 13 élus ont aussi désigné un nouveau bureau permanent présidé par Louison Mumbenga (MLC), avec Alexis Nkumu Isangola comme vice-président.",
+    "Ces députés reprochent au bureau dirigé par Elongama d’avoir soutenu le gouverneur. D’autres élus défendent au contraire le maintien de Bobo Boloko Bolumbu. Huit députés provinciaux ont été convoqués à Kinshasa par le vice-Premier ministre de l’Intérieur, Jacquemain Shabani.",
+    "Radio Okapi indique n’avoir pu joindre ni le gouverneur ni l’ancien bureau. La société civile locale regrette la répétition des crises politiques dans la province."
+   ],
+   "lieu": "Mbandaka (Équateur)",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/27/actualite/politique/lassemblee-provinciale-de-lequateur-elit-un-nouveau-bureau-et-vote-la"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/26/equateur-louison-mambenga-botuli-nouveau-president-de-lassemblee-provinciale"
+    }
+   ]
+  },
+  {
+   "id": "kinshasa-boma-matadi-kibala-decharge-relogement",
+   "rub": "rdc",
+   "kicker": "Société · Kinshasa",
+   "titre": "Matadi Kibala : après l’éboulement d’une décharge, l’État veut déplacer les habitants",
+   "chapo": "À Kinshasa, l’effondrement d’une décharge d’immondices a enseveli des sinistrés installés dans la vallée de Boma, à Matadi Kibala. La Protection civile annonce des relogements d’urgence et un site de transit.",
+   "texte": [
+    "Les recherches se poursuivent pour retrouver des personnes disparues sous les déchets dans la localité Boma, quartier Matadi Kibala, rapporte Radio Okapi. Le nombre de victimes ensevelies n’a pas été précisé.",
+    "Venu sur place samedi 26 décembre, le directeur général de la Protection civile, Joseph Nkinzo, a annoncé le relogement d’urgence de ménages vivant autour du site, l’accélération des travaux d’un site de transit déjà identifié et l’organisation d’obsèques dignes pour les victimes. Il a demandé aux habitants de ne plus s’installer près de la fosse.",
+    "Les pluies du 23 décembre au soir ont fait au moins 115 morts dans la capitale selon le bilan provisoire du gouverneur Daniel Bumba, cité par Radio Okapi, qui fait état de 15 disparus ; actualite.cd en comptait 12 deux jours plus tôt."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/27/actualite/societe/des-menages-ensevelis-apres-la-pluie-kinshasa-le-gouvernement-veut"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/25/kinshasa-115-morts-et-12-disparus-apres-les-fortes-pluies-le-gouvernement-annonce-des"
+    }
+   ]
+  },
+  {
+   "id": "muyaya-armee-investissements-critique-kabila",
+   "rub": "rdc",
+   "kicker": "Défense · Gouvernement",
+   "titre": "Patrick Muyaya défend l’effort militaire et met en cause la gestion de Joseph Kabila",
+   "chapo": "Le porte-parole du gouvernement affirme que l’armée n’a jamais reçu autant de moyens que sous Félix Tshisekedi. Il accuse Joseph Kabila de ne pas avoir assumé son rôle de commandant suprême pendant ses dix-huit ans au pouvoir.",
+   "texte": [
+    "Lors d’un briefing de presse, le ministre de la Communication Patrick Muyaya a soutenu que les investissements dans l’armée atteignent un niveau inédit, rapporte actualite.cd. Il a résumé sa position en déclarant : « Jamais on n’a autant investi pour l’armée ».",
+    "Le ministre affirme que l’armée rwandaise opère directement dans l’Est, en s’appuyant sur des rapports de l’ONU et de Human Rights Watch, et a demandé que les briefings ne servent pas à divulguer des informations stratégiques.",
+    "Il a aussi critiqué la gestion de l’armée par l’ancien président Joseph Kabila, que le gouvernement présente comme lié à l’AFC/M23, devenue FRN. L’article ne rapporte pas de réaction du camp de Joseph Kabila. Les deux parties continuent de s’accuser de violer le cessez-le-feu malgré l’accord de Washington et le processus de Doha."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/27/rdc-jamais-na-autant-investi-pour-larmee-affirme-patrick-muyaya-qui-critique-la-gestion"
+    }
+   ]
+  },
+  {
+   "id": "ambongo-noel-paix-dirigeants-interet-general",
+   "rub": "rdc",
+   "kicker": "Religion · Kinshasa",
+   "titre": "Noël : le cardinal Ambongo appelle à la paix et à des dirigeants tournés vers le bien commun",
+   "chapo": "Dans son homélie de Noël à Kinshasa, le cardinal Fridolin Ambongo a demandé aux dirigeants de servir l’intérêt général et aux citoyens de rejeter la corruption et les divisions. Le chef de l’État a, de son côté, reconnu que la paix n’est pas revenue partout.",
+   "texte": [
+    "À la cathédrale Notre-Dame du Congo, l’archevêque de Kinshasa a estimé que « notre pays, la RDC, a besoin de paix, la vraie paix », rapporte actualite.cd. Selon lui, cette paix commence par le renoncement à la haine, à la vengeance et aux divisions ethniques, régionales ou politiques.",
+    "Le cardinal a invité les responsables politiques à ne pas se laisser guider par leurs seuls intérêts et les citoyens à refuser la corruption. Son homélie intervient alors que l’Est reste en guerre et que Kinshasa sort de pluies meurtrières.",
+    "Dans leur message de fin d’année diffusé le 25 décembre, Félix Tshisekedi et son épouse Denise Nyakeru ont eux aussi évoqué les déplacés du Nord-Kivu, du Sud-Kivu et de l’Ituri, selon Radio Okapi. Le président a admis que les armes ne se sont pas tues et souhaité pour 2027 le retour des familles chez elles."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/27/fridolin-ambongo-notre-pays-la-rdc-besoin-de-paix-la-vraie-paix-et-de-dirigeants"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/26/actualite/politique/voeux-de-noel-et-nouvel-felix-tshisekedi-reconnait-que-la-paix-nest"
+    }
+   ]
+  },
+  {
+   "id": "arptic-cour-constitutionnelle-reforme-telecoms",
+   "rub": "economie",
+   "kicker": "Télécoms · Régulation",
+   "titre": "Télécoms : la Cour constitutionnelle ouvre la voie à la réforme du régulateur ARPTIC",
+   "chapo": "Saisie par la Première ministre, la Cour constitutionnelle estime qu’un de ses arrêts de 2025 ne bloque ni la loi sur les télécommunications ni la création de l’ARPTIC, qui remplace l’ARPTC. Un collectif citoyen conteste la démarche.",
+   "texte": [
+    "Dans un arrêt du 23 décembre, la Cour a interprété sa décision de mai 2025, qui avait déclaré inconstitutionnel l’article 12 de la loi de 2020 sur les télécommunications uniquement dans un litige jugé à Kalemie, rapporte actualite.cd. Selon elle, ce texte ne fait obstacle ni à la loi, ni au décret de 2023 créant l’ARPTIC, ni à l’ordonnance présidentielle du 1er décembre 2026 nommant son conseil d’administration.",
+    "La Cour précise que la tutelle du chef de l’État ne porte que sur les aspects sécuritaires de la régulation, comme la cybersécurité, tandis que la gestion du régulateur et la politique du secteur relèvent du gouvernement, responsable devant l’Assemblée nationale.",
+    "L’ancien président du collège de l’ARPTC, Christian Katende, avait contesté le décret devant la justice. Dans un communiqué du 25 décembre, un collectif de mouvements citoyens accuse la Première ministre Judith Suminwa d’avoir ouvert un conflit avec la présidence et plaide pour une régulation indépendante."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/27/arptic-la-cour-constitutionnelle-leve-les-obstacles-lapplication-de-la-reforme"
+    }
+   ]
+  },
+  {
+   "id": "mines-45-entreprises-cargaisons-retenues",
+   "rub": "economie",
+   "kicker": "Mines · Exportations",
+   "titre": "Mines : les cargaisons de 45 entreprises retenues pour des irrégularités sur le carburant",
+   "chapo": "Les douanes doivent bloquer les exportations de 45 sociétés minières du sud de la RDC, dont la Gécamines, jusqu’à ce qu’elles justifient leur usage de produits pétroliers, selon une notification officielle citée par Reuters.",
+   "texte": [
+    "Datée du 10 décembre, la notification demande de retenir les cargaisons de ces entreprises tant qu’elles n’ont pas présenté de justificatifs aux autorités provinciales, rapporte afreeque d’après Reuters. La Gécamines, l’Entreprise générale du cobalt et plusieurs sociétés chinoises figurent parmi les entités visées.",
+    "Cette mesure s’ajoute à la suspension générale des exportations de cobalt en vigueur depuis le 30 novembre. La RDC fournit environ 75 % du cobalt mondial et se classe deuxième producteur de cuivre.",
+    "Les autorités n’ont pas relié cette décision à la rivalité entre Washington et Pékin sur les minerais. Le chef de l’État a placé l’Inspection générale des mines sous la présidence le 24 novembre."
+   ],
+   "lieu": "Sud de la RDC",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/la-rdc-bloque-les-exportations-de-45-entreprises-minieres"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-mazembe-blessing-nyembo-tete-groupe-a",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Lise Nyembo offre la victoire à Mazembe à Kolwezi, en tête du groupe A",
+   "chapo": "Le TP Mazembe s’est imposé 1-0 sur la pelouse de Blessing FC dimanche à Kolwezi grâce à une tête de Lise Nyembo. Les Corbeaux prennent la tête du groupe A.",
+   "texte": [
+    "Au stade Dominique Diur, l’unique but est tombé juste avant la pause : à la 45e minute, Lise Nyembo a repris de la tête un corner tiré par Mpululu, rapporte actualite.cd. Mazembe a ensuite conservé son avance jusqu’au coup de sifflet final.",
+    "Avec 24 points, le club lushois passe en tête du groupe A, trois longueurs devant le FC Saint-Éloi Lupopo (21 points), dans la course à la qualification."
+   ],
+   "lieu": "Kolwezi (Lualaba)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/index.php/2026/12/27/ligue-1-lise-nyembo-delivre-mazembe-face-blessing-et-le-propulse-en-tete-du-groupe"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-dauphin-noir-new-jak-4-1-groupe-b",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Dauphin Noir écrase New Jak 4-1 à Kinshasa et prend la tête du groupe B",
+   "chapo": "Les Gomatraciens de Dauphin Noir se sont largement imposés dimanche au stade Tata Raphaël, avec un doublé de Fabien Bayoma. Ils comptent 19 points en 11 matchs.",
+   "texte": [
+    "Bolaboto a ouvert le score à la 31e minute, avant que Fabien Bayoma ne double la mise à la 40e puis ne signe un doublé à la 63e, rapporte actualite.cd. Badibanga Mwamba a réduit l’écart pour New Jak à la 71e, et Ekenze Ngoy a fixé le score final à la 81e.",
+    "Avec 19 points en 11 rencontres, Dauphin Noir s’empare de la première place du groupe B. New Jak, avec 7 points, reste en bas du classement."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/27/ligue-1-dauphin-noir-frappe-fort-devant-new-jak-et-sinstalle-au-sommet-du-groupe-b"
+    }
+   ]
+  },
+  {
+   "id": "formation-professionnelle-24800-candidats-epreuves",
+   "rub": "culture",
+   "kicker": "Éducation · Jeunesse",
+   "titre": "Formation professionnelle : près de 24 800 jeunes passent leurs épreuves nationales",
+   "chapo": "La sixième édition des épreuves certificatives nationales de fin de formation professionnelle a commencé samedi dans tout le pays. Pour la première fois, les candidats doivent défendre un projet d’entreprise devant un jury.",
+   "texte": [
+    "Le coup d’envoi national a été donné le 26 décembre à Mbuji-Mayi, au Kasaï-Oriental, pour six jours d’épreuves, rapporte Radio Okapi. Près de 24 800 apprenants sont attendus ; l’ACP évoque pour sa part plus de 24 000 candidats.",
+    "Au Kasaï-Central, 684 candidats, dont 316 femmes, composent ; au Maniema, ils sont 1 096, répartis dans sept centres. Selon le directeur provincial du Kasaï-Central, Clément Kayembe Mande, la nouveauté de cette année est la présentation d’un projet entrepreneurial devant un jury.",
+    "L’inspecteur général de la Formation professionnelle, Guillaume Banga Wadimesa, a relié ces épreuves au programme « Debout Jeune congolais » lancé par le chef de l’État le 30 juin, et invité les jeunes à voir ce parcours comme une vocation."
+   ],
+   "lieu": "Mbuji-Mayi (Kasaï-Oriental)",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/27/actualite/education/rdc-pres-de-24800-candidats-attendus-aux-epreuves-de-fin-de-formation"
+    }
+   ]
+  },
+  {
+   "id": "cameroun-tiakola-bousculade-21-morts-organisateurs",
+   "rub": "inter",
+   "kicker": "Afrique · Cameroun",
+   "titre": "Cameroun : 21 morts dans une bousculade avant un concert à Yaoundé, les organisateurs arrêtés",
+   "chapo": "Une bousculade a fait 21 morts et 31 blessés samedi devant le stade militaire de Yaoundé, avant un concert du rappeur français Tiakola. Les organisateurs ont été appréhendés et la tournée africaine annulée.",
+   "texte": [
+    "Le ministre de la Communication, René Emmanuel Sadi, a confirmé dimanche le bilan de 21 morts et 31 blessés, rapporte camer.be ; certains médias évoquent 22 décès. Le drame s’est produit le 26 décembre devant le stade militaire de Ngoa-Ekellé.",
+    "Les autorités ont interpellé les organisateurs pour les besoins de l’enquête, sans donner leur nombre ni leur identité. Le ministre a cité des tensions entre les agents de contrôle et des spectateurs munis de billets, ainsi qu’un possible circuit parallèle de vente, selon afreeque.",
+    "Le promoteur, World Angels, affirme que les ventes n’ont pas dépassé la capacité prévue et met en cause de faux billets. L’affluence a été estimée entre 10 000 et 15 000 personnes selon les médias, pour un stade de 4 000 à 5 000 places. Le label de Tiakola a annulé les autres dates de la tournée."
+   ],
+   "lieu": "Yaoundé (Cameroun)",
+   "sources": [
+    {
+     "nom": "Camer.be",
+     "url": "https://camer.be/actualites/societe/cameroun-bousculade-de-yaounde-organisateurs-apprehendes-billetterie-parallele-jauge-depassee"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/cameroun-les-organisateurs-du-concert-meurtrier-arretes"
+    },
+    {
+     "nom": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/cameroun/bousculade-avant-un-concert-de-tiakola-au-cameroun-le-bilan-salourdit-a-21-morts-et-31-blesses-a2cb5086-0206-11f2-a58a-82dd8596aa49"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-bauchi-bousculade-noel-21-morts",
+   "rub": "inter",
+   "kicker": "Afrique · Nigeria",
+   "titre": "Nigeria : une bousculade fait au moins 20 morts devant le palais du gouverneur à Bauchi",
+   "chapo": "Une bousculade lors de l’hommage de Noël au gouverneur de l’État de Bauchi a fait au moins 20 morts, surtout des femmes et des enfants. C’est le deuxième drame de ce type en deux jours au Nigeria.",
+   "texte": [
+    "Une foule nombreuse s’est pressée dès l’aube devant la Government House de Bauchi pour la fête chrétienne annuelle organisée avec le gouverneur, et le portail principal a cédé, rapporte Tribune Online, qui compte au moins 20 morts. Le responsable local de l’Association chrétienne du Nigeria (CAN) parle de 21 victimes, selon Chronicle.",
+    "Le gouverneur Bala Mohammed a suspendu l’événement, décrété le deuil et pris en charge les obsèques ; les médias divergent sur la durée du deuil, d’une à trois journées. La police a ouvert une enquête et affirme que des participants ont tenté de forcer l’entrée.",
+    "La veille, une autre bousculade lors d’une distribution de vivres avait fait 19 morts à Calabar, dans l’État de Cross River."
+   ],
+   "lieu": "Bauchi (Nigeria)",
+   "sources": [
+    {
+     "nom": "Tribune Online",
+     "url": "https://tribuneonlineng.com/20-killed-in-christmas-rally-stampede-at-bauchi-government-house-gate/"
+    },
+    {
+     "nom": "Chronicle",
+     "url": "https://chronicle.ng/bauchi-ch-stampede-death-toll-hits-21/"
+    },
+    {
+     "nom": "Primetimes",
+     "url": "https://primetimes.com.ng/2026/12/bauchi-government-house-stampede-20-feared-dead-as-governor-bala-mohammed-declares-day-of-mourning/"
+    }
+   ]
+  },
+  {
+   "id": "msf-refugies-congolais-burundi-2500",
+   "rub": "inter",
+   "kicker": "Région · Burundi",
+   "titre": "Grands Lacs : près de 2 500 Congolais ont fui vers le Burundi, selon MSF",
+   "chapo": "Les combats au Sud-Kivu ont poussé près de 2 500 personnes à traverser la frontière burundaise, indique Médecins sans frontières. L’ONG soigne des réfugiés congolais au camp de Busuma, dans la province de Ruyigi.",
+   "texte": [
+    "Dans un communiqué du 23 décembre cité par actualite.cd, MSF signale que près de 2 500 personnes ont franchi la frontière entre la RDC et le Burundi pour échapper aux violences. L’ONG fournit des soins de base aux réfugiés du camp de Busuma et assiste ponctuellement les nouveaux arrivants.",
+    "Côté congolais, environ 200 000 déplacés se dirigent vers Lemera et la plaine de la Ruzizi, selon des chiffres de l’OCHA repris par MSF. D’autres ont fui Bunyakiri, Bitale et Kalonge vers Kalehe et Kabare.",
+    "MSF décrit un accès humanitaire très limité : une équipe envoyée à Kiliba n’a pas pu atteindre des déplacés situés à une dizaine de kilomètres à cause d’échanges de tirs."
+   ],
+   "lieu": "Ruyigi (Burundi)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/27/guerre-dans-lest-pres-de-2-500-personnes-ont-traverse-la-frontiere-pour-se-refugier-au"
+    }
+   ]
+  },
+  {
+   "id": "haiti-presidentielle-martelly-moise-privert-ecartes",
+   "rub": "inter",
+   "kicker": "Monde · Haïti",
+   "titre": "Haïti : Martelly, Privert et Martine Moïse absents de la liste provisoire des candidats",
+   "chapo": "Le Conseil électoral provisoire a retenu 19 candidatures sur 33 pour la présidentielle de juillet 2027. Deux anciens présidents et la veuve de Jovenel Moïse n’y figurent pas.",
+   "texte": [
+    "La liste préliminaire publiée dimanche 27 décembre écarte notamment Michel Martelly, président de 2011 à 2016, Jocelerme Privert, Martine Moïse et Claude Joseph, rapporte Libnanews. Parmi les candidats retenus figurent Jude Célestin, Jerry Tardieu et Jean Clarens Renois.",
+    "Selon InfoHaïti, qui cite plusieurs sources sans confirmation officielle, des candidats auraient été rejetés pour des certificats de police non conformes ou le non-respect de la condition de cinq ans de résidence. Les candidats écartés peuvent exercer des recours.",
+    "La liste définitive est attendue le 18 janvier 2027. Le premier tour de la présidentielle et des législatives est prévu le 18 juillet 2027, et un éventuel second tour le 4 octobre."
+   ],
+   "lieu": "Port-au-Prince (Haïti)",
+   "sources": [
+    {
+     "nom": "Libnanews",
+     "url": "https://libnanews.com/haiti-19-candidats-agrees-pour-la-presidentielle-michel-martelly-absent-de-la-liste-preliminaire/"
+    },
+    {
+     "nom": "InfoHaïti",
+     "url": "https://www.infohaiti.net/presidentielle-en-haiti-le-cep-devoile-les-motifs-de-rejet-de-plusieurs-candidatures/"
+    }
+   ]
+  },
+  {
+   "id": "bad-bilan-2026-approbations-record",
+   "rub": "inter",
+   "kicker": "Afrique · Finance",
+   "titre": "BAD : environ 15 milliards de dollars approuvés en 2026, un niveau record",
+   "chapo": "La Banque africaine de développement dresse le bilan de la première année pleine de Sidi Ould Tah, marquée par des approbations record et un fonds dédié au bassin du Congo.",
+   "texte": [
+    "Selon un bilan de la BAD relayé par DevelopmentAid le 22 décembre, les approbations ont atteint environ 15 milliards de dollars en 2026, un record pour l’institution. Son président, Sidi Ould Tah, a fait adopter une nouvelle architecture financière pour le développement de l’Afrique, entérinée par les gouverneurs à Brazzaville en mai.",
+    "Un « Fonds bleu » pour le bassin du Congo a recueilli plus de 3 milliards de dollars de promesses, dont 250 millions de la BAD. La banque a aussi lancé une initiative sur l’intelligence artificielle visant 25 millions d’emplois d’ici 2035.",
+    "La BAD estime les besoins de financement du continent à plus de 400 milliards de dollars par an. Ces chiffres proviennent de l’institution elle-même."
+   ],
+   "lieu": "Abidjan (Côte d’Ivoire)",
+   "sources": [
+    {
+     "nom": "DevelopmentAid",
+     "url": "https://www.developmentaid.org/news-stream/post/216436/afdb-reviews-2026-milestones-and-advances-new-financial-architecture-for-africa"
+    }
+   ]
+  }
+ ]
+}
