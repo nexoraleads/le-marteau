@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-29",
+ "maj": "2026-12-29T07:15:00+01:00",
+ "une": "kinshasa-suminwa-relogement-1400-menages",
+ "chiffre": {
+  "valeur": "1 400",
+  "texte": "ménages sinistrés à reloger provisoirement à Kinshasa, selon la Première ministre",
+  "article": "kinshasa-suminwa-relogement-1400-menages"
+ },
+ "langues": {
+  "ln": "Mokonzi ya guvernema Judith Suminwa akendaki mokolo ya mosala ya liboso kotala mabota oyo bazwi esika ya kofanda na gymnase ya stade Tata Raphaël, na Kinshasa. Alakisi ete mabota koleka 1 400 oyo mbula makasi ya sanza ya zomi na mibale ebebisaki bakozwa esika ya kofanda mpo na mwa ntango.",
+  "sw": "Waziri Mkuu Judith Suminwa alitembelea Jumatatu familia zinazohifadhiwa katika ukumbi wa michezo wa uwanja wa Tata Raphaël, mjini Kinshasa. Alitangaza kwamba zaidi ya kaya 1,400 zilizoathiriwa na mvua kubwa za mwezi Desemba zitapewa makazi ya muda."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du mardi 29 décembre 2026\n\n🔨 À la une : Kinshasa : Suminwa promet un relogement provisoire à plus de 1 400 ménages sinistrés\n• Uvira : les rebelles du FRN signalés à environ 7 km de la ville après la prise de Katabona\n• Ndayishimiye dit avoir transmis à Tshisekedi l’offre de dialogue du FRN\n• Vrai ou faux : non, le ministère du Portefeuille n’a pas demandé de documents aux candidats mandataires\n• Cuba rompt ses relations diplomatiques avec Washington après des frappes sur La Havane\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "portefeuille-faux-communique-mandataires",
+   "verdict": "faux",
+   "affirmation": "Le ministère du Portefeuille aurait invité les candidats présélectionnés aux postes de mandataires publics à transmettre des documents complémentaires.",
+   "explication": [
+    "Selon l’ACP, le document présenté comme un communiqué officiel a été démenti par le ministère sur son compte X le 15 décembre 2026 : il ne provient pas de ses services.",
+    "Le ministère précise qu’aucune demande de documents, d’informations personnelles ou de paiement n’est officielle si elle n’est pas publiée sur ses canaux institutionnels, dont le site portefeuille.gouv.cd.",
+    "L’ACP recommande aux candidats de vérifier uniquement auprès de ces canaux et de ne pas relayer le document."
+   ],
+   "ou": "WhatsApp, réseaux sociaux",
+   "sources": [
+    {
+     "nom": "ACP – Débunkage",
+     "url": "https://acp.cd/debunkage/faux-le-ministere-du-portefeuille-na-pas-invite-les-candidats-preselectionnes-aux-postes-de-mandataires-a-transmettre-des-documents-complementaires/"
+    }
+   ]
+  },
+  {
+   "id": "soldats-francais-rubaya-photo-1994",
+   "verdict": "faux",
+   "affirmation": "Des soldats français combattraient dans l’Est de la RDC aux côtés de soldats rwandais pour sécuriser la mine de Rubaya, au Nord-Kivu.",
+   "explication": [
+    "Balobaki Check n’a trouvé aucune source crédible confirmant ce déploiement, y compris sur les canaux officiels des FARDC, et juge ces affirmations infondées.",
+    "La photo présentée comme preuve date de l’opération Turquoise au Rwanda, en 1994 ; elle a été prise par le photographe de l’AFP José Nicolas.",
+    "Le média relève d’autres intox visant la France dans l’Est, dont une image de ressortissants français à genoux devant des soldats congolais, générée par intelligence artificielle."
+   ],
+   "ou": "WhatsApp",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/rdc-desordre-informationnel-comme-outil-de-fragilisation-des-relations-diplomatiques/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "kinshasa-suminwa-relogement-1400-menages",
+   "rub": "rdc",
+   "kicker": "Inondations · Kinshasa",
+   "titre": "Kinshasa : Suminwa promet un relogement provisoire à plus de 1 400 ménages sinistrés",
+   "chapo": "En visite lundi auprès de familles hébergées au gymnase du stade Tata Raphaël, la Première ministre Judith Suminwa a annoncé l’accueil temporaire de plus de 1 400 ménages touchés par les pluies diluviennes de décembre.",
+   "texte": [
+    "Les ménages concernés ont été frappés par les pluies des 20 et 21 décembre, puis par celles de la nuit du 23 au 24 décembre. Au gymnase du stade Tata Raphaël, environ 150 familles, soit quelque 250 personnes venues du site Okapi, dans la commune de Ngaliema, sont déjà hébergées, selon 7sur7.cd.",
+    "Judith Suminwa a annoncé la distribution de vivres et de kits de survie. Elle a insisté sur le caractère temporaire de ces sites : « Ces sites ne sont que des lieux de transit. » Une solution définitive est recherchée, a-t-elle ajouté.",
+    "La cheffe du gouvernement a demandé l’arrêt de la délivrance de titres fonciers et de permis de construire dans les zones non constructibles, et mis en garde contre les personnes qui se feraient passer pour des sinistrés afin d’obtenir de l’aide. Elle était accompagnée notamment du vice-Premier ministre de l’Intérieur, Jacquemain Shabani, de la ministre d’État aux Affaires sociales, Ève Bazaiba, et du ministre de la Communication, Patrick Muyaya.",
+    "Selon les chiffres provisoires de la Primature cités par actualite.cd, ces intempéries ont fait 115 morts et 12 disparus."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/28/pluies-diluviennes-kinshasa-le-gouvernement-prevoit-le-relogement-provisoire-de-plus-de"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/drame-du-23-decembre-kinshasa-le-collectif-g16-exige-une-enquete-independante-et-menace"
+    }
+   ]
+  },
+  {
+   "id": "kinshasa-g16-ultimatum-17-janvier-inondations",
+   "rub": "rdc",
+   "kicker": "Société civile · Kinshasa",
+   "titre": "Inondations à Kinshasa : le collectif G16 exige une enquête et fixe un ultimatum au 17 janvier",
+   "chapo": "Le G16, un collectif de mouvements citoyens de l’Est, réclame une enquête indépendante sur les responsabilités après les pluies meurtrières et menace d’appeler à des manifestations dans tout le pays.",
+   "texte": [
+    "Dans une déclaration publiée le 28 décembre, le collectif demande des sanctions et des poursuites si des manquements sont établis, un audit des services publics concernés, un mécanisme autonome d’alerte précoce et la publication immédiate d’une carte des risques d’inondation et de glissement de terrain à Kinshasa.",
+    "Il réclame aussi un audit des permis de bâtir délivrés dans les zones à risque et la suspension des nouveaux permis tant qu’un plan d’évacuation et de relogement n’existe pas. Sans mesures concrètes et vérifiables d’ici au 17 janvier 2027, le G16 dit qu’il appellera à des manifestations pacifiques pour réclamer la démission des responsables.",
+    "Le collectif met en cause les services météorologiques, l’urbanisme, la protection civile, les affaires sociales et le gouvernorat de Kinshasa. Il affirme que la capitale a connu au moins neuf épisodes meurtriers de pluies, d’inondations ou d’éboulements depuis 2019. « La compassion présidentielle ne saurait tenir lieu de redevabilité gouvernementale », écrit-il.",
+    "De son côté, le gouvernement a annoncé des mesures d’urgence : aide aux sinistrés, relogement, prise en charge des funérailles, réparation d’infrastructures et renforcement de l’alerte précoce."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/28/pluies-diluviennes-kinshasa-un-collectif-des-mouvements-citoyens-menace-dappeler-des"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/drame-du-23-decembre-kinshasa-le-collectif-g16-exige-une-enquete-independante-et-menace"
+    }
+   ]
+  },
+  {
+   "id": "uvira-frn-katabona-7-km",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Uvira : les rebelles du FRN signalés à environ 7 km de la ville après la prise de Katabona",
+   "chapo": "Selon des sources relayées par la presse régionale, les combattants du FRN ont pris dimanche la localité de Katabona, dans les hauts plateaux d’Uvira. Aucune réaction officielle de l’armée n’a été rapportée.",
+   "texte": [
+    "D’après AFREEQUE, qui cite le Kivu Morning Post, des sources sécuritaires et la société civile locale, le FRN s’est emparé de Katabona, dans le groupement de Kabindula (chefferie des Bavira), le dimanche 27 décembre, après des affrontements qui ont contraint les FARDC et les Wazalendo à se retirer. Des combats ont aussi été signalés à Kitundu, à Kirungu et dans la plaine de la Ruzizi.",
+    "Le site rwandais Taarifa affirme lundi, sur la foi d’une source proche des combats, que le mouvement contrôle Kitundu, Kirungu et Katabona et se trouve à environ 7 km d’Uvira, tandis que l’armée se serait repliée vers Kiliba, à quelque 13 km. Le même site évoque, selon des sources non identifiées, un transfert d’armes d’Uvira vers Makobola. Ces informations n’ont pas été confirmées de source officielle.",
+    "Le FRN accuse pour sa part les forces gouvernementales et leurs alliés d’utiliser des drones, des avions de chasse et de l’artillerie lourde, au prix de victimes civiles, selon AFREEQUE."
+   ],
+   "lieu": "Uvira (Sud-Kivu)",
+   "photo": {
+    "src": "photos/wm-uvira-frn-katabona-7-km.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   },
+   "sources": [
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/en/news/frn-rebels-capture-katabona-near-uvira"
+    },
+    {
+     "nom": "Taarifa",
+     "url": "https://taarifa.rw/2026/12/28/frn-advances-to-within-7km-of-uvira-as-fardc-moves-weapons-south/"
+    }
+   ]
+  },
+  {
+   "id": "ndayishimiye-frn-dialogue-autre-chef",
+   "rub": "rdc",
+   "kicker": "Diplomatie · Grands Lacs",
+   "titre": "Ndayishimiye dit avoir transmis à Tshisekedi l’offre de dialogue du FRN",
+   "chapo": "Le président burundais, qui préside l’Union africaine, affirme avoir été approché indirectement par des représentants du FRN et estime que le mouvement obéit à « un autre chef ».",
+   "texte": [
+    "Selon Le Tambour, Évariste Ndayishimiye a déclaré lundi 28 décembre que des représentants du FRN l’avaient sollicité pour soutenir un dialogue avec les autorités congolaises. Il dit leur avoir demandé s’ils étaient favorables à la paix ; ils auraient répondu être prêts à y participer si le gouvernement l’acceptait, et proposé d’envoyer une délégation. Il affirme avoir transmis ce message au président Félix Tshisekedi.",
+    "Le chef de l’État burundais rejette l’idée que le Burundi combat le FRN, rappelant que la présence militaire burundaise dans l’Est a commencé dans le cadre d’une mission de la Communauté d’Afrique de l’Est. Il dit avoir déjà facilité des discussions entre le mouvement, alors appelé M23, et Kinshasa, à Rumangabo, avant que la reprise des combats ne compromette cet effort.",
+    "Il estime que le mouvement n’est pas entièrement maître de ses décisions, sans nommer la personne qui, selon lui, dispose d’un droit de veto. Le Tambour ne rapporte aucune réaction de Kinshasa ni du FRN à ces propos."
+   ],
+   "lieu": "Gitega (Burundi)",
+   "sources": [
+    {
+     "nom": "Le Tambour",
+     "url": "https://letambour.net/rdc-evariste-ndayishimiye-revele-avoir-transmis-un-a-felix-tshisekedi-la-disponibilite-du-frn-de-dialoguer-et-evoque-linfluence-dun-autre-chef-sur-la-rebellion/"
+    }
+   ]
+  },
+  {
+   "id": "masisi-nyabiondo-frappes-drone-frn",
+   "rub": "rdc",
+   "kicker": "Sécurité · Nord-Kivu",
+   "titre": "Masisi : frappes de drone sur des positions du FRN à Nyabiondo, calme précaire à Nzanganano",
+   "chapo": "Un drone de l’armée a visé lundi matin deux positions tenues par le FRN à Nyabiondo, selon actualite.cd. Ailleurs dans le territoire, Nzanganano a retrouvé un calme fragile après deux jours de combats.",
+   "texte": [
+    "D’après des sources citées par actualite.cd, les frappes ont eu lieu le lundi 28 décembre au matin à Nyabiondo, dans le territoire de Masisi (Nord-Kivu). Le bilan humain et matériel reste inconnu. La population a cédé à la panique et les activités ont été paralysées une grande partie de la journée.",
+    "À Nzanganano, dans le groupement Bashali Mokoto, le FRN a attaqué samedi et dimanche des positions de l’armée et de ses alliés, selon des sources locales, dans le but de progresser vers Pinga, à la limite entre Masisi et Walikale. Les combattants du FRN se sont repliés vers Malemo et les forces gouvernementales contrôlent la localité.",
+    "Aucune déclaration officielle de l’armée ni du FRN n’est rapportée sur ces événements."
+   ],
+   "lieu": "Masisi (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/nyabiondo-des-frappes-aeriennes-de-larmee-visent-deux-positions-du-frn-les-activites"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/masisi-calme-precaire-nzanganano-apres-deux-jours-des-combats-entre-le-frn-et-les-forces"
+    }
+   ]
+  },
+  {
+   "id": "onu-enfants-rdc-4114-violations",
+   "rub": "rdc",
+   "kicker": "Droits de l’enfant · ONU",
+   "titre": "Enfants et conflits : la RDC parmi les pays les plus touchés, selon l’ONU",
+   "chapo": "La représentante spéciale de l’ONU pour les enfants et les conflits armés, Vanessa Frazier, appelle les dirigeants à « investir dans la paix » et cite la RDC parmi les pays où des milliers d’enfants ont subi la guerre.",
+   "texte": [
+    "Selon le rapport annuel du secrétaire général, publié en juin et cité par actualite.cd, l’ONU a vérifié en 2025 en RDC 4 114 violations graves touchant 3 263 enfants, contre 4 043 violations l’année précédente. Seuls Israël et le territoire palestinien occupé, pris ensemble, présentent un total plus élevé.",
+    "Parmi les victimes congolaises en 2025 : 519 enfants tués, 399 mutilés, 1 397 recrutés, 1 067 enlevés et 592 victimes de violences sexuelles, presque toutes des filles. L’UNICEF a par ailleurs recensé plus de 35 000 cas de violences sexuelles contre des enfants de janvier à septembre 2025.",
+    "Pour le premier semestre 2026, des chiffres encore partiels du Bureau conjoint des Nations unies aux droits de l’homme font état de 606 enfants victimes de 377 violations et abus. L’ONU relie ce niveau élevé à l’offensive de l’AFC/M23 dans l’Est. Vanessa Frazier exige la fin des violations graves et que leurs auteurs rendent des comptes."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/rdc-lonu-appelle-proteger-les-enfants-des-guerres"
+    }
+   ]
+  },
+  {
+   "id": "maniema-12-millions-centrales-solaires",
+   "rub": "economie",
+   "kicker": "Énergie · Maniema",
+   "titre": "Maniema : 12 millions de dollars débloqués pour deux centrales solaires à Kindu et Kasongo",
+   "chapo": "Le gouvernement central a autorisé le décaissement de 12 millions de dollars pour construire deux centrales photovoltaïques, a annoncé le gouverneur du Maniema.",
+   "texte": [
+    "Le gouverneur dit avoir été reçu par le ministre national des PME, qui assure l’intérim de l’Industrie, et que celui-ci a autorisé le paiement. Une centrale doit être construite à Kindu, l’autre à Kasongo.",
+    "Selon le gouverneur, cité par 7sur7.cd, les travaux pourraient commencer en janvier ou en février, sauf imprévu. L’objectif annoncé est d’améliorer la fourniture d’électricité dans les deux villes."
+   ],
+   "lieu": "Kindu (Maniema)",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/28/maniema-le-gouvernement-central-decaisse-12-millions-usd-pour-construire-de-2-centrales"
+    }
+   ]
+  },
+  {
+   "id": "kindu-deuxieme-raffinerie-or",
+   "rub": "economie",
+   "kicker": "Mines · Maniema",
+   "titre": "Or : le gouverneur du Maniema annonce la deuxième raffinerie du pays à Kindu",
+   "chapo": "Moïse Mussa Kabwankubi a affirmé dimanche que Kindu accueillerait la deuxième raffinerie d’or de la RDC. L’annonce doit encore être confirmée par les autorités de DRC Gold Mining, précise 7sur7.cd.",
+   "texte": [
+    "Le gouverneur s’est exprimé quelques heures après une mission à Kalemie, dans le Tanganyika, où sa délégation a visité DRC Gold Refinery SA, une raffinerie d’or installée depuis quelques mois.",
+    "La délégation a aussi visité l’une des trois locomotives destinées aux liaisons ferroviaires Kalemie-Kindu et Lubumbashi-Kindu. L’article ne précise ni le calendrier ni le coût du projet de raffinerie à Kindu."
+   ],
+   "lieu": "Kindu (Maniema)",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/28/rdc-maniema-annonce-comme-futur-site-de-la-deuxieme-raffinerie-dor-du-pays"
+    }
+   ]
+  },
+  {
+   "id": "kitambala-far-rabat-victoire-tetouan",
+   "rub": "sports",
+   "kicker": "Football · Congolais de l’étranger",
+   "titre": "Maroc : titulaire, Jephté Kitambala participe au succès des FAR à Tétouan (2-0)",
+   "chapo": "L’attaquant international congolais figurait dans le onze de départ des FAR de Rabat, vainqueurs 2-0 sur le terrain du Moghreb de Tétouan lors de la 12e journée du championnat marocain.",
+   "texte": [
+    "Les buts ont été inscrits à la 7e et à la 57e minute, selon actualite.cd, qui ne précise pas les buteurs. Il s’agit de l’une des rares titularisations de Kitambala cette saison.",
+    "Les FAR, qui restent sur quatre victoires consécutives toutes compétitions confondues, occupent la 3e place avec 20 points ; Meknès et le Kawkab de Marrakech sont en tête. Le club affronte le Wydad de Casablanca le mercredi 30 décembre."
+   ],
+   "lieu": "Tétouan (Maroc)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/d1-maroc-jephte-kitambala-et-les-far-de-rabat-en-conquerants-chez-le-moghreb-de-tetouan"
+    }
+   ]
+  },
+  {
+   "id": "bakole-plainte-ministre-environnement-kinshasa",
+   "rub": "sports",
+   "kicker": "Boxe · Justice",
+   "titre": "Boxe : Martin Bakole visé par une plainte d’un ministre provincial de Kinshasa",
+   "chapo": "Le ministre provincial de l’Environnement, Léon Mulumba, a porté plainte contre le boxeur, qui l’avait accusé lors d’un direct sur TikTok d’être impliqué dans la disparition de son véhicule.",
+   "texte": [
+    "La plainte a été déposée le lundi 28 décembre auprès du procureur près le tribunal de grande instance de Kinshasa/Gombe, selon 7sur7.cd. Elle vise notamment la propagation de faux bruits, des imputations dommageables, des menaces verbales et l’outrage à un membre de l’exécutif provincial.",
+    "Lors de ce direct, le samedi 26 décembre, Martin Bakole a affirmé que son pick-up Toyota Tundra avait été remorqué vers une fourrière puis vendu, et dit en avoir perdu la trace pendant six mois. Il assure que ses représentants se sont vu refuser l’accès à une fourrière privée à Kingabwa.",
+    "Les avocats du ministre contestent ces accusations et soutiennent que le service de la fourrière relève d’un autre ministère et dispose d’une administration autonome."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "7sur7.cd",
+     "url": "https://7sur7.cd/2026/12/28/kinshasa-martin-bakole-vise-par-une-plainte"
+    }
+   ]
+  },
+  {
+   "id": "kisangani-etudiant-isc-mort-affrontements",
+   "rub": "culture",
+   "kicker": "Jeunesse · Tshopo",
+   "titre": "Kisangani : un étudiant de l’ISC meurt après des affrontements avec un groupe de jeunes",
+   "chapo": "Un étudiant de l’ISC de Kisangani est décédé dimanche à l’hôpital, après des heurts entre des résidents d’un home universitaire et des jeunes désœuvrés du quartier.",
+   "texte": [
+    "Selon actualite.cd, l’étudiant, dont le nom n’a pas été communiqué, a succombé le dimanche 27 décembre à l’hôpital général de référence de Makiso. Il avait été blessé lors d’affrontements entre des étudiants du home de l’Intendance et des jeunes du Bloc Cabine, dans le quartier Plateau Médical.",
+    "Les violences ont éclaté le 22 décembre : après le vol du téléphone d’un étudiant, attribué à un gang appelé Mbelimbeli, une tentative de médiation conduite par le bourgmestre des étudiants a dégénéré. Les deux camps se sont affrontés au moins cinq fois cette année, selon le média.",
+    "Des chambres d’étudiants avaient été incendiées auparavant et sont reconstruites avec des moyens limités. Les étudiants demandent à leur établissement un accompagnement judiciaire. Aucune réaction de la police ni des autorités n’est rapportée."
+   ],
+   "lieu": "Kisangani (Tshopo)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/kisangani-un-mort-la-suite-des-altercations-opposant-des-etudiants-un-groupe-de-jeunes"
+    }
+   ]
+  },
+  {
+   "id": "cuba-rompt-relations-etats-unis-frappes-havane",
+   "rub": "inter",
+   "kicker": "Monde · Caraïbes",
+   "titre": "Cuba rompt ses relations diplomatiques avec Washington après des frappes sur La Havane",
+   "chapo": "Après des frappes américaines ordonnées par Donald Trump contre des installations militaires et un chantier naval de La Havane, Cuba a annoncé lundi la rupture de toutes ses relations diplomatiques avec les États-Unis.",
+   "texte": [
+    "Donald Trump a présenté l’opération comme une frappe de précision visant un programme présumé de drones et de missiles offensifs, et menacé d’une attaque beaucoup plus importante en cas de riposte, selon AFREEQUE, qui s’appuie notamment sur BFMTV.",
+    "Le ministre cubain des Affaires étrangères, Bruno Rodríguez, a exigé le départ des diplomates américains, rejeté les accusations de Washington et annoncé vouloir saisir l’ONU. Le président Miguel Díaz-Canel a fait état de dégâts matériels et d’un blessé. Les vols de rapatriement de migrants cubains ont été suspendus.",
+    "La Russie, la Chine, le Brésil, le Mexique et l’Iran ont condamné les frappes. La France a dénoncé une violation du droit international et appelé à la retenue, tandis que l’Afrique du Sud a demandé une session extraordinaire de l’Assemblée générale de l’ONU."
+   ],
+   "lieu": "La Havane (Cuba)",
+   "sources": [
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/cuba-rompt-ses-relations-diplomatiques-avec-washington-apres-les-frappes"
+    }
+   ]
+  },
+  {
+   "id": "somalie-trump-interdiction-transferts-argent",
+   "rub": "inter",
+   "kicker": "Diaspora · Corne de l’Afrique",
+   "titre": "Somalie : Trump veut interdire les envois d’argent de la diaspora depuis les États-Unis",
+   "chapo": "Le président américain a annoncé un projet d’interdiction des transferts de fonds des États-Unis vers la Somalie, qui doit passer par un futur décret présidentiel, selon Horn Diplomat.",
+   "texte": [
+    "Donald Trump invoque des fraudes aux aides sociales et des préoccupations de sécurité nationale. Il affirme, sans fournir de preuves dans sa déclaration, qu’une partie de l’argent envoyé aurait fini entre les mains de criminels et de groupes terroristes.",
+    "La date d’entrée en vigueur, les modalités d’application et d’éventuelles exemptions pour les transferts familiaux ou l’aide humanitaire n’ont pas été précisées. Selon allAfrica, ces envois représentent environ 2 milliards de dollars par an, soit près d’un quart du PIB somalien.",
+    "Ces transferts sont une source de revenus vitale pour de nombreux ménages somaliens, souligne Horn Diplomat, qui ne rapporte pas de réaction du gouvernement de Mogadiscio."
+   ],
+   "lieu": "Mogadiscio (Somalie)",
+   "sources": [
+    {
+     "nom": "Horn Diplomat via allAfrica",
+     "url": "https://allafrica.com/stories/202612280049.html"
+    },
+    {
+     "nom": "allAfrica",
+     "url": "https://allafrica.com/stories/202612280118.html"
+    }
+   ]
+  },
+  {
+   "id": "senegal-fmi-2-milliards-budget-decret",
+   "rub": "inter",
+   "kicker": "Économie · Afrique de l’Ouest",
+   "titre": "Sénégal : le FMI accorde 2 milliards de dollars, sur fond de tensions entre Faye et Sonko",
+   "chapo": "Le Fonds monétaire international a approuvé un programme de trois ans en faveur du Sénégal, avec un premier décaissement de 365,6 millions de dollars, selon RFI.",
+   "texte": [
+    "Dakar attend environ 3 milliards de dollars d’appui budgétaire de bailleurs multilatéraux et de gouvernements étrangers pendant le programme. Selon des documents du FMI et de la Banque mondiale, le pays aurait aussi besoin d’environ 6,55 milliards de dollars d’allègement de dette pour combler un besoin de financement estimé à 11,3 milliards pour 2026-2029.",
+    "Une semaine avant l’accord, le président Bassirou Diomaye Faye a fait adopter le budget 2027 par décret, sans passer par l’Assemblée nationale dominée par l’opposition. Le président de l’Assemblée, Ousmane Sonko, son ancien Premier ministre, critique cette méthode et regrette que les députés aient été tenus à l’écart des discussions avec le FMI.",
+    "Le gouvernement affirme que ce financement lui permettra de soutenir les ménages et de maintenir l’investissement public. La cheffe de mission du FMI, Mercedes Vera Martin, cite la fragmentation politique parmi les risques de troubles sociaux."
+   ],
+   "lieu": "Dakar (Sénégal)",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://allafrica.com/stories/202612280004.html"
+    }
+   ]
+  },
+  {
+   "id": "soudan-gedaref-onu-civils-menaces",
+   "rub": "inter",
+   "kicker": "Conflit · Soudan",
+   "titre": "Soudan : l’ONU s’alarme de l’escalade des combats dans l’État de Gedaref",
+   "chapo": "La coordinatrice humanitaire de l’ONU au Soudan, Denise Brown, avertit que l’intensification des combats menace les civils ; des milliers de personnes ont fui ces derniers jours.",
+   "texte": [
+    "Plus de 55 000 réfugiés et 150 000 déplacés internes se trouvent dans l’État de Gedaref, dans l’est du pays, selon ONU Info, repris par allAfrica. « Les civils ne sont pas une cible légitime de la guerre », a déclaré Denise Brown dimanche.",
+    "La guerre oppose depuis avril 2023 l’armée soudanaise aux Forces de soutien rapide (FSR). Le Soudan et l’Éthiopie s’accusent mutuellement de soutenir des groupes armés, ce que chacun dément."
+   ],
+   "lieu": "Gedaref (Soudan)",
+   "sources": [
+    {
+     "nom": "ONU Info via allAfrica",
+     "url": "https://allafrica.com/stories/202612280022.html"
+    }
+   ]
+  },
+  {
+   "id": "ouganda-mugisha-muntu-libere",
+   "rub": "inter",
+   "kicker": "Politique · Ouganda",
+   "titre": "Ouganda : l’opposant Mugisha Muntu libéré après une dizaine de jours de détention",
+   "chapo": "Ancien chef de l’armée et dirigeant de l’Alliance pour la transformation nationale (ANT), Gregory Mugisha Muntu a été libéré, a annoncé son parti vendredi, selon RFI.",
+   "texte": [
+    "Il avait été arrêté pour subversion ; l’armée, dirigée par le général Muhoozi Kainerugaba, avait annoncé sa détention le 15 décembre. Le général avait jugé illégal l’engagement politique d’un officier et affirmé que l’armée réclamerait la peine de mort.",
+    "Sa libération est intervenue après la désignation de Muhoozi Kainerugaba pour succéder à son père, Yoweri Museveni, à la tête du parti au pouvoir, le NRM. Mugisha Muntu avait été battu par Museveni aux présidentielles de 2021 et de 2026. L’opposant Kizza Besigye reste détenu."
+   ],
+   "lieu": "Kampala (Ouganda)",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://allafrica.com/stories/202612280011.html"
+    }
+   ]
+  }
+ ]
+}
