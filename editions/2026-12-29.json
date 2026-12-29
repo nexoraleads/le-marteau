@@ -48,7 +48,14 @@
    ]
   }
  ],
- "photos": [],
+ "photos": [
+  {
+   "src": "photos/mad-fondation-sando-kanda-comite.jpg",
+   "legende": "Des membres du comité directeur de la Fondation Sando Kanda.",
+   "credit": "Photo : Fondation Sando Kanda",
+   "lieu": "Masi-Manimba (Kwilu)"
+  }
+ ],
  "articles": [
   {
    "id": "kinshasa-suminwa-relogement-1400-menages",
@@ -73,6 +80,156 @@
      "url": "https://actualite.cd/2026/12/28/drame-du-23-decembre-kinshasa-le-collectif-g16-exige-une-enquete-independante-et-menace"
     }
    ]
+  },
+  {
+   "id": "mad-medecin-a-domicile-fondation-sando-kanda",
+   "rub": "rdc",
+   "kicker": "Communiqué · Santé · Kwilu",
+   "titre": "Médecin À Domicile : le projet MAD cherche ses soignants",
+   "chapo": "La Fondation Sando Kanda, en partenariat avec MASONGA, prépare un logiciel qui relie les familles, les agents et les soignants autour de la visite à domicile. Avant le lancement officiel, prévu à la mi-janvier 2027, le projet appelle les médecins, les infirmiers et les sages-femmes à le rejoindre.",
+   "corps": [
+    [
+     "p",
+     "Un enfant brûle de fièvre, la nuit, dans un village. La famille se pose trois questions : est-ce grave, qui appeler, et quelqu’un viendra-t-il ? C’est à ce moment précis que veut répondre MAD, « Médecin À Domicile »."
+    ],
+    [
+     "p",
+     "MAD est un logiciel de coordination. Il ne soigne pas et ne remplace pas le médecin. Il aide à recevoir un appel, à repérer un danger, à trouver un soignant disponible et à suivre la visite jusqu’au bout. Son slogan : « Chaque appel, un accès aux soins. »"
+    ],
+    [
+     "p",
+     "Le projet est porté par la Fondation Sando Kanda, en partenariat avec MASONGA. La Fondation existe depuis le 30 juin 2025 à Masi-Manimba, dans la province du Kwilu, en République démocratique du Congo. C’est là, au plus près des familles, que doit commencer le projet pilote."
+    ],
+    [
+     "h2",
+     "De l’appel au compte rendu, sept étapes"
+    ],
+    [
+     "p",
+     "1. L’appel. La famille explique la situation à un agent MAD. Il ouvre un dossier avec l’accord du patient."
+    ],
+    [
+     "p",
+     "2. Les signes de danger. L’agent pose des questions simples, adaptées à trois situations : la fièvre de l’enfant, la grossesse ou un accouchement récent, une autre maladie ou un accident."
+    ],
+    [
+     "p",
+     "3. La priorité. Un seul « oui » à un signe de danger classe le dossier en « Urgence signalée ». Si la famille répond « je ne sais pas », le logiciel demande de vérifier. Et l’absence de signe ne veut pas dire que le cas est sans gravité."
+    ],
+    [
+     "p",
+     "4. Le choix du soignant. MAD montre les médecins et les infirmiers disponibles, en commençant par les plus proches lorsque leur position est connue. L’agent décide."
+    ],
+    [
+     "p",
+     "5. Le déplacement. Le soignant confirme son départ, puis son arrivée au domicile. L’équipe sait où en est la visite."
+    ],
+    [
+     "p",
+     "6. La consultation. Le soignant examine le patient, décide seul de la conduite à tenir et rédige son compte rendu. Il peut demander l’avis d’un confrère."
+    ],
+    [
+     "p",
+     "7. La suite. La visite est clôturée, ou le patient est orienté vers un centre de santé ou un hôpital. Dans ce cas, le transfert est suivi dans le dossier."
+    ],
+    [
+     "p",
+     "Un exemple. Une femme enceinte se plaint d’un fort mal de tête et voit trouble. L’agent coche « oui ». Le dossier passe aussitôt en urgence et s’affiche en rouge tant qu’aucun soignant n’est affecté. Ces signes peuvent annoncer une complication grave de la grossesse : chaque minute compte."
+    ],
+    [
+     "h2",
+     "Le soignant reste maître de la décision"
+    ],
+    [
+     "p",
+     "Les questions suivent des règles fixes, inspirées de documents de l’Organisation mondiale de la Santé. Aucune intelligence artificielle ne pose de diagnostic et ne choisit un médicament."
+    ],
+    [
+     "p",
+     "Le secret médical guide aussi l’organisation des accès. L’agent coordonne sans lire le compte rendu du soignant. Celui-ci voit seulement les visites qui lui sont confiées. L’administrateur suit l’activité générale, et les opérations laissent une trace."
+    ],
+    [
+     "p",
+     "MAD existe en français, en anglais, en portugais, en swahili et en arabe. Le lingala est en cours et le kikongo est attendu. Toutes ces traductions doivent encore être relues par des soignants qui parlent ces langues."
+    ],
+    [
+     "h2",
+     "Où en est le projet"
+    ],
+    [
+     "p",
+     "MAD fonctionne aujourd’hui en démonstration, avec des dossiers fictifs. Aucun patient réel n’y est inscrit."
+    ],
+    [
+     "p",
+     "Plusieurs étapes restent à franchir avant la première visite réelle : la validation des questions par des médecins, l’accord des autorités sanitaires, la protection des données et la liaison avec une vraie ligne téléphonique."
+    ],
+    [
+     "p",
+     "Le lancement de la mi-janvier 2027 marquera donc le début du travail avec les partenaires médicaux. Les soins aux patients commenceront seulement après ces validations."
+    ],
+    [
+     "note",
+     "MAD n’est pas encore un service d’urgence. Devant un signe grave, comme des convulsions, une perte de connaissance, un saignement important ou une grande difficulté à respirer, il faut rejoindre sans attendre le centre de santé ou l’hôpital le plus proche."
+    ],
+    [
+     "h2",
+     "Appel aux professionnels de santé"
+    ],
+    [
+     "p",
+     "Un tel outil ne vaut que par les soignants qui le portent. La Fondation Sando Kanda et MASONGA souhaitent travailler avec :"
+    ],
+    [
+     "p",
+     "• des médecins, généralistes, pédiatres et gynécologues, pour relire et valider les questions ;"
+    ],
+    [
+     "p",
+     "• des infirmiers et des sages-femmes, pour tester les visites et dire ce qui manque sur le terrain ;"
+    ],
+    [
+     "p",
+     "• des centres de santé et des hôpitaux, pour organiser l’accueil des malades orientés ;"
+    ],
+    [
+     "p",
+     "• les zones de santé, les ordres professionnels et les écoles de santé, pour fixer les règles et former les équipes ;"
+    ],
+    [
+     "p",
+     "• des soignants qui parlent kikongo et lingala, pour des questions comprises par toutes les familles."
+    ],
+    [
+     "p",
+     "La première contribution demandée est simple : assister à une démonstration, relire les 32 questions et indiquer, pour chacune, s’il faut la garder, la modifier ou la supprimer."
+    ],
+    [
+     "p",
+     "Les professionnels intéressés peuvent écrire ou téléphoner avant la mi-janvier, en indiquant leur nom, leur profession, leur lieu d’exercice et leur disponibilité."
+    ],
+    [
+     "p",
+     "Contact Fondation Sando Kanda : +243 823 448 182 · fondationsandokanda@gmail.com"
+    ],
+    [
+     "p",
+     "Lancement officiel : mi-janvier 2027. La date et le lieu seront annoncés par la Fondation."
+    ],
+    [
+     "end",
+     "Texte proposé par la Fondation Sando Kanda, en partenariat avec MASONGA."
+    ]
+   ],
+   "auteur": "Fondation Sando Kanda (communiqué)",
+   "lieu": "Masi-Manimba (Kwilu)",
+   "sources": [],
+   "photo": {
+    "src": "photos/mad-fondation-sando-kanda-batiment.jpg",
+    "legende": "Le bâtiment de la Fondation Sando Kanda.",
+    "credit": "Photo : Fondation Sando Kanda",
+    "lieu": "Masi-Manimba (Kwilu)"
+   }
   },
   {
    "id": "kinshasa-g16-ultimatum-17-janvier-inondations",
