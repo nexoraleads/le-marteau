@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-30",
+ "maj": "2026-12-30T07:45:00+01:00",
+ "une": "pam-62-pourcent-menages-insecurite-alimentaire",
+ "chiffre": {
+  "valeur": "62 %",
+  "texte": "des ménages congolais sont en insécurité alimentaire, selon l’enquête du PAM et du gouvernement",
+  "article": "pam-62-pourcent-menages-insecurite-alimentaire"
+ },
+ "langues": {
+  "ln": "Ankete ya PAM na guvernema emonisi ete kati na mabota zomi, koleka motoba bazali na likama ya kozanga bilei, elingi koloba 62 %. Bisika oyo etungisami mingi ezali Est, Grand Kasaï mpe Maniema.",
+  "sw": "Utafiti wa PAM na serikali unaonyesha kwamba asilimia 62 ya kaya nchini Kongo hazina uhakika wa chakula. Maeneo yaliyoathirika zaidi ni Mashariki, Kasaï Kuu na Maniema."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du mercredi 30 décembre 2026\n\n🔨 À la une : Faim : plus de six ménages congolais sur dix en insécurité alimentaire, selon le PAM\n• Masisi : le FRN s’empare de Katoyi et Mitimingi après des combats avec l’armée\n• Premier League : Noah Sadiki marque son premier but avec Sunderland à Everton\n• Vrai ou faux : non, les écoles de Beni n’ont pas été fermées à cause d’Ebola\n• Congo-Brazzaville : Sassou-N’Guesso gracie les opposants Mokoko et Okombi Salissa\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [
+  {
+   "id": "beni-ecoles-fermees-ebola-rumeur",
+   "verdict": "faux",
+   "affirmation": "Les écoles de Bungulu, à Beni, auraient été fermées à cause d’Ebola.",
+   "explication": [
+    "Balobaki Check rapporte le démenti du directeur provincial de l’Éducation au Nord-Kivu, Norbert Biso, qui dit avoir fait le tour des écoles de Beni sans en trouver une seule fermée.",
+    "Le responsable appelle à ne pas relayer de fausses informations et juge que l’école aide à encadrer les enfants dans les gestes de prévention.",
+    "Des cas d’Ebola ont bien été signalés dans des établissements du Nord-Kivu, mais aucune décision de fermeture n’a été annoncée, selon l’article."
+   ],
+   "ou": "Bouche-à-oreille et discussions communautaires à Beni",
+   "sources": [
+    {
+     "nom": "Balobaki Check",
+     "url": "https://balobakicheck.com/ebola-a-beni-les-ecoles-sous-la-menace-du-virus-et-des-rumeurs-de-fermeture/"
+    }
+   ]
+  }
+ ],
+ "photos": [],
+ "articles": [
+  {
+   "id": "pam-62-pourcent-menages-insecurite-alimentaire",
+   "rub": "rdc",
+   "kicker": "Société · Alimentation",
+   "titre": "Faim : plus de six ménages congolais sur dix en insécurité alimentaire, selon le PAM",
+   "chapo": "Une vaste enquête du PAM et du gouvernement, menée dans les 26 provinces, estime que 62 % des ménages ne mangent pas à leur faim de façon sûre. L’Est, le Grand Kasaï et le Maniema sont les plus touchés.",
+   "texte": [
+    "L’étude a été publiée en décembre par le Programme alimentaire mondial (PAM) et le gouvernement congolais, avec l’Institut national de la statistique et le Programme national de nutrition. Réalisée surtout en septembre et en octobre auprès de 23 477 ménages, elle est, selon le PAM, la première de ce type depuis plus de dix ans.",
+    "Elle conclut que 62 % des ménages sont en insécurité alimentaire, dont 11,4 % sous une forme sévère. Seuls 8,3 % sont considérés en pleine sécurité alimentaire. Dans l’Est (Ituri, Nord-Kivu, Sud-Kivu, Tanganyika), la proportion atteint 80,5 %, et 80 % dans le Grand Kasaï. Le Maniema (90,3 %), le Kasaï (89,6 %) et le Sud-Ubangi (88,3 %) arrivent en tête ; le Sud-Ubangi a le taux d’insécurité sévère le plus élevé (41,4 %).",
+    "Les auteurs citent la pauvreté (67,9 % des ménages ne peuvent pas couvrir leurs besoins essentiels), les conflits et les déplacements dans l’Est, la faible productivité agricole, les aléas climatiques, la hausse des prix et l’épidémie d’Ebola. Dans les sept provinces où la nutrition a été mesurée, 44 % des enfants de 6 mois à 5 ans présentent un retard de croissance.",
+    "Une analyse IPC de novembre prévoit 30,3 millions de personnes en crise alimentaire ou pire entre janvier et juin 2027, un niveau qualifié de record. L’étude recommande une aide d’urgence ciblée et des investissements dans l’agriculture, les routes rurales et la protection sociale."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/rdc-plus-de-six-menages-sur-dix-en-insecurite-alimentaire-selon-une-etude-du-pam-et-du"
+    }
+   ]
+  },
+  {
+   "id": "masisi-frn-katoyi-mitimingi",
+   "rub": "rdc",
+   "kicker": "Sécurité · Nord-Kivu",
+   "titre": "Masisi : le FRN s’empare de Katoyi et Mitimingi après des combats avec l’armée",
+   "chapo": "Les combattants du FRN ont pris dimanche le chef-lieu du secteur de Katoyi et la localité de Mitimingi, dans le sud-ouest du territoire de Masisi, selon des sources locales citées par Actualite.cd.",
+   "texte": [
+    "Les affrontements ont opposé le dimanche 27 décembre les combattants du Front pour la refondation de la nation (FRN) aux FARDC, appuyées par des wazalendo. Selon plusieurs sources contactées par Actualite.cd, le FRN a lancé une offensive et l’armée et ses alliés ont quitté leurs positions sous la pression.",
+    "Cette avancée rapproche le FRN des groupements Waloa Loanda et Waloa Uroba, dans le territoire voisin de Walikale, où la situation est déjà fragile. Le secteur de Katoyi a changé plusieurs fois de mains au gré des combats ces derniers mois.",
+    "Aucun bilan chiffré ni réaction officielle de l’armée n’avaient été rendus publics au moment de la publication de l’article."
+   ],
+   "lieu": "Masisi (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/masisi-les-combattants-du-frn-prennent-le-controle-de-katoyi-et-mitimingi-aux-portes-du"
+    }
+   ]
+  },
+  {
+   "id": "palais-de-marbre-avocats-preuves-de-vie",
+   "rub": "rdc",
+   "kicker": "Justice · Kinshasa",
+   "titre": "Palais de Marbre : deux avocats réclament des « preuves de vie » et une enquête de l’ONU",
+   "chapo": "Les avocats Hervé Diakiese et Bernard Maingain disent ignorer où se trouvent plusieurs personnes détenues dans le dossier « Dusauchoy ». Le gouvernement, lui, évoque des poursuites pour atteinte à la sûreté de l’État.",
+   "texte": [
+    "Dans un communiqué publié mardi 29 décembre depuis Bruxelles, Hervé Diakiese (barreau de Paris) et Bernard Maingain (barreau de Bruxelles) exigent des preuves de vie immédiates, la mise sous scellés des lieux de détention du Palais de Marbre à Kinshasa et une commission d’enquête internationale sous l’égide des Nations unies.",
+    "Ils affirment ne pas savoir où se trouvent notamment Denise Bakajika, Laetitia Katungu Kinogho et le journaliste Danny Ngubaa Yambushi. Selon eux, les détenus auraient été déplacés sur instruction du président Félix Tshisekedi, une allégation qui n’a pas été vérifiée de manière indépendante. Ils disent aussi que le ministre de la Justice avait promis des preuves de vie qui ne leur ont pas été remises.",
+    "La Commission nationale des droits de l’homme (CNDH) n’a pas pu accéder au site le 26 décembre, faute de responsables sur place ; l’opposant Jean-Marc Kabund a qualifié ce blocage de « mascarade ». Le porte-parole du gouvernement, Patrick Muyaya, attribue la diffusion de vidéos sur ce dossier à des motivations politiques et rappelle que certaines personnes filmées sont poursuivies pour atteinte à la sûreté de l’État et espionnage."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/palais-de-marbre-deux-avocats-reclament-des-preuves-de-vie-et-une-enquete-de-lonu"
+    },
+    {
+     "nom": "Radio Okapi (revue de presse)",
+     "url": "https://www.radiookapi.net/2026/12/29/actualite/revue-de-presse/infos27-inondations-kinshasa-le-gouvernement-central-mobilise"
+    }
+   ]
+  },
+  {
+   "id": "kinshasa-sinistres-4-7-millions-tata-raphael",
+   "rub": "rdc",
+   "kicker": "Inondations · Kinshasa",
+   "titre": "Pluies à Kinshasa : 4,7 millions de dollars annoncés pour secourir les sinistrés",
+   "chapo": "Selon la presse kinoise, le gouvernement central mobilise 4,7 millions de dollars pour les victimes des pluies. Judith Suminwa a visité lundi le site d’accueil du stade Tata Raphaël.",
+   "texte": [
+    "D’après le quotidien Infos27, cité par la revue de presse de Radio Okapi, l’enveloppe de 4,7 millions de dollars comprend 3,2 millions pour l’aide alimentaire, les sites d’accueil et les obsèques, et 1,5 million destinés à la ville de Kinshasa. Un second site d’hébergement doit ouvrir à Mont-Ngafula.",
+    "Lundi 28 décembre, la Première ministre Judith Suminwa s’est rendue au gymnase du stade Tata Raphaël, où sont hébergées près de 150 familles, soit environ 250 personnes venues du site Okapi, à Ngaliema, selon la Primature. Elle a présenté ces lieux comme des sites de transit et promis des vivres, des kits et des solutions durables.",
+    "Les bilans varient selon les sources : la Division provinciale de la santé fait état d’au moins 115 morts et 12 disparus, tandis qu’un rapport de la Croix-Rouge daté du 26 décembre évoque 129 414 personnes touchées et 1 404 maisons détruites. La Première ministre a demandé l’arrêt des titres de propriété délivrés en zones non constructibles et mis en garde contre les faux sinistrés."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/nous-ne-voulons-pas-que-les-sinistres-restent-longtemps-dans-les-sites-de-transitjudith"
+    },
+    {
+     "nom": "Radio Okapi (revue de presse)",
+     "url": "https://www.radiookapi.net/2026/12/29/actualite/revue-de-presse/infos27-inondations-kinshasa-le-gouvernement-central-mobilise"
+    }
+   ]
+  },
+  {
+   "id": "confessions-religieuses-voeux-dialogue-national",
+   "rub": "rdc",
+   "kicker": "Politique · Dialogue",
+   "titre": "Vœux 2027 : la Plateforme des confessions religieuses soutient le dialogue national",
+   "chapo": "Dans ses vœux au chef de l’État, la plateforme présidée par l’archevêque Evariste Ejiba Ya Mapia voit dans le dialogue une étape vers la paix, alors que le cardinal Ambongo insiste sur l’inclusion.",
+   "texte": [
+    "La Plateforme des confessions religieuses de la RDC a adressé mardi ses vœux de nouvel an au président Félix Tshisekedi et à la Nation. Elle salue les efforts du chef de l’État pour préserver l’intégrité territoriale et dit accompagner le dialogue national pour la paix, la cohésion et la refondation de l’État.",
+    "Elle souhaite pour 2027 la concrétisation d’un « pacte républicain de confiance » et appelle le gouvernement à assister les familles touchées par les pluies à Kinshasa.",
+    "Le débat sur le format du dialogue reste ouvert : la veille, l’archevêque de Kinshasa, le cardinal Fridolin Ambongo, a jugé que l’avenir commun ne pouvait se construire dans l’exclusion, selon Actualite.cd."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/voeux-2027-en-rdc-la-plateforme-des-confessions-religieuses-voit-dans-le-dialogue"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/28/dialogue-national-en-rdc-notre-avenir-commun-ne-peut-se-construire-dans-lexclusion-la"
+    }
+   ]
+  },
+  {
+   "id": "odep-igf-patrouille-financiere-bilan-2026",
+   "rub": "economie",
+   "kicker": "Finances publiques",
+   "titre": "L’ODEP réclame à l’IGF son bilan 2026 et la relance de la patrouille financière",
+   "chapo": "L’Observatoire de la dépense publique estime que l’Inspection générale des finances n’a mené aucune mission significative cette année. L’IGF met en avant un nouveau « contrôle intelligent ».",
+   "texte": [
+    "Dans un communiqué signé à Kinshasa par Florimond Muteba Tshitenge, président de son conseil d’administration, l’ODEP dit sa vive préoccupation face à l’apparente mise en veille de la patrouille financière, suspendue fin 2023 à l’approche des élections.",
+    "Selon l’ODEP, aucune mission marquante n’a visé en 2026 l’exécution du budget, les exonérations ou la gestion des provinces et des établissements publics ; les interventions se seraient limitées à l’encadrement des régies DGI et DGDA à Lubumbashi et au Kongo-Central, sans dossier transmis à la justice.",
+    "L’organisation demande à l’inspecteur général, chef de service Christophe Bitasimwa, un rapport détaillant les institutions contrôlées, les irrégularités, les montants et les suites données. De son côté, l’IGF annonce un plan stratégique 2026-2028 évalué à 39 millions de dollars, dont 22 millions déjà sécurisés selon M. Bitasimwa."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/rdc-lodep-reclame-ligf-le-bilan-2026-et-la-relance-de-la-patrouille-financiere"
+    }
+   ]
+  },
+  {
+   "id": "frivao-kisangani-reprise-indemnisation",
+   "rub": "economie",
+   "kicker": "Réparations · Tshopo",
+   "titre": "Kisangani : le ministre Ngefa veut relancer l’indemnisation des victimes de l’Ouganda",
+   "chapo": "En mission dans la Tshopo jusqu’au 30 décembre, le ministre d’État à la Justice Guillaume Ngefa doit présenter les conclusions de l’audit du fichier des victimes et la reprise des paiements.",
+   "texte": [
+    "Selon le ministère de la Justice, la mission de trois jours vise à relancer l’indemnisation individuelle des victimes des activités illicites de l’Ouganda en RDC et à accélérer les projets collectifs du FRIVAO, dont des hôpitaux généraux provinciaux à Kisangani, Isiro et Buta.",
+    "Une conférence de presse est prévue ce mercredi 30 décembre sur les rapports d’audit du fichier des victimes de Kisangani et la reprise des paiements aux personnes éligibles. Aucun montant n’a été communiqué.",
+    "Le fonds a traversé des crises de gouvernance : dirigeants suspendus, accusations de mauvaise gestion et gel de ses comptes par le gouvernement, qui avait interrompu les paiements. Certains anciens responsables ont été condamnés pour détournement."
+   ],
+   "lieu": "Kisangani (Tshopo)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/frivao-relance-de-lindemnisation-individuelle-des-victimes-et-publication-des"
+    }
+   ]
+  },
+  {
+   "id": "sadiki-premier-but-premier-league-everton",
+   "rub": "sports",
+   "kicker": "Football · Léopards",
+   "titre": "Premier League : Noah Sadiki marque son premier but avec Sunderland à Everton",
+   "chapo": "Le milieu international congolais a doublé la mise d’une frappe lointaine à la 70e minute, lors de la victoire de Sunderland (2-0) le 26 décembre.",
+   "texte": [
+    "Pour son retour comme titulaire après une blessure au mollet, Noah Sadiki a trompé Jordan Pickford d’un tir d’une vingtaine de mètres, après l’ouverture du score de Nilson Angulo (41e). Sunderland s’est imposé 2-0 sur la pelouse d’Everton lors de la 17e journée.",
+    "Passé par l’Union Saint-Gilloise avant de rejoindre l’Angleterre à l’été 2025, le Belgo-Congolais inscrit ainsi son premier but en Premier League. Selon La Libre, il avait déjà marqué en Ligue Europa environ deux mois plus tôt.",
+    "Sunderland enchaîne un quatrième match sans défaite et affronte Manchester United ce mercredi 30 décembre."
+   ],
+   "lieu": "Liverpool (Angleterre)",
+   "sources": [
+    {
+     "nom": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/noah-sadiki-premier-but-premier-league-sunderland-everton/"
+    },
+    {
+     "nom": "La Libre",
+     "url": "https://www.lalibre.be/sports/football/2026/12/28/je-lattendais-noah-sadiki-un-pied-droit-de-feu-mais-bien-plus-que-ca-JVWAV66WRZC5TLESZVYFLNRZ64/"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-vita-rangers-maniema-renverse-mk",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Vita Club bat Rangers, Maniema Union renverse le FC Mk à Kinshasa",
+   "chapo": "Deux matches du groupe B disputés samedi 26 décembre : V.Club s’est imposé 1-0, Maniema Union a gagné 2-1 après avoir été mené.",
+   "texte": [
+    "Face à l’AC Rangers, l’AS Vita Club a fait la différence dès la 9e minute grâce à Guershom Kaumba. Le club remonte sur le podium du groupe B avec 17 points en 9 matches, selon Pan Africa Football.",
+    "Le FC Mk avait ouvert le score par Aloïs Sikatenda (26e), mais Maniema Union a renversé la situation après la pause grâce à Israël Ekofo (48e) et Beni Namboka (52e).",
+    "Le championnat continue cette semaine, avec notamment AC Rangers – Céleste et Les Aigles du Congo – FC Mk ce mercredi, selon le calendrier publié par Foot RDC."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Pan Africa Football",
+     "url": "https://panafricafootball.com/article/mazembe-vita-maniema-linafoot-ligue-1-12-26"
+    },
+    {
+     "nom": "Foot RDC",
+     "url": "https://footrdc.com/linafoot/"
+    }
+   ]
+  },
+  {
+   "id": "ina-gombe-interpellation-trois-agents",
+   "rub": "culture",
+   "kicker": "Enseignement · Arts",
+   "titre": "Kinshasa : l’INA dénonce l’interpellation de trois membres de son personnel",
+   "chapo": "Des policiers sont entrés mardi dans le bâtiment de l’INA, à la Gombe, et ont emmené trois agents. Des étudiants ont barricadé l’avenue du Commerce.",
+   "texte": [
+    "Selon l’INA, les policiers sont entrés sans autorisation dans le bâtiment de l’avenue du Commerce, qu’il partage avec l’INAS, et ont emmené trois membres du personnel, dont deux agents de la police universitaire chargés de la sécurité. L’établissement parle d’arrestations irrégulières et affirme que les policiers ont ensuite bloqué l’accès aux locaux.",
+    "Privés d’accès au Bureau national des étudiants installé sur place, des étudiants ont barricadé l’avenue et brûlé des pneus, perturbant la circulation. L’INA demande l’intervention du chef de l’État et du gouvernement pour une libération rapide.",
+    "Le bâtiment, attribué aux deux instituts en 1988, fait l’objet depuis des années de tentatives présumées de spoliation, dénoncées en juin par le directeur général, le professeur Félicien Tshimungu Kandolo, qui fait état de procédures judiciaires en cours. La police n’avait pas communiqué sur l’opération."
+   ],
+   "lieu": "Kinshasa (Gombe)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/kinshasa-lina-denonce-linterpellation-de-trois-membres-de-son-personnel-apres-une"
+    }
+   ]
+  },
+  {
+   "id": "bruxelles-diaspora-sit-in-place-lumumba",
+   "rub": "inter",
+   "kicker": "Diaspora · Belgique",
+   "titre": "Bruxelles : la diaspora congolaise manifeste place Lumumba et réclame des sanctions",
+   "chapo": "Trois associations ont lu un mémorandum « pour la paix, la justice et la souveraineté de la RDC » et demandé des mesures contre le Rwanda et le FRN.",
+   "texte": [
+    "Le sit-in du lundi 28 décembre était organisé par la Ligue des patriotes congolais de la diaspora, le Front uni pour la RDC et One Voice for Congo. Le mémorandum a été lu par Jemima Bayoko Soulam, présidente de cette dernière association.",
+    "Les manifestants imputent au Rwanda et à l’AFC/M23, devenu FRN, massacres, déplacements forcés et pillage des ressources. Ils réclament des poursuites, des réparations, le retrait des troupes rwandaises et l’application de la résolution 2773 du Conseil de sécurité.",
+    "Ils demandent aussi un embargo sur les armes et les drones, des gels d’avoirs et l’annulation de l’accord de l’Union européenne avec le Rwanda sur les minerais critiques."
+   ],
+   "lieu": "Bruxelles (Belgique)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/29/bruxelles-la-diaspora-congolaise-denonce-lagression-rwandaise-reclame-justice-et"
+    }
+   ]
+  },
+  {
+   "id": "congo-brazzaville-grace-mokoko-okombi-salissa",
+   "rub": "inter",
+   "kicker": "Congo-Brazzaville · Politique",
+   "titre": "Congo-Brazzaville : Sassou-N’Guesso gracie les opposants Mokoko et Okombi Salissa",
+   "chapo": "Condamnés à 20 ans de prison après la présidentielle de 2016, le général Jean-Marie Michel Mokoko et l’ancien ministre André Okombi Salissa bénéficient d’une grâce présidentielle.",
+   "texte": [
+    "Les deux hommes avaient affronté Denis Sassou-N’Guesso lors du scrutin de 2016, puis avaient été condamnés dans des affaires d’atteinte à la sûreté intérieure de l’État, selon Koaci.",
+    "Ancien chef d’état-major général, Jean-Marie Michel Mokoko avait été condamné en mai 2018 et a été hospitalisé plusieurs fois pendant sa détention. André Okombi Salissa, arrêté en janvier 2017, avait été condamné en mars 2019 à 20 ans de travaux forcés ; ses avocats et des organisations de défense des droits humains contestaient ce procès.",
+    "La date précise de leur libération et les détails de la procédure n’ont pas été détaillés dans les premiers articles."
+   ],
+   "lieu": "Brazzaville",
+   "sources": [
+    {
+     "nom": "Koaci",
+     "url": "https://www.koaci.com/article/2026/12/29/congo/politique/congo-denis-sassou-nguesso-accorde-sa-grace-a-deux-anciens-candidats-a-la-presidentielle_204239.html"
+    }
+   ]
+  },
+  {
+   "id": "soudan-ethiopie-ambassadeur-rappele-gallabat",
+   "rub": "inter",
+   "kicker": "Soudan · Éthiopie",
+   "titre": "Soudan : Khartoum rappelle son ambassadeur en Éthiopie et ferme le poste de Gallabat",
+   "chapo": "Le Soudan accuse Addis-Abeba de laisser les Forces de soutien rapide attaquer depuis son territoire. L’Éthiopie rejette ces accusations.",
+   "texte": [
+    "Le ministre soudanais des Affaires étrangères, Mohieddin Salim, a annoncé le 27 décembre le rappel de l’ambassadeur à Addis-Abeba et la fermeture du poste-frontière de Gallabat-Metema, après une réunion du Conseil de sécurité et de défense présidée par le général Abdel Fattah al-Burhan.",
+    "Khartoum, qui affirme que les FSR ont attaqué des zones frontalières depuis l’Éthiopie le 25 décembre, a saisi le Conseil de sécurité de l’ONU, l’Union africaine et l’IGAD, et consulte sur le maintien du siège de l’UA à Addis-Abeba.",
+    "L’Égypte, l’Arabie saoudite, la Turquie, le Qatar, le Koweït et le Pakistan ont appelé dans un communiqué commun à éviter l’extension du conflit. Le président de la Commission de l’UA, Mahmoud Ali Youssouf, a demandé la fin immédiate des hostilités."
+   ],
+   "lieu": "Khartoum (Soudan)",
+   "sources": [
+    {
+     "nom": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/soudan-khartoum-rappelle-son-ambassadeur-en-ethiopie-et-ferme-un-poste-frontiere/"
+    },
+    {
+     "nom": "The Rio Times",
+     "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-29-2026/"
+    }
+   ]
+  },
+  {
+   "id": "libye-saddam-haftar-serment-commandant",
+   "rub": "inter",
+   "kicker": "Libye",
+   "titre": "Libye : Saddam Haftar prête serment à la tête de l’armée de l’Est, à la place de son père",
+   "chapo": "Le fils du maréchal Khalifa Haftar, 83 ans, a juré lundi à Benghazi de défendre l’unité du pays et dit soutenir le processus politique appuyé par l’ONU et Washington.",
+   "texte": [
+    "Saddam Haftar, jusque-là commandant adjoint, a prêté serment devant des membres de la Chambre des représentants, une semaine après sa nomination, selon l’AFP. Son père avait annoncé lui-même ce passage de témoin.",
+    "Le nouveau chef de l’Armée nationale libyenne a affirmé soutenir la mission de l’ONU et l’initiative américaine visant à unifier l’exécutif et à préparer des élections.",
+    "Selon des informations rapportées par l’AFP, un plan porté par l’envoyé américain Massad Boulos ferait de Saddam Haftar le président et garderait Abdulhamid Dbeibah comme Premier ministre ; ce dernier a rejeté samedi tout partage du pouvoir sans élections."
+   ],
+   "lieu": "Benghazi (Libye)",
+   "sources": [
+    {
+     "nom": "Arab News (AFP)",
+     "url": "https://www.arabnews.pk/middle-east/new-commander-in-chief-of-eastern-libyas-army-sworn-in-3011304"
+    }
+   ]
+  },
+  {
+   "id": "mozambique-namacande-attaque-marche-noel",
+   "rub": "inter",
+   "kicker": "Mozambique · Sécurité",
+   "titre": "Mozambique : au moins huit morts dans l’attaque d’un marché le jour de Noël",
+   "chapo": "Des hommes armés ont frappé le marché de Namacande, dans le district de Muidumbe (Cabo Delgado). Quatre membres des forces de sécurité figurent parmi les victimes, selon la police.",
+   "texte": [
+    "Le commandant adjoint de la police, Aquilasse Manda, a confirmé l’attaque et annoncé une contre-offensive des forces de défense et de sécurité, rapporte l’agence AP. L’attaque n’a pas été revendiquée ; un groupe lié à l’État islamique a revendiqué d’autres actions dans la région.",
+    "Le 20 décembre, une attaque contre une chapelle de la province voisine de Niassa a fait 34 morts et 16 disparus selon la police ; l’archevêque de Nampula, Inácio Saúre, a évoqué 32 morts.",
+    "Selon l’ONU, près de 55 000 personnes ont été déplacées dans trois districts de Cabo Delgado entre fin novembre et début décembre. L’Aide à l’Église en détresse estime à environ 6 600 le nombre de morts depuis 2017."
+   ],
+   "lieu": "Cabo Delgado (Mozambique)",
+   "sources": [
+    {
+     "nom": "AP via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/28/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say"
+    }
+   ]
+  }
+ ]
+}
