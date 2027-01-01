@@ -1,0 +1,346 @@
+{
+ "date": "2027-01-01",
+ "maj": "2027-01-01T07:00:00+01:00",
+ "une": "pause-humanitaire-un-mois-kinshasa-frn",
+ "chiffre": {
+  "valeur": "15 %",
+  "texte": "de droits de douane américains sur le cuivre raffiné depuis ce 1er janvier, un métal que la RDC fournit aux États-Unis",
+  "article": "cuivre-droits-douane-americains-15-pourcent"
+ },
+ "langues": {
+  "ln": "Guvernema ya Kongo mpe FRN basakoli bopemi ya bitumba ya sanza moko na Est mpo na lisalisi ya bato, oyo ebandaki mokolo ya minei na butu na ngonga ya 22. Bato oyo bayokani balaki ete bakotika bitumba na bisika nyonso mpe bakopesa nzela na basali ya lisalisi.",
+  "sw": "Serikali ya Kongo na FRN zimetangaza kusitisha mapigano kwa mwezi mmoja mashariki mwa nchi kwa ajili ya misaada ya kibinadamu, kuanzia Alhamisi usiku saa nne (saa 22 kwa saa za huko). Pande hizo mbili zimeahidi kusimamisha mapigano katika maeneo yote na kurahisisha kufikishwa kwa misaada."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du vendredi 1er janvier 2027\n\n🔨 À la une : Est de la RDC : Kinshasa et le FRN s’accordent sur une pause humanitaire d’un mois\n• Inondations à Kinshasa : le bilan officiel grimpe à 123 morts et 8 disparus\n• Cuivre : Washington taxe à 15 % le métal raffiné, la RDC parmi les fournisseurs\n• Linafoot : Novakin s’impose face à l’Étoile du Congo, Lubumbashi et Simba dos à dos\n• Bénin : la traque des auteurs du putsch manqué s’étend à Bamako et Lomé\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "pause-humanitaire-un-mois-kinshasa-frn",
+   "rub": "rdc",
+   "kicker": "Sécurité · Est de la RDC",
+   "titre": "Est de la RDC : Kinshasa et le FRN s’accordent sur une pause humanitaire d’un mois",
+   "chapo": "Le gouvernement congolais et le FRN ont annoncé une pause humanitaire d’un mois dans l’Est, entrée en vigueur jeudi soir à 22 heures, heure locale. Les deux parties s’engagent à cesser les hostilités sur tous les fronts actifs et à faciliter l’accès humanitaire.",
+   "texte": [
+    "Selon une déclaration conjointe diffusée jeudi 31 décembre par le ministère congolais de la Communication, Kinshasa et le Front pour la refondation de la nation (FRN), le mouvement dirigé par l’ancien président Joseph Kabila et issu de l’AFC/M23, observent une pause humanitaire d’un mois. Elle est entrée en vigueur à 22 heures dans l’Est (20 heures GMT) et peut être renouvelée si les deux parties en conviennent.",
+    "Le texte prévoit l’arrêt des hostilités « sur tous les fronts actifs », par les parties et leurs alliés, ainsi que la libre circulation et l’accès des humanitaires. Il cite comme zones prioritaires Minembwe, les Hauts Plateaux, Kabunambo et la plaine de la Ruzizi, ainsi que les axes Masisi-Walikale, Hombo Sud-Itebero et Shabunda. Chaque camp doit désigner des points focaux chargés de travailler avec l’OCHA, l’agence humanitaire de l’ONU.",
+    "Le suivi est confié au mécanisme de vérification du cessez-le-feu créé par l’accord signé à Doha en octobre 2025. Le Groupe de contact international pour les Grands Lacs avait réclamé cette pause le 5 décembre ; Kinshasa en avait ensuite accepté le principe en demandant un engagement formel du Rwanda, selon Actualite.cd.",
+    "Le Qatar, la Belgique, le Royaume-Uni et le Rwanda ont salué l’accord. Le ministre belge des Affaires étrangères, Maxime Prévot, a estimé que les engagements devaient désormais se traduire en actes, tandis que Kigali et Doha souhaitent qu’il relance les négociations de Doha, au point mort depuis août."
+   ],
+   "lieu": "Est de la RDC",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/31/rdc-kinshasa-et-le-frn-annoncent-une-pause-humanitaire-dun-mois-dans-lest"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/31/est-de-la-rdc-le-qatar-la-belgique-le-rwanda-et-le-royaume-uni-saluent-laccord-sur-la"
+    },
+    {
+     "nom": "UNE.CD",
+     "url": "https://www.une.cd/guerre-dans-lest-le-gouvernement-congolais-et-le-frn-de-joseph-kabila-annoncent-une-pause-humanitaire-dun-mois"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-pause-humanitaire-un-mois-kinshasa-frn.jpg",
+    "legende": "Vue aérienne du village de Kamanyola et de la plaine de la Ruzizi, au Sud-Kivu, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Kamanyola_Village,_DR_Congo.jpg",
+    "lieu": "Plaine de la Ruzizi (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "inondations-kinshasa-bilan-123-morts",
+   "rub": "rdc",
+   "kicker": "Société · Kinshasa",
+   "titre": "Inondations à Kinshasa : le bilan officiel grimpe à 123 morts et 8 disparus",
+   "chapo": "Un communiqué officiel publié le 30 décembre fait état de 123 morts et de 8 disparus après les pluies diluviennes de fin décembre. Le gouvernement annonce une deuxième phase consacrée à la réinstallation des sinistrés.",
+   "texte": [
+    "Le bilan humain des inondations qui ont frappé Kinshasa s’est alourdi, selon un communiqué officiel du mercredi 30 décembre rapporté par Actualite.cd : 123 personnes sont mortes et 8 sont toujours portées disparues. Le même jour, la Première ministre Judith Suminwa a présidé une réunion extraordinaire du Conseil exécutif de gestion des risques de catastrophes.",
+    "Les secours se poursuivent avec la Protection civile. Des sinistrés sont hébergés sur des sites de transit, dont le stade Tata Raphaël. Le gouvernement annonce une deuxième phase : la réinstallation des familles dans des zones jugées plus sûres, sans préciser encore les sites ni le calendrier. Des obsèques sont envisagées en début de semaine prochaine.",
+    "Les chiffres varient selon les sources. Le même jour, Radio Okapi citait un bilan de 115 morts, plus de 21 500 ménages affectés et 1 404 maisons détruites après les pluies des nuits du 19 au 20 et du 23 au 24 décembre. L’ONG Les Écologistes plaide pour une coordination nationale chargée de gérer les catastrophes climatiques et de donner l’alerte plus tôt."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/30/inondations-kinshasa-le-bilan-humain-salourdit-123-morts-et-8-disparus"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/30/actualite/societe/inondations-kinshasa-long-les-ecologistes-plaide-pour-la-creation-dune"
+    }
+   ]
+  },
+  {
+   "id": "uvira-nuit-agitee-autorites-appellent-calme",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Uvira : les autorités appellent au calme après une nuit de tirs en ville",
+   "chapo": "Des tirs ont été entendus à Uvira dans la nuit de mercredi à jeudi. La mairie les attribue à l’arrivée de militaires ayant quitté leurs positions dans les montagnes et assure que la ville reste sous contrôle.",
+   "texte": [
+    "Les autorités municipales d’Uvira, au Sud-Kivu, ont appelé la population au calme jeudi 31 décembre, après une nuit agitée. Selon UNE.CD, le maire adjoint explique que les incidents sont liés à des militaires des FARDC qui ont quitté leurs positions dans les zones montagneuses, où les combats se poursuivent, et dont l’arrivée en ville s’est accompagnée de tirs.",
+    "La mairie affirme que la situation est redevenue calme, que l’administration fonctionne et que la ville reste sous le contrôle des autorités congolaises. Des quartiers comme Mulongwe, Kalundu et Kavimvira vivaient normalement jeudi, et la circulation se poursuivait.",
+    "Les tensions restent fortes sur les hauts plateaux qui dominent la ville. Ces incidents ont précédé de quelques heures l’entrée en vigueur de la pause humanitaire annoncée par Kinshasa et le FRN, qui cite la plaine de la Ruzizi parmi ses zones prioritaires."
+   ],
+   "lieu": "Uvira (Sud-Kivu)",
+   "sources": [
+    {
+     "nom": "UNE.CD",
+     "url": "https://www.une.cd/uvira-les-autorites-appellent-la-population-au-calme-apres-une-nuit-agitee"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-uvira-nuit-agitee-autorites-appellent-calme.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "rsf-csac-restrictions-couverture-guerre",
+   "rub": "rdc",
+   "kicker": "Médias · Kinshasa",
+   "titre": "Couverture de la guerre : RSF dénonce le durcissement des règles du CSAC",
+   "chapo": "Reporters sans frontières accuse le régulateur congolais des médias d’imposer une ligne éditoriale sur la guerre dans l’Est. Le CSAC affirme défendre un « État attaqué ».",
+   "texte": [
+    "Reporters sans frontières (RSF) a dénoncé le 31 décembre le durcissement des restrictions imposées par le Conseil supérieur de l’audiovisuel et de la communication (CSAC) sur la couverture du conflit dans l’Est. L’organisation reproche notamment au président du CSAC, Christian Bosembe, d’avoir qualifié de « ligne rouge », le 7 décembre sur X, toute critique acerbe des FARDC, fondée ou non.",
+    "RSF rappelle plusieurs mesures récentes, selon Actualite.cd : la publication le 4 décembre d’une liste d’une centaine de comptes présentés comme favorables au FRN, des suspensions de journalistes en novembre et la suspension de TV5MONDE pendant 78 jours à partir du 16 décembre. Pour l’ONG, la régulation ne doit pas servir à imposer une ligne éditoriale ; elle demande que les journalistes puissent couvrir la guerre sans craindre de représailles.",
+    "Le CSAC défend sa position : son président refuse que les studios deviennent des espaces qui démobilisent l’armée et affirme que la RDC est un État de droit, mais aussi un État attaqué."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/31/rdc-rsf-denonce-le-durcissement-des-restrictions-du-csac-sur-la-couverture-de-la-guerre"
+    }
+   ]
+  },
+  {
+   "id": "union-sacree-petition-referendum-10-janvier",
+   "rub": "rdc",
+   "kicker": "Politique · Kinshasa",
+   "titre": "Référendum : l’Union sacrée prolonge sa pétition jusqu’au 10 janvier",
+   "chapo": "La coalition au pouvoir reporte au 10 janvier 2027 la fin de sa collecte de signatures pour réclamer un référendum. L’opposition s’oppose à tout changement de Constitution.",
+   "texte": [
+    "L’Union sacrée de la Nation (USN) a annoncé le 31 décembre le report au 10 janvier 2027 de la clôture de sa pétition en faveur de l’organisation d’un référendum. Le communiqué, signé à Kinshasa par son secrétaire permanent André Mbata, évoque la demande de plusieurs milliers de personnes à Kinshasa, dans les provinces et dans la diaspora.",
+    "La coalition affirme que la mobilisation touche aussi le Nord-Kivu et le Sud-Kivu. Le 23 décembre, André Mbata appelait à rassembler 250 000 signatures avant le 31 décembre, selon UNE.CD. Le communiqué ne donne pas le nombre de signatures déjà recueillies.",
+    "Le projet est contesté par l’opposition. Le 30 décembre, Martin Fayulu a demandé au président Félix Tshisekedi de renoncer à son projet de révision constitutionnelle, selon la revue de presse de Radio Okapi."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "UNE.CD",
+     "url": "https://www.une.cd/rdc-lunion-sacree-reporte-au-10-janvier-2027-la-cloture-de-la-collecte-des-signatures-pour-sa-petition-sur-le-referendum-a-la-demande-de-plusieurs-milliers-de-compatriotes"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/31/actualite/revue-de-presse/le-potentiel-guerre-electronique-dans-lest-de-la-rdc-lonu"
+    }
+   ]
+  },
+  {
+   "id": "walikale-mubi-militaire-condamne-mort",
+   "rub": "rdc",
+   "kicker": "Justice · Nord-Kivu",
+   "titre": "Walikale : un caporal des FARDC condamné à mort pour le meurtre de quatre civils",
+   "chapo": "Jugé en flagrance à Mubi, un militaire a été condamné à la peine capitale pour avoir tué quatre civils dans un bistrot. Un second caporal écope de dix ans de prison.",
+   "texte": [
+    "Le tribunal militaire de garnison de Goma, siégeant en audience foraine à Mubi, à environ 35 km du centre de Walikale, a condamné à mort lundi 28 décembre le caporal Ngundu. Il était poursuivi pour le meurtre de quatre civils et la tentative de meurtre d’un cinquième, toujours hospitalisé, selon Radio Okapi.",
+    "Les faits remontent au samedi 26 décembre, vers 4 h 45 du matin, dans un bistrot de cette cité minière, après une dispute autour d’une femme. Une victime est morte sur place et trois autres dans une structure de santé.",
+    "Un autre militaire, le caporal Selemani Decam, chef de poste local, a été condamné à dix ans de servitude pénale pour violation des consignes. Les familles des victimes doivent recevoir 80 000 dollars de dommages et intérêts, selon des sources judiciaires. Le calme est revenu à Mubi après l’arrestation du principal suspect."
+   ],
+   "lieu": "Mubi, Walikale (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/29/actualite/justice/un-militaire-fardc-condamne-mort-pour-le-meurtre-de-quatre-civils"
+    }
+   ]
+  },
+  {
+   "id": "cuivre-droits-douane-americains-15-pourcent",
+   "rub": "economie",
+   "kicker": "Mines · Commerce",
+   "titre": "Cuivre : Washington taxe à 15 % le métal raffiné, la RDC parmi les fournisseurs",
+   "chapo": "Des droits de douane de 15 % frappent depuis ce 1er janvier le cuivre raffiné importé aux États-Unis, avant de passer à 30 % en 2028. La RDC figure parmi les principaux fournisseurs du marché américain.",
+   "texte": [
+    "Le président américain Donald Trump a signé le 30 décembre une proclamation imposant des droits de 15 % sur les importations de cuivre raffiné et d’alliages de cuivre, en vigueur depuis le 1er janvier 2027. Le taux doit passer à 30 % le 1er janvier 2028, selon Afreeque. Le département du Commerce pourra suspendre ou modifier ces droits pour les pays qui concluent un accord commercial avant cette date.",
+    "Le Chili fournit 46 % du cuivre raffiné acheté par les États-Unis, devant le Canada, la RDC, le Pérou et le Mexique. Un analyste du cabinet CRU estime que ces pays chercheront probablement à obtenir des exemptions.",
+    "L’annonce a fait bondir les cours : le contrat de mars sur le Comex a gagné 17 %, et le cuivre a progressé de 9 % à Londres, à 13 088 dollars la tonne. Pour la RDC, dont le budget 2027 compte fortement sur les recettes minières, l’évolution du prix du cuivre reste un enjeu majeur."
+   ],
+   "lieu": "Washington / Kinshasa",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/trump-impose-15-de-droits-de-douane-sur-le-cuivre-raffine"
+    },
+    {
+     "nom": "Bankable",
+     "url": "https://bankable.africa/fr/mines/0112-4128-cuivre-la-baisse-des-cours-met-a-lepreuve-les-ambitions-de-recettes-minieres-de-la-rdc"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-cuivre-droits-douane-americains-15-pourcent.jpg",
+    "legende": "Grues et navires dans le port de Lobito, en Angola, en 2015 (image d’illustration)",
+    "credit": "Image : David Stanley / Wikimedia Commons, CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Porto_do_Lobito_-_Angola_2015.jpg",
+    "lieu": "Lobito (Angola)"
+   }
+  },
+  {
+   "id": "mmg-kinsevere-cahier-charges-6-millions",
+   "rub": "economie",
+   "kicker": "Mines · Haut-Katanga",
+   "titre": "Haut-Katanga : MMG Kinsevere promet 6 millions de dollars à deux chefferies",
+   "chapo": "La société minière MMG Kinsevere a signé un nouveau cahier des charges avec les chefferies de Shindaïka et de Kasongo. Il prévoit 22 projets sur cinq ans.",
+   "texte": [
+    "MMG Kinsevere a signé mardi 29 décembre, à Kikanda, dans le territoire de Kipushi, son deuxième cahier des charges avec les chefferies de Shindaïka et de Kasongo, selon Actualite.cd. L’accord prévoit 6 millions de dollars d’investissements supplémentaires sur cinq ans.",
+    "Vingt-deux projets sont prévus : électrification rurale, eau potable, infrastructures communautaires, agriculture, éducation, formation professionnelle, santé et protection de l’environnement. Les priorités ont été fixées avec les communautés concernées, selon l’entreprise.",
+    "D’après MMG, 35 des 36 projets du premier cahier des charges de Kinsevere sont terminés et le dernier est en cours de finition. Le document doit encore être validé par le gouvernement provincial du Haut-Katanga."
+   ],
+   "lieu": "Kipushi (Haut-Katanga)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/30/mmg-kinsevere-signe-son-deuxieme-cahier-des-charges-avec-les-chefferies-de-shindaika-et"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-novakin-etoile-lubumbashi-simba",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Novakin s’impose face à l’Étoile du Congo, Lubumbashi et Simba dos à dos",
+   "chapo": "La dernière journée de l’année en Illicocash Ligue 1 a vu Novakin battre l’Étoile du Congo 2-1. Dans le groupe A, le FC Lubumbashi et l’AS Simba se sont quittés sur un nul 2-2.",
+   "texte": [
+    "Novakin FC a battu l’Étoile du Congo 2-1 mercredi 30 décembre, lors d’une journée du groupe B de l’Illicocash Ligue 1, selon Africa Top Sports. Dans le même groupe, l’AC Rangers et Céleste FC ont fait match nul 1-1.",
+    "Dans le groupe A, le FC Lubumbashi et l’AS Simba n’ont pas réussi à se départager (2-2). Le TP Mazembe a de son côté conservé sa dynamique en s’imposant 1-0 face au CS Don Bosco.",
+    "Les buteurs de ces rencontres n’ont pas été précisés par la source."
+   ],
+   "lieu": "RDC",
+   "sources": [
+    {
+     "nom": "Africa Top Sports",
+     "url": "https://africatopsports.com/afrique-football/rdc-mazembe-assure-les-aigles-du-congo-et-novakin-brillent/"
+    }
+   ]
+  },
+  {
+   "id": "formation-professionnelle-epreuves-prolongees-3-janvier",
+   "rub": "culture",
+   "kicker": "Éducation · RDC",
+   "titre": "Formation professionnelle : les épreuves certificatives prolongées jusqu’au 3 janvier",
+   "chapo": "Prévues jusqu’au 31 décembre, les épreuves de fin de formation professionnelle sont prolongées de trois jours. Le ministère demande qu’aucun candidat ne soit exclu pour des frais impayés.",
+   "texte": [
+    "Le ministère de la Formation professionnelle a prolongé jusqu’au 3 janvier 2027 les épreuves certificatives, initialement prévues du 26 au 31 décembre, selon Radio Okapi. Deux raisons sont avancées : des candidats qui n’avaient pas payé leurs frais et des provinces qui ont reçu en retard les malles d’examen à cause de perturbations du trafic aérien.",
+    "L’inspecteur général Guillaume Banga, porte-parole du ministère, indique qu’aucun candidat ne doit être écarté pour défaut de paiement : les frais pourront être réglés plus tard. Une circulaire a été envoyée aux provinces.",
+    "Cette sixième édition concerne 27 953 candidats, répartis dans 354 centres, selon Radio Okapi ; un chiffre d’environ 24 800 candidats avait été avancé avant le début des épreuves. Le ministère affirme qu’elles se tiennent dans toutes les provinces, y compris celles où sont présents des groupes armés."
+   ],
+   "lieu": "RDC",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2026/12/31/actualite/education/rdc-les-epreuves-certificatives-de-la-formation-professionnelle"
+    }
+   ]
+  },
+  {
+   "id": "benin-putsch-arrestations-bamako-lome",
+   "rub": "inter",
+   "kicker": "Afrique · Bénin",
+   "titre": "Bénin : la traque des auteurs du putsch manqué s’étend à Bamako et Lomé",
+   "chapo": "Après l’interpellation de 16 personnes au Bénin, des arrestations ont eu lieu au Mali et au Togo dans l’enquête sur la tentative de coup d’État de décembre 2025.",
+   "texte": [
+    "Le procureur spécial de la CRIET, Mario Mètonou, a annoncé le 30 décembre l’interpellation de 16 personnes, 12 militaires et 4 civils, soupçonnées d’avoir participé à la tentative de putsch du 7 décembre 2025 contre le président Patrice Talon. Il a attribué ces arrestations à la coopération internationale.",
+    "Le lendemain, des arrestations ont également eu lieu à Bamako et à Lomé, selon Afreeque, qui cite Jeune Afrique. Des discussions seraient en cours entre le Bénin, le Togo et le Mali pour la remise à Cotonou du chef présumé des putschistes. Le nombre de personnes arrêtées dans ces deux capitales n’a pas été précisé."
+   ],
+   "lieu": "Cotonou (Bénin)",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/tentative-de-putsch-au-benin-arrestations-a-bamako-et-a-lome"
+    },
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612310256.html"
+    }
+   ]
+  },
+  {
+   "id": "sahara-minurso-fin-mission-35-ans",
+   "rub": "inter",
+   "kicker": "Afrique · Sahara occidental",
+   "titre": "Sahara occidental : la mission de l’ONU pour le référendum prend fin après 35 ans",
+   "chapo": "Le mandat de la MINURSO n’a pas été renouvelé par le Conseil de sécurité. Deux projets de résolution concurrents ont été bloqués par des vetos.",
+   "texte": [
+    "La Mission des Nations unies pour l’organisation d’un référendum au Sahara occidental (MINURSO) a pris fin après 35 ans d’existence, faute de renouvellement de son mandat par le Conseil de sécurité, selon Afreeque, qui cite Al Jazeera.",
+    "La Russie et les États-Unis ont chacun opposé leur veto à l’un des deux projets de résolution concurrents présentés au Conseil. Dans le même temps, le Front Polisario prépare son 17e congrès à Tindouf, en Algérie, dont les travaux préparatoires ont commencé le 29 décembre."
+   ],
+   "lieu": "Sahara occidental",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/la-mission-de-l-onu-pour-un-referendum-au-sahara-prend-fin-apres-35-ans"
+    }
+   ]
+  },
+  {
+   "id": "cameroun-embuscade-12-soldats-lac-tchad",
+   "rub": "inter",
+   "kicker": "Afrique · Cameroun",
+   "titre": "Cameroun : au moins 12 soldats tués dans une embuscade près du lac Tchad",
+   "chapo": "Une patrouille de l’armée camerounaise est tombée dans une embuscade près de la frontière nigériane. L’attaque est revendiquée par Boko Haram et sa faction ISWAP.",
+   "texte": [
+    "Au moins 12 soldats camerounais ont été tués dans une embuscade dans la région du lac Tchad, près de la frontière avec le Nigeria, selon un communiqué du ministère de la Défense publié le 29 décembre et relayé par la revue de presse d’allAfrica, qui cite TRT Afrika.",
+    "La patrouille avait été déployée le samedi 26 décembre. L’attaque a été revendiquée par Boko Haram et sa faction liée à l’État islamique, l’ISWAP, selon la même source."
+   ],
+   "lieu": "Extrême-Nord (Cameroun)",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612310256.html"
+    }
+   ]
+  },
+  {
+   "id": "agoa-fin-afrique-du-sud-rwanda",
+   "rub": "inter",
+   "kicker": "Commerce · Afrique",
+   "titre": "AGOA : l’Afrique du Sud et le Rwanda privés d’accès préférentiel au marché américain",
+   "chapo": "Donald Trump a mis fin au statut de bénéficiaires de l’AGOA pour l’Afrique du Sud et le Rwanda à partir du 1er janvier 2027. Vins, pièces automobiles et café sont concernés.",
+   "texte": [
+    "Le président américain a signé une proclamation retirant à l’Afrique du Sud et au Rwanda le statut de pays bénéficiaires de l’AGOA, la loi qui facilite l’entrée de produits africains aux États-Unis, à compter du 1er janvier 2027, selon la revue de presse d’allAfrica, qui cite Zonebourse.",
+    "Parmi les exportations touchées figurent des pièces automobiles et du vin sud-africains, ainsi que du café rwandais. Les motifs détaillés de la décision ne sont pas précisés par la source."
+   ],
+   "lieu": "Washington",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612310256.html"
+    }
+   ]
+  },
+  {
+   "id": "guinee-bissau-remaniement-14-ministres",
+   "rub": "inter",
+   "kicker": "Afrique · Guinée-Bissau",
+   "titre": "Guinée-Bissau : le président de la transition limoge 14 ministres",
+   "chapo": "Le général Horta N’Tam a remanié le gouvernement par un décret publié le 30 décembre. Le Premier ministre Ilídio Vieira Té reste en poste.",
+   "texte": [
+    "Le président de la transition en Guinée-Bissau, le général Horta N’Tam, a limogé 14 ministres par un décret publié le 30 décembre 2026, selon la revue de presse d’allAfrica. Le Premier ministre, Ilídio Vieira Té, est maintenu dans ses fonctions.",
+    "La diplomatie bissau-guinéenne est désormais confiée à Luís Domingos Camará de Barros. Le président a par ailleurs exigé que les recettes de l’État soient bien versées au Trésor public, selon Afreeque."
+   ],
+   "lieu": "Bissau",
+   "sources": [
+    {
+     "nom": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612310256.html"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/le-president-bissau-guineen-exige-le-versement-des-recettes-de-l-etat"
+    }
+   ]
+  }
+ ]
+}
