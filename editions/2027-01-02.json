@@ -1,0 +1,369 @@
+{
+ "date": "2027-01-02",
+ "maj": "2027-01-02T07:00:00+01:00",
+ "une": "treve-frn-accuse-attaques-bitare-premier-jour",
+ "chiffre": {
+  "valeur": "665 000",
+  "texte": "personnes ont fui au Sud-Kivu depuis novembre, selon l’ONU",
+  "article": "sud-kivu-665000-deplaces-cerf-12-millions"
+ },
+ "langues": {
+  "ln": "Na ntango ya ngonga 24 te nsima ya ebandeli ya bopemi ya sanza moko mpo na lisalisi ya bato, FRN efundi basoda oyo bazali na ngambo ya guvernema ete babundisi Bitare, na zone ya Bunyakiri (Sud-Kivu). Makambo yango endimami naino te na ba source mosusu, mpe Kinshasa eyanoli naino te na ndenge ya leta.",
+  "sw": "Chini ya saa 24 baada ya kuanza kwa usitishaji wa mapigano wa mwezi mmoja kwa ajili ya misaada ya kibinadamu, FRN imevishutumu vikosi vinavyounga mkono serikali kushambulia Bitare, katika eneo la Bunyakiri (Kivu Kusini). Madai hayo bado hayajathibitishwa na vyanzo huru, na Kinshasa bado haijajibu rasmi."
+ },
+ "whatsapp": "*LE MARTEAU* – Édition du samedi 2 janvier 2027\n\n🔨 À la une : Pause humanitaire dans l’Est : le FRN dénonce des attaques dès le premier jour\n• Budget 2027 : Tshisekedi promulgue une loi de finances de 58 722 milliards de FC\n• Fungurume : la société civile dénombre 19 détenus morts dans un cachot de l’ANR\n• Linafoot : Mazembe finit 2026 invaincu, V.Club et Maniema Union reprennent\n• ONU : le Zimbabwe remplace la Somalie au Conseil de sécurité, la RDC y reste\n\nLire le journal : https://lemarteaurdc.com",
+ "verif": [],
+ "photos": [],
+ "articles": [
+  {
+   "id": "treve-frn-accuse-attaques-bitare-premier-jour",
+   "rub": "rdc",
+   "kicker": "Sécurité · Sud-Kivu",
+   "titre": "Pause humanitaire dans l’Est : le FRN dénonce des attaques dès le premier jour",
+   "chapo": "Moins de 24 heures après l’entrée en vigueur de la pause humanitaire d’un mois, le FRN accuse les forces progouvernementales d’avoir attaqué Bitare, dans la zone de Bunyakiri (Sud-Kivu). Ces accusations n’ont pas été vérifiées de façon indépendante et Kinshasa n’a pas réagi officiellement.",
+   "texte": [
+    "La pause humanitaire conclue entre le gouvernement congolais et le Front pour la refondation de la nation (FRN), avec la médiation du Qatar, est entrée en vigueur jeudi 31 décembre à 22 heures. Dès vendredi 1er janvier, le porte-parole du FRN, Lawrence Kanyuka, a accusé des forces alliées au gouvernement d’avoir frappé la localité de Bitare à l’artillerie lourde et aux drones de combat. RFI indique ne pas pouvoir confirmer ces faits de source indépendante ; selon MADAR, Kinshasa n’avait pas réagi officiellement.",
+    "À Uvira, des sources locales citées par MADAR affirment au contraire que les combats ont cessé dès l’entrée en vigueur de la trêve. D’après KT Press, la ville reste sous contrôle gouvernemental, alors que le FRN a avancé ces dernières semaines dans la plaine de la Ruzizi. Le même média rapporte que Joseph Kabila, qui dirige le FRN, a assisté le 31 décembre au Nord-Kivu à la remise de diplômes de 622 officiers de la branche armée du mouvement.",
+    "L’accord a été salué par l’Union africaine, le Qatar, la Belgique, le Rwanda et le Royaume-Uni, selon MADAR. Sur place, le scepticisme domine : Samy Takimbula, de la société civile du Sud-Kivu, s’est dit « pas vraiment convaincu » de son effectivité, rapporte Radio Okapi. Placide Itula, de la plateforme Génération Z, craint que la trêve profite au FRN, en rappelant celle de juillet 2024, suivie de la chute de Goma."
+   ],
+   "lieu": "Bunyakiri, Uvira (Sud-Kivu)",
+   "sources": [
+    {
+     "nom": "MADAR",
+     "url": "https://fr.madar.mr/actualites/international/dr-congo-humanitarian-pause-first-day-frn-accuses-army-bitare-african-union-urges-parties-20270102"
+    },
+    {
+     "nom": "RFI (via Shango Media)",
+     "url": "https://www.shango.media/rfi-est-de-la-rdc-la-treve-deja-fragilisee-le-frn-denonce-des-attaques-12200295"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2027/01/01/actualite/securite/est-de-la-rdc-la-treve-humanitaire-dun-mois-suscite-des-reactions"
+    },
+    {
+     "nom": "KT Press",
+     "url": "https://www.ktpress.rw/2027/01/uvira-on-edge-as-one-month-humanitarian-truce-takes-effect-in-eastern-dr-congo/"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-treve-frn-accuse-attaques-bitare-premier-jour.jpg",
+    "legende": "Vue aérienne d’Uvira, entre le lac Tanganyika et les montagnes, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Uvira,_South_Kivu,_DR_Congo_(DRC).jpg",
+    "lieu": "Uvira (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "sud-kivu-665000-deplaces-cerf-12-millions",
+   "rub": "rdc",
+   "kicker": "Humanitaire · Sud-Kivu et Nord-Kivu",
+   "titre": "Sud-Kivu : plus de 665 000 déplacés depuis novembre, l’ONU débloque 12 millions de dollars",
+   "chapo": "Selon l’ONU, plus de 665 000 personnes ont fui au Sud-Kivu depuis novembre. Le chef de l’humanitaire onusien, Tom Fletcher, a débloqué 12 millions de dollars du fonds d’urgence CERF.",
+   "texte": [
+    "Tom Fletcher, coordonnateur des secours d’urgence de l’ONU, a annoncé jeudi 31 décembre sur X le déblocage de 12 millions de dollars du Fonds central d’intervention d’urgence (CERF), rapporte Actualite.cd. L’enveloppe doit financer nourriture, abris, soins et protection pour 202 000 déplacés dans l’est de la RDC.",
+    "Le dossier reste politiquement disputé. Kinshasa demande que le Rwanda, qu’il présente comme le parrain du FRN, soit partie à la trêve ; Kigali répond ne pas être concerné. Le FRN accuse de son côté le gouvernement de bloquer Minembwe et de politiser l’aide.",
+    "Au Nord-Kivu, des milliers de déplacés sont arrivés les 29 et 30 décembre dans le groupement Waloa Loanda, en territoire de Walikale, après des combats du 27 au 29 décembre entre le FRN et les FARDC appuyées par les Wazalendo dans le secteur de Katoyi (Masisi), selon Radio Okapi. Leur nombre reste à déterminer ; certains dorment dans des écoles et des églises, et les autorités coutumières réclament une aide d’urgence."
+   ],
+   "lieu": "Sud-Kivu ; Walikale (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2027/01/01/rdc-plus-de-665-000-deplaces-au-sud-kivu-lonu-debloque-12-millions-de-dollars-pour-laide"
+    },
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2027/01/01/actualite/societe/nord-kivu-des-milliers-de-deplaces-accueillent-le-nouvel-dans-la"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-sud-kivu-665000-deplaces-cerf-12-millions.jpg",
+    "legende": "Vue aérienne du village de Kamanyola et de la plaine de la Ruzizi, au Sud-Kivu, en 2023 (image d’illustration)",
+    "credit": "Image : EdwinAlden.1995 / Wikimedia Commons, CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Kamanyola_Village,_DR_Congo.jpg",
+    "lieu": "Plaine de la Ruzizi (Sud-Kivu)"
+   }
+  },
+  {
+   "id": "pnc-mike-kabeya-commissaire-general",
+   "rub": "rdc",
+   "kicker": "Institutions · Police",
+   "titre": "Police nationale : Mike Kabeya nommé commissaire général, Faustin Numbi à Kinshasa",
+   "chapo": "Par une série d’ordonnances lues à la télévision nationale, le président Félix Tshisekedi a renouvelé la direction de la Police nationale congolaise. Le commissaire divisionnaire Mike Kabeya en prend la tête.",
+   "texte": [
+    "Mike Kabeya, jusque-là commissaire provincial de la police au Kasaï-Central, devient commissaire général de la PNC, selon Radio Okapi. Roger Singa et Dégol Matangi sont nommés commissaires généraux adjoints, chargés respectivement de la police administrative et de la police judiciaire.",
+    "À Kinshasa, le commissaire divisionnaire adjoint Faustin Numbi Kalenga remplace Israël Kantu Bankulu, en poste depuis avril 2025 et réaffecté au Tanganyika, rapporte Actualite.cd. Le média cite la lutte contre les Kuluna et les embouteillages parmi les chantiers qui l’attendent.",
+    "D’autres provinces changent de responsables, dont le Lualaba et le Kasaï-Oriental. Louis-Second Karawa et François-Xavier Aba Van Ang sont nommés vice-gouverneurs policiers de l’Ituri et du Nord-Kivu."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2027/01/01/actualite/securite/rdc-felix-tshisekedi-nomme-mike-kabeya-la-tete-de-la-police-nationale"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2027/01/01/rdc-faustin-numbi-prend-les-commandes-de-la-police-provinciale-de-kinshasa-israel-kantu"
+    }
+   ]
+  },
+  {
+   "id": "fungurume-detenus-morts-cachot-anr",
+   "rub": "rdc",
+   "kicker": "Justice · Lualaba",
+   "titre": "Fungurume : la société civile dénombre 19 détenus morts dans un cachot de l’ANR",
+   "chapo": "Plusieurs organisations de la société civile du Lualaba affirment que 19 détenus sont morts dans un cachot de l’Agence nationale de renseignements à Fungurume. Des sources officielles confirment des décès, mais avancent un bilan de 14 morts.",
+   "texte": [
+    "Selon le décompte de la société civile rapporté par Radio Okapi, 15 corps ont été retrouvés le 29 décembre à la morgue de Kilo, à Fungurume, puis 4 autres le lendemain au centre de santé de Manomapia. Des sources officielles du territoire de Lubudi parlent, elles, de 14 morts.",
+    "Gauthier Kanvwamba, du cadre de concertation de la société civile de Fungurume-Lubudi, affirme que les personnes arrêtées lors de bouclages dans plusieurs localités avaient été « entassées dans un conteneur, plus de 150 personnes ». Il accuse un agent de l’ANR d’y avoir lancé du gaz lacrymogène. Ces accusations n’ont pas pu être vérifiées de façon indépendante.",
+    "Plusieurs organisations, dont l’ADID et Justicia Asbl, réclament une commission d’enquête indépendante. Radio Okapi n’a pu joindre ni l’ANR de Fungurume, ni la bourgmestre intérimaire, ni le ministre provincial de l’Intérieur."
+   ],
+   "lieu": "Fungurume (Lualaba)",
+   "sources": [
+    {
+     "nom": "Radio Okapi",
+     "url": "https://www.radiookapi.net/2027/01/01/actualite/justice/lualaba-au-moins-19-detenus-seraient-morts-dans-un-cachot-de-lanr"
+    }
+   ]
+  },
+  {
+   "id": "kwango-rn1-accident-11-morts-pont-kwango",
+   "rub": "rdc",
+   "kicker": "Société · Kwango",
+   "titre": "Kwango : au moins 11 morts dans le renversement d’une remorque sur la RN1",
+   "chapo": "Une remorque chargée de ciment venant de Kinshasa s’est renversée dans un virage à Pont-Kwango, le 1er janvier. Le bilan provisoire est d’au moins 11 morts, selon le bourgmestre.",
+   "texte": [
+    "D’après le bourgmestre de Pont-Kwango, Jean-Baptiste Nkololo, cité par Actualite.cd, les victimes sont huit hommes, deux femmes et un enfant. Le nombre exact de passagers n’est pas connu et le bilan pourrait s’alourdir. Un bébé de trois mois a survécu.",
+    "Le chauffeur a pris la fuite et des sacs de ciment ont été pillés après l’accident. Les corps devaient être transférés à la morgue de Kenge ; le gouvernement provincial a annoncé l’envoi d’un convoi."
+   ],
+   "lieu": "Pont-Kwango (Kwango)",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2027/01/01/kwango-au-moins-11-morts-dans-un-accident-de-circulation-sur-la-rn1-pont-kwango"
+    }
+   ]
+  },
+  {
+   "id": "beni-ebola-festivites-nouvel-an-vigilance",
+   "rub": "rdc",
+   "kicker": "Santé · Nord-Kivu",
+   "titre": "Ebola à Beni : le responsable du centre de traitement redoute l’effet des fêtes",
+   "chapo": "Le médecin directeur de l’hôpital général de Beni craint que les rassemblements du Nouvel An favorisent la propagation d’Ebola. Il appelle au respect strict des gestes barrières.",
+   "texte": [
+    "Le Dr Jérémie Muhindo Katsavara, qui dirige l’hôpital général de référence de Beni et le centre de traitement Ebola, a alerté vendredi via l’ACP sur le risque de contamination lié à l’affluence des fêtes. Il redoute une hausse rapide des cas de cette épidémie due à la souche Bundibugyo, déclarée en mai 2026.",
+    "Il recommande de se laver les mains, de garder ses distances, d’éviter les rassemblements à risque et de ne toucher ni les malades suspects, ni leurs objets, ni les corps des défunts. Selon l’ACP, le maire de Beni avait autorisé les veillées de prière du réveillon, avec prise de température à l’entrée."
+   ],
+   "lieu": "Beni (Nord-Kivu)",
+   "sources": [
+    {
+     "nom": "ACP",
+     "url": "https://acp.cd/science-sante-environnement/beni-risques-de-contamination-a-ebola-dans-les-engouements-pendant-les-festivites-de-nouvel-an/"
+    }
+   ]
+  },
+  {
+   "id": "loi-finances-2027-58722-milliards-promulguee",
+   "rub": "economie",
+   "kicker": "Budget · Finances publiques",
+   "titre": "Budget 2027 : Tshisekedi promulgue une loi de finances de 58 722 milliards de FC",
+   "chapo": "Le président a promulgué la loi de finances 2027, chiffrée à 58 722 milliards de francs congolais, soit plus de 24 milliards de dollars. Une loi de programmation militaire 2027-2030 a été promulguée le même jour.",
+   "texte": [
+    "Les ordonnances ont été lues jeudi 31 décembre sur la RTNC, rapporte Actualite.cd. Défendu par le vice-Premier ministre chargé du Budget, Adolphe Muzito, le texte avait été adopté par l’Assemblée nationale et le Sénat. Dans sa version initiale, il représentait une hausse d’environ 12 % par rapport aux 22 milliards de dollars de la loi de finances rectificative 2026.",
+    "La loi prévoit notamment de déconcentrer l’ordonnancement des dépenses dans dix ministères, selon un calendrier à fixer dans les trois mois.",
+    "La loi de programmation militaire 2027-2030, qui remplace celle de 2022-2025, prévoit un effort de 35 553 milliards de francs congolais. Les équipements et matériels des FARDC en absorbent 43,21 %, devant les infrastructures militaires (16,18 %) et les entraînements, opérations et renseignement (14,44 %)."
+   ],
+   "lieu": "Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2027/01/01/rdc-felix-tshisekedi-promulgue-la-loi-de-finances-pour-lexercice-2027-qui-renforce-le"
+    },
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2027/01/01/rdc-felix-tshisekedi-promulgue-la-loi-de-programmation-militaire-2027-2030-4321-du"
+    }
+   ]
+  },
+  {
+   "id": "chemaf-virtus-credit-475-millions-cobalt",
+   "rub": "economie",
+   "kicker": "Mines · Haut-Katanga et Lualaba",
+   "titre": "Cuivre et cobalt : 475 millions de dollars pour relancer les mines de Chemaf",
+   "chapo": "L’américain Virtus Minerals a obtenu un crédit de 475 millions de dollars pour achever les usines de Chemaf à Lubumbashi et Kolwezi. Les deux sites doivent entrer en production en février 2027.",
+   "texte": [
+    "Annoncé le 28 décembre, le prêt sur cinq ans est accordé par Gemcorp Capital, selon l’Agence Ecofin. Virtus et l’indien Lloyds Metals avaient racheté Chemaf en mars 2026 pour au plus 30 millions de dollars, alors que la société croulait sous 804 millions de dettes.",
+    "La production de cuivre doit démarrer en février sur le site d’Étoile, à Lubumbashi, et Mutoshi, près de Kolwezi, doit être mis en service le même mois. Chaque site est dimensionné pour 74 000 tonnes de cuivre et 20 000 tonnes de cobalt par an.",
+    "Le projet s’inscrit dans la volonté américaine de sécuriser du cobalt hors de la filière chinoise, qui raffinait 79 % du cobalt mondial en 2025. Il intervient alors que Kinshasa a de nouveau suspendu ses exportations de cobalt depuis le 30 novembre, avec un réexamen prévu fin mars 2027."
+   ],
+   "lieu": "Lubumbashi, Kolwezi",
+   "sources": [
+    {
+     "nom": "Agence Ecofin",
+     "url": "https://www.agenceecofin.com/actualites/2912-144719-en-rdc-le-pari-americain-sur-le-cobalt-prend-forme"
+    }
+   ]
+  },
+  {
+   "id": "linafoot-mazembe-invaincu-13e-journee",
+   "rub": "sports",
+   "kicker": "Football · Linafoot",
+   "titre": "Linafoot : Mazembe finit 2026 invaincu, V.Club et Maniema Union reprennent",
+   "chapo": "Le TP Mazembe a bouclé l’année 2026 sans défaite en championnat et partage la tête avec Saint Éloi Lupopo. La 13e journée reprend ce week-end.",
+   "texte": [
+    "Selon Africa Top Sports, Mazembe compte 8 victoires et 3 nuls en 11 matchs, avec 22 buts marqués et 5 encaissés. Sport News Africa donne un bilan légèrement différent : 10 matchs, 7 victoires et 3 nuls. Les Corbeaux totalisent 24 points, autant que Lupopo, et doivent affronter le CS Manika le 3 janvier.",
+    "Au programme de la 13e journée : FC MK – AS V.Club dimanche 3 janvier à 15 heures (heure de Kinshasa), puis Étoile du Congo – Maniema Union lundi 4 janvier à 14 heures. Avant ces matchs, V.Club est 5e avec 17 points, tandis que FC MK, 10e avec 13 points, reste sur trois défaites de suite."
+   ],
+   "lieu": "Lubumbashi, Kinshasa",
+   "sources": [
+    {
+     "nom": "Africa Top Sports",
+     "url": "https://africatopsports.com/afrique-football/rdc-une-annee-2026-bouclee-sans-la-moindre-defaite-en-championnat-pour-le-tp-mazembe/"
+    },
+    {
+     "nom": "Sport News Africa",
+     "url": "https://sportnewsafrica.com/actualites/calendrier-linafoot-rdc-programme-et-horaires-du-week-end-3-4-janvier-2027/"
+    }
+   ]
+  },
+  {
+   "id": "kalamu-journalistes-actualite-cd-brutalises",
+   "rub": "culture",
+   "kicker": "Médias · Kinshasa",
+   "titre": "Kinshasa : deux journalistes brutalisés au site des sinistrés des inondations",
+   "chapo": "Actualite.cd dénonce les violences subies par deux de ses journalistes, le 1er janvier, au stade Tata Raphaël, où sont hébergés des sinistrés des inondations. Le média réclame une enquête.",
+   "texte": [
+    "Cléopâtre Iluku et Samyr Lukombo couvraient le Nouvel An des sinistrés logés dans le gymnase du stade, dans la commune de Kalamu. Selon le communiqué de la rédaction, ils ont été malmenés par des personnes se présentant comme agents de l’Hôtel de ville, dont des membres de la BSPE. Leurs téléphones ont été confisqués un moment, des données effacées et leurs identités relevées.",
+    "Le média affirme que les deux journalistes disposaient d’un ordre de mission et avaient été autorisés à entrer par la Garde républicaine. Il demande une enquête, des sanctions, l’absence de représailles et le libre accès de la presse aux sites d’hébergement. La version des agents mis en cause n’était pas connue."
+   ],
+   "lieu": "Kalamu, Kinshasa",
+   "sources": [
+    {
+     "nom": "Actualite.cd",
+     "url": "https://actualite.cd/2027/01/01/actualitecd-condamne-les-brutalites-subies-par-deux-de-ses-journalistes-en-reportage-sur"
+    }
+   ]
+  },
+  {
+   "id": "onu-zimbabwe-conseil-securite-rdc-2027",
+   "rub": "inter",
+   "kicker": "Diplomatie · ONU",
+   "titre": "ONU : le Zimbabwe remplace la Somalie au Conseil de sécurité, la RDC y reste",
+   "chapo": "Cinq nouveaux membres non permanents siègent au Conseil de sécurité depuis le 1er janvier 2027. La RDC et le Liberia y restent jusqu’à la fin de l’année.",
+   "texte": [
+    "Élus en juin 2026 par l’Assemblée générale, le Zimbabwe, l’Autriche, le Kirghizistan, le Portugal et Trinité-et-Tobago entament un mandat de deux ans, rapporte Africanews. Le Zimbabwe, candidat unique du groupe africain, prend le siège de la Somalie ; le Kirghizistan y siège pour la première fois.",
+    "Le Danemark, la Grèce, le Pakistan et le Panama ont quitté le Conseil fin 2026. La RDC, élue pour 2026-2027, y siège encore un an aux côtés de Bahreïn, de la Colombie, de la Lettonie et du Liberia."
+   ],
+   "lieu": "New York",
+   "sources": [
+    {
+     "nom": "Africanews",
+     "url": "https://www.africanews.com/2026/06/04/five-countries-elected-non-permanent-members-of-un-security-council/"
+    }
+   ]
+  },
+  {
+   "id": "congo-brazzaville-visa-africains-e-ta",
+   "rub": "inter",
+   "kicker": "Voyages · Congo-Brazzaville",
+   "titre": "Congo-Brazzaville : fin du visa pour les Africains, une autorisation en ligne exigée",
+   "chapo": "Brazzaville avait annoncé la fin du visa pour les ressortissants africains à partir du 1er janvier 2027. Selon un consulat congolais, les voyageurs concernés devront toutefois obtenir une autorisation électronique de voyage.",
+   "texte": [
+    "Le président Denis Sassou-Nguesso avait annoncé la mesure le 25 mai 2026, lors de la Journée de l’Afrique, rapporte Burkina24. Les ressortissants de la RDC, pays voisin, font partie des Africains concernés.",
+    "D’après le consulat du Congo au Moyen-Orient, les Africains dispensés de visa devront demander en ligne une autorisation (e-TA), traitée en trois jours, valable 24 mois et permettant des séjours de 90 jours au plus. Elle ne garantit pas l’entrée sur le territoire et ses frais n’étaient pas encore publiés.",
+    "Le consulat précisait le 22 décembre que la loi, adoptée par le Sénat le 16 décembre avec des amendements, n’avait pas encore été définitivement votée ni promulguée. Les voyageurs ont donc intérêt à vérifier les conditions auprès des autorités congolaises avant le départ."
+   ],
+   "lieu": "Brazzaville",
+   "sources": [
+    {
+     "nom": "Consulat du Congo au Moyen-Orient",
+     "url": "https://consulat-congomoyenorient.org/visa-africains-eta-2027/"
+    },
+    {
+     "nom": "Burkina24",
+     "url": "https://burkina24.com/2026/05/28/republique-du-congo-plus-de-visa-pour-les-africains-des-le-1er-janvier-2027/"
+    }
+   ]
+  },
+  {
+   "id": "liberia-jewel-howard-taylor-retour-prison",
+   "rub": "inter",
+   "kicker": "Justice · Liberia",
+   "titre": "Liberia : l’ex-vice-présidente Jewel Howard-Taylor renvoyée en prison",
+   "chapo": "Poursuivie dans une affaire de trafic de cocaïne, l’ancienne vice-présidente Jewel Howard-Taylor a quitté son assignation à résidence pour la prison centrale de Monrovia. La justice estime que sa santé s’est améliorée.",
+   "texte": [
+    "Le juge Ousman F. Feika a ordonné son retour en détention à la demande du parquet, qui faisait valoir l’amélioration de son état de santé, rapporte FrontPage Africa. Le ministère de la Justice a confirmé ce transfert à l’AFP. Il s’agit d’une décision sur sa détention, pas sur le fond du dossier.",
+    "Inculpée en août 2026, l’ancienne vice-présidente (2018-2024) est soupçonnée d’avoir participé à un réseau international lié à la saisie, en juillet, de près de 4 tonnes de cocaïne, estimées à 317 millions de dollars. La réaction de sa défense n’est pas rapportée par ces deux médias."
+   ],
+   "lieu": "Monrovia",
+   "sources": [
+    {
+     "nom": "FrontPage Africa",
+     "url": "https://frontpageafricaonline.com/liberia-former-vp-jewel-howard-taylor-returned-to-monrovia-central-prison-following-court-order/"
+    },
+    {
+     "nom": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/liberia-former-vp-back-in-prison-after-house-arrest-3018327"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-requete-cpi-violences-electorales",
+   "rub": "inter",
+   "kicker": "Élections · Nigeria",
+   "titre": "Nigeria : un avocat saisit la CPI sur les violences avant les élections",
+   "chapo": "À deux semaines des élections générales, un avocat nigérian demande au procureur de la CPI d’examiner la responsabilité du président Bola Tinubu et de deux hauts responsables sécuritaires.",
+   "texte": [
+    "Selon ThisDay, Kalu Kalu Agu, lui-même candidat au poste de gouverneur, a adressé le 22 décembre une requête au Bureau du procureur de la Cour pénale internationale. Elle vise le président Tinubu, l’inspecteur général de la police Olatunji Disu et le conseiller à la sécurité nationale Nuhu Ribadu.",
+    "Le requérant cite des attaques contre des convois d’opposants et des morts lors de meetings dans les États de Rivers et du Delta. Il reconnaît les démentis officiels et les arrestations annoncées par la police. Les personnes visées n’ont pas réagi selon le journal, et il ne s’agit que d’une requête, pas d’une décision de la CPI.",
+    "Les élections générales sont prévues les 16 janvier et 6 février 2027."
+   ],
+   "lieu": "Abuja",
+   "sources": [
+    {
+     "nom": "ThisDay",
+     "url": "https://www.thisdaylive.com/2027/01/01/2027-lawyer-drags-tinubu-disu-ribadu-to-icc-over-rising-electoral-violence/"
+    }
+   ]
+  },
+  {
+   "id": "tchad-ministre-urbanisme-incarcere-foncier",
+   "rub": "inter",
+   "kicker": "Justice · Tchad",
+   "titre": "Tchad : le ministre de l’Urbanisme incarcéré dans une affaire foncière",
+   "chapo": "Le ministre tchadien de l’Aménagement du territoire et de l’Urbanisme, Mahamat Assileck Halata, a été écroué à la maison d’arrêt de Klessoum. Huit personnes sont mises en cause.",
+   "texte": [
+    "Selon la revue de presse d’allAfrica, qui cite Tchadinfos et LSi Africa, le ministre a été incarcéré après trois jours d’enquête de police. Les huit mis en cause ont été présentés au parquet général près la Cour suprême, et une audience de confirmation des charges est attendue dans les cinq jours.",
+    "L’affaire découle d’une inspection lancée en octobre 2026 sur des opérations foncières à N’Djamena depuis 2021 : cessions de parcelles à prix préférentiels, attributions illégales et lotissements non autorisés de terrains publics. Les faits retenus incluent détournement de deniers publics, faux et enrichissement illicite. Aucun montant n’a été rendu public."
+   ],
+   "lieu": "N’Djamena",
+   "sources": [
+    {
+     "nom": "allAfrica (revue de presse)",
+     "url": "https://fr.allafrica.com/stories/202701010041.html"
+    }
+   ],
+   "photo": {
+    "src": "photos/wm-tchad-ministre-urbanisme-incarcere-foncier.jpg",
+    "legende": "Vue de N’Djamena sous un ciel d’orage, en 2014 (image d’illustration)",
+    "credit": "Image : Ken Doerr / Wikimedia Commons, CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Storm_clouds_over_N%27Djamena_(15386229016).jpg",
+    "lieu": "N’Djamena (Tchad)"
+   }
+  },
+  {
+   "id": "mali-goita-concertations-partis-2027",
+   "rub": "inter",
+   "kicker": "Politique · Mali",
+   "titre": "Mali : Assimi Goïta repousse à 2027 les concertations sur les partis politiques",
+   "chapo": "Dans ses vœux du Nouvel An, le président de la Transition malienne a annoncé pour 2027 des concertations nationales sur la future loi encadrant les partis politiques, initialement prévues en 2026.",
+   "texte": [
+    "Selon la revue de presse d’allAfrica, qui cite Mali 24, le général Assimi Goïta veut étendre ces concertations à tout le territoire ainsi qu’aux missions diplomatiques et consulaires du Mali à l’étranger.",
+    "Elles doivent porter sur l’avant-projet de loi fixant les conditions de création et d’activité des partis politiques."
+   ],
+   "lieu": "Bamako",
+   "sources": [
+    {
+     "nom": "allAfrica (revue de presse)",
+     "url": "https://fr.allafrica.com/stories/202701010041.html"
+    }
+   ]
+  }
+ ]
+}
